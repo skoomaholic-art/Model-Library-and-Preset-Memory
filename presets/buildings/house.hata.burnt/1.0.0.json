@@ -15,7 +15,7 @@
     "war"
   ],
   "category": "buildings",
-  "status": "review",
+  "status": "approved",
   "source": {
     "type": "derived",
     "license": "CC-BY-NC-4.0",
@@ -34,6 +34,12 @@
       "action": "status:review",
       "by": "claude",
       "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "визуальная приёмка владельцем"
     }
   ],
   "measured": {
@@ -100,10 +106,10 @@
   },
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "preview": "previews/house.hata.burnt/1.0.0.png",
   "report": "reports/house.hata.burnt/1.0.0.json",
-  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+  "statusReason": "визуальная приёмка владельцем"
 }

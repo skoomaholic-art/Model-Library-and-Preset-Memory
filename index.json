@@ -8,7 +8,7 @@
       "version": "1.0.0",
       "title": "Берёза повислая",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/birch.tree.base/1.0.0.json",
       "tags": [
         "tree",
@@ -25,7 +25,7 @@
       "version": "1.0.0",
       "title": "Казахская степная лошадь (жабы), гнедая",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/horse.base/1.0.0.json",
       "tags": [
         "animal",
@@ -44,7 +44,7 @@
       "version": "1.0.0",
       "title": "Рыжая молодая лошадь",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/horse.chestnut.young/1.0.0.json",
       "tags": [
         "animal",
@@ -61,7 +61,7 @@
       "version": "1.0.0",
       "title": "Лошадь под казахским седлом",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/horse.saddled/1.0.0.json",
       "tags": [
         "animal",
@@ -78,7 +78,7 @@
       "version": "1.0.0",
       "title": "Саманный дом, плоская крыша",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/house.adobe.base/1.0.0.json",
       "tags": [
         "house",
@@ -96,7 +96,7 @@
       "version": "1.0.0",
       "title": "Хата-мазанка под соломой",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/house.hata.base/1.0.0.json",
       "tags": [
         "house",
@@ -115,7 +115,7 @@
       "version": "1.0.0",
       "title": "Хата сгоревшая",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/house.hata.burnt/1.0.0.json",
       "tags": [
         "house",
@@ -132,7 +132,7 @@
       "version": "1.0.0",
       "title": "Двухэтажный сруб с крыльцом",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/house.log.twostory/1.0.0.json",
       "tags": [
         "house",
@@ -150,7 +150,7 @@
       "version": "1.0.0",
       "title": "Дуб осенний",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/oak.tree.autumn/1.0.0.json",
       "tags": [
         "tree",
@@ -166,7 +166,7 @@
       "version": "1.0.0",
       "title": "Дуб черешчатый, взрослый",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/oak.tree.base/1.0.0.json",
       "tags": [
         "tree",
@@ -184,7 +184,7 @@
       "version": "1.0.0",
       "title": "Дуб молодой",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/oak.tree.young/1.0.0.json",
       "tags": [
         "tree",
@@ -200,7 +200,7 @@
       "version": "1.0.0",
       "title": "Ель зимняя, со снегом",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/spruce.tree.winter/1.0.0.json",
       "tags": [
         "tree",
