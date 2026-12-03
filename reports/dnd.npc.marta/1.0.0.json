@@ -1,0 +1,102 @@
+{
+  "id": "dnd.npc.marta",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:29.606Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.npc.marta@1.0.0"
+  ],
+  "genMs": 21,
+  "metrics": {
+    "meshes": 25,
+    "materials": 11,
+    "triangles": 3120,
+    "vertices": 9360,
+    "slots": [
+      "dnd_figure.cloth_apron",
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_top",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.hair",
+      "dnd_figure.human_skin",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal_gold"
+    ],
+    "size": {
+      "x": 0.472,
+      "y": 1.652,
+      "z": 0.319
+    },
+    "box": {
+      "min": [
+        -0.236,
+        -0.002,
+        -0.154
+      ],
+      "max": [
+        0.236,
+        1.65,
+        0.164
+      ]
+    },
+    "drawCallsEstimate": 25
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.472,
+        "y": 1.652,
+        "z": 0.319
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "62bb0d32"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 3120,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_apron",
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_top",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.hair",
+        "dnd_figure.human_skin",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal_gold"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.npc.marta/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

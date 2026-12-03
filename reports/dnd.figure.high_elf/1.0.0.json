@@ -1,0 +1,110 @@
+{
+  "id": "dnd.figure.high_elf",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:13.830Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.high_elf@1.0.0"
+  ],
+  "genMs": 33,
+  "metrics": {
+    "meshes": 30,
+    "materials": 15,
+    "triangles": 3602,
+    "vertices": 10806,
+    "slots": [
+      "dnd_figure.cloth_hat",
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_robe",
+      "dnd_figure.cloth_top",
+      "dnd_figure.cloth_trim",
+      "dnd_figure.crystal",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.hair",
+      "dnd_figure.high_elf_skin",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal_gold",
+      "dnd_figure.wood_haft"
+    ],
+    "size": {
+      "x": 0.482,
+      "y": 2.135,
+      "z": 0.482
+    },
+    "box": {
+      "min": [
+        -0.241,
+        0.011,
+        -0.241
+      ],
+      "max": [
+        0.241,
+        2.146,
+        0.241
+      ]
+    },
+    "drawCallsEstimate": 30
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.482,
+        "y": 2.135,
+        "z": 0.482
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "a81462a7"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 3602,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_hat",
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_robe",
+        "dnd_figure.cloth_top",
+        "dnd_figure.cloth_trim",
+        "dnd_figure.crystal",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.hair",
+        "dnd_figure.high_elf_skin",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal_gold",
+        "dnd_figure.wood_haft"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.high_elf/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

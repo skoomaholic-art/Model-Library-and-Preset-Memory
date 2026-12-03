@@ -1,0 +1,86 @@
+{
+  "id": "dnd.barrel.oil",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:01.646Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.barrel@1.0.0"
+  },
+  "chain": [
+    "dnd.barrel.oil@1.0.0"
+  ],
+  "genMs": 35,
+  "metrics": {
+    "meshes": 3,
+    "materials": 3,
+    "triangles": 1492,
+    "vertices": 4476,
+    "slots": [
+      "dnd_tavern.barrel_label",
+      "dnd_tavern.iron",
+      "dnd_tavern.oil_barrel"
+    ],
+    "size": {
+      "x": 0.823,
+      "y": 1,
+      "z": 0.82
+    },
+    "box": {
+      "min": [
+        -0.412,
+        0,
+        -0.41
+      ],
+      "max": [
+        0.412,
+        1,
+        0.41
+      ]
+    },
+    "drawCallsEstimate": 3
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.823,
+        "y": 1,
+        "z": 0.82
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "0c8a07f3"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 1492,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_tavern.barrel_label",
+        "dnd_tavern.iron",
+        "dnd_tavern.oil_barrel"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.barrel.oil/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

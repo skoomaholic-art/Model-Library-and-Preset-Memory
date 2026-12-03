@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd.npc.marta",
+  "title": "Марта, хозяйка таверны",
+  "category": "people",
+  "generator": "dnd.figure@1.0.0",
+  "seed": 4,
+  "params": {
+    "race": "human",
+    "sex": "F",
+    "cls": "commoner",
+    "build": "plump",
+    "hair": "каштановые",
+    "outfit": "apron"
+  },
+  "style": "stylized",
+  "tags": [
+    "dnd",
+    "figure",
+    "humanoid",
+    "npc",
+    "commoner",
+    "tavern"
+  ],
+  "prototype": {
+    "name": "D&D 5e, Книга игрока 2014",
+    "note": "рост — средний по книге для расы"
+  },
+  "usedIn": [
+    "D&D-стол: «Пропавший груз Скалетта», таверна"
+  ],
+  "rig": "biped",
+  "version": "1.0.0",
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "create-draft",
+      "by": "claude",
+      "note": "выгружено из D&D-стола"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 3120,
+    "meshes": 25,
+    "size": {
+      "x": 0.472,
+      "y": 1.652,
+      "z": 0.319
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd_figure.cloth_apron",
+      "texture": "tex/models/dnd_figure.cloth_apron.png"
+    },
+    {
+      "slot": "dnd_figure.cloth_pants",
+      "texture": "tex/models/dnd_figure.cloth_pants.png"
+    },
+    {
+      "slot": "dnd_figure.cloth_top",
+      "texture": "tex/models/dnd_figure.cloth_top.png"
+    },
+    {
+      "slot": "dnd_figure.eye",
+      "texture": "tex/models/dnd_figure.eye.png"
+    },
+    {
+      "slot": "dnd_figure.eye_white",
+      "texture": "tex/models/dnd_figure.eye_white.png"
+    },
+    {
+      "slot": "dnd_figure.hair",
+      "texture": "tex/models/dnd_figure.hair.png"
+    },
+    {
+      "slot": "dnd_figure.human_skin",
+      "texture": "tex/models/dnd_figure.human_skin.png"
+    },
+    {
+      "slot": "dnd_figure.leather_belt",
+      "texture": "tex/models/dnd_figure.leather_belt.png"
+    },
+    {
+      "slot": "dnd_figure.leather_boot",
+      "texture": "tex/models/dnd_figure.leather_boot.png"
+    },
+    {
+      "slot": "dnd_figure.lip",
+      "texture": "tex/models/dnd_figure.lip.png"
+    },
+    {
+      "slot": "dnd_figure.metal_gold",
+      "texture": "tex/models/dnd_figure.metal_gold.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0",
+    "geometryHash": "62bb0d32"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/dnd.npc.marta/1.0.0.png",
+  "report": "reports/dnd.npc.marta/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

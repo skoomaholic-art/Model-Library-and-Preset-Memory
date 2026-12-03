@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd.figure.half_orc",
+  "title": "Полуорк-варвар",
+  "category": "people",
+  "generator": "dnd.figure@1.0.0",
+  "seed": 22,
+  "params": {
+    "race": "half_orc",
+    "sex": "M",
+    "cls": "barbarian"
+  },
+  "style": "stylized",
+  "tags": [
+    "dnd",
+    "figure",
+    "humanoid",
+    "half_orc",
+    "barbarian"
+  ],
+  "prototype": {
+    "name": "D&D 5e, Книга игрока 2014",
+    "note": "рост — средний по книге для расы"
+  },
+  "usedIn": [
+    "D&D-стол (Ойынхана): герои игроков"
+  ],
+  "rig": "biped",
+  "version": "1.0.0",
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "create-draft",
+      "by": "claude",
+      "note": "выгружено из D&D-стола"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 3612,
+    "meshes": 29,
+    "size": {
+      "x": 0.758,
+      "y": 1.803,
+      "z": 1.148
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd_figure.cloth_pants",
+      "texture": "tex/models/dnd_figure.cloth_pants.png"
+    },
+    {
+      "slot": "dnd_figure.eye",
+      "texture": "tex/models/dnd_figure.eye.png"
+    },
+    {
+      "slot": "dnd_figure.eye_white",
+      "texture": "tex/models/dnd_figure.eye_white.png"
+    },
+    {
+      "slot": "dnd_figure.fur",
+      "texture": "tex/models/dnd_figure.fur.png"
+    },
+    {
+      "slot": "dnd_figure.hair",
+      "texture": "tex/models/dnd_figure.hair.png"
+    },
+    {
+      "slot": "dnd_figure.half_orc_skin",
+      "texture": "tex/models/dnd_figure.half_orc_skin.png"
+    },
+    {
+      "slot": "dnd_figure.leather_belt",
+      "texture": "tex/models/dnd_figure.leather_belt.png"
+    },
+    {
+      "slot": "dnd_figure.leather_boot",
+      "texture": "tex/models/dnd_figure.leather_boot.png"
+    },
+    {
+      "slot": "dnd_figure.leather_wrap",
+      "texture": "tex/models/dnd_figure.leather_wrap.png"
+    },
+    {
+      "slot": "dnd_figure.lip",
+      "texture": "tex/models/dnd_figure.lip.png"
+    },
+    {
+      "slot": "dnd_figure.metal",
+      "texture": "tex/models/dnd_figure.metal.png"
+    },
+    {
+      "slot": "dnd_figure.metal_gold",
+      "texture": "tex/models/dnd_figure.metal_gold.png"
+    },
+    {
+      "slot": "dnd_figure.tusk",
+      "texture": "tex/models/dnd_figure.tusk.png"
+    },
+    {
+      "slot": "dnd_figure.wood_haft",
+      "texture": "tex/models/dnd_figure.wood_haft.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0",
+    "geometryHash": "f7bd4022"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/dnd.figure.half_orc/1.0.0.png",
+  "report": "reports/dnd.figure.half_orc/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

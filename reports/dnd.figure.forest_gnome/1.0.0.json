@@ -1,0 +1,108 @@
+{
+  "id": "dnd.figure.forest_gnome",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:10.002Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.forest_gnome@1.0.0"
+  ],
+  "genMs": 25,
+  "metrics": {
+    "meshes": 28,
+    "materials": 14,
+    "triangles": 3276,
+    "vertices": 9828,
+    "slots": [
+      "dnd_figure.cloth_cloak",
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_robe",
+      "dnd_figure.cloth_top",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.forest_gnome_skin",
+      "dnd_figure.hair",
+      "dnd_figure.leaf",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal_gold",
+      "dnd_figure.wood_haft"
+    ],
+    "size": {
+      "x": 0.333,
+      "y": 1.298,
+      "z": 0.308
+    },
+    "box": {
+      "min": [
+        -0.177,
+        -0.001,
+        -0.133
+      ],
+      "max": [
+        0.156,
+        1.297,
+        0.175
+      ]
+    },
+    "drawCallsEstimate": 28
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.333,
+        "y": 1.298,
+        "z": 0.308
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "ab051b2f"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 3276,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_cloak",
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_robe",
+        "dnd_figure.cloth_top",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.forest_gnome_skin",
+        "dnd_figure.hair",
+        "dnd_figure.leaf",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal_gold",
+        "dnd_figure.wood_haft"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.forest_gnome/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

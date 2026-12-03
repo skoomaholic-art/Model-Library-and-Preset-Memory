@@ -1,0 +1,84 @@
+{
+  "id": "dnd.hatch",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:25.007Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.hatch@1.0.0"
+  },
+  "chain": [
+    "dnd.hatch@1.0.0"
+  ],
+  "genMs": 9,
+  "metrics": {
+    "meshes": 2,
+    "materials": 2,
+    "triangles": 192,
+    "vertices": 576,
+    "slots": [
+      "dnd_tavern.iron",
+      "dnd_tavern.wood_dark"
+    ],
+    "size": {
+      "x": 0.94,
+      "y": 0.063,
+      "z": 0.95
+    },
+    "box": {
+      "min": [
+        -0.47,
+        0,
+        -0.475
+      ],
+      "max": [
+        0.47,
+        0.063,
+        0.475
+      ]
+    },
+    "drawCallsEstimate": 2
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.94,
+        "y": 0.063,
+        "z": 0.95
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "8e441f41"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 192,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_tavern.iron",
+        "dnd_tavern.wood_dark"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.hatch/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

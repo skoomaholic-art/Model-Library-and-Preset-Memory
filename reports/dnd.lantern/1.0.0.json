@@ -1,0 +1,86 @@
+{
+  "id": "dnd.lantern",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:26.173Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.lantern@1.0.0"
+  },
+  "chain": [
+    "dnd.lantern@1.0.0"
+  ],
+  "genMs": 6,
+  "metrics": {
+    "meshes": 3,
+    "materials": 3,
+    "triangles": 48,
+    "vertices": 144,
+    "slots": [
+      "dnd_tavern.beam",
+      "dnd_tavern.iron",
+      "dnd_tavern.lamp"
+    ],
+    "size": {
+      "x": 0.47,
+      "y": 2.2,
+      "z": 0.24
+    },
+    "box": {
+      "min": [
+        -0.235,
+        0,
+        -0.12
+      ],
+      "max": [
+        0.235,
+        2.2,
+        0.12
+      ]
+    },
+    "drawCallsEstimate": 3
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.47,
+        "y": 2.2,
+        "z": 0.24
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "4e2e2c18"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 48,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_tavern.beam",
+        "dnd_tavern.iron",
+        "dnd_tavern.lamp"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.lantern/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

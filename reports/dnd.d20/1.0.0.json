@@ -1,0 +1,84 @@
+{
+  "id": "dnd.d20",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:05.216Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.d20@1.0.0"
+  },
+  "chain": [
+    "dnd.d20@1.0.0"
+  ],
+  "genMs": 5,
+  "metrics": {
+    "meshes": 2,
+    "materials": 2,
+    "triangles": 40,
+    "vertices": 120,
+    "slots": [
+      "dnd_d20.edges",
+      "dnd_d20.faces"
+    ],
+    "size": {
+      "x": 0.026,
+      "y": 0.026,
+      "z": 0.026
+    },
+    "box": {
+      "min": [
+        -0.013,
+        0.001,
+        -0.013
+      ],
+      "max": [
+        0.013,
+        0.027,
+        0.013
+      ]
+    },
+    "drawCallsEstimate": 2
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.026,
+        "y": 0.026,
+        "z": 0.026
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "acf9910d"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 40,
+      "budget": 200
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_d20.edges",
+        "dnd_d20.faces"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.d20/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

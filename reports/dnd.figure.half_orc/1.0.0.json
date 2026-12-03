@@ -1,0 +1,110 @@
+{
+  "id": "dnd.figure.half_orc",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:12.543Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.half_orc@1.0.0"
+  ],
+  "genMs": 34,
+  "metrics": {
+    "meshes": 29,
+    "materials": 14,
+    "triangles": 3612,
+    "vertices": 10836,
+    "slots": [
+      "dnd_figure.cloth_pants",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.fur",
+      "dnd_figure.hair",
+      "dnd_figure.half_orc_skin",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.leather_wrap",
+      "dnd_figure.lip",
+      "dnd_figure.metal",
+      "dnd_figure.metal_gold",
+      "dnd_figure.tusk",
+      "dnd_figure.wood_haft"
+    ],
+    "size": {
+      "x": 0.758,
+      "y": 1.803,
+      "z": 1.148
+    },
+    "box": {
+      "min": [
+        -0.427,
+        -0.009,
+        -0.205
+      ],
+      "max": [
+        0.331,
+        1.795,
+        0.943
+      ]
+    },
+    "drawCallsEstimate": 29
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.758,
+        "y": 1.803,
+        "z": 1.148
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "f7bd4022"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 3612,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_pants",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.fur",
+        "dnd_figure.hair",
+        "dnd_figure.half_orc_skin",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.leather_wrap",
+        "dnd_figure.lip",
+        "dnd_figure.metal",
+        "dnd_figure.metal_gold",
+        "dnd_figure.tusk",
+        "dnd_figure.wood_haft"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.half_orc/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "центр не в 0 (x=-0.05, z=0.37)"
+  ]
+}
