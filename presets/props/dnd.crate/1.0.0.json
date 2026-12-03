@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd.crate",
+  "title": "Ящик 0,9 м",
+  "category": "props",
+  "generator": "dnd.crate@1.0.0",
+  "seed": 1,
+  "params": {},
+  "style": "stylized",
+  "tags": [
+    "dnd",
+    "tavern",
+    "crate",
+    "container"
+  ],
+  "usedIn": [
+    "D&D-стол (Ойынхана): карта локаций"
+  ],
+  "version": "1.0.0",
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "create-draft",
+      "by": "claude",
+      "note": "выгружено из D&D-стола"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 396,
+    "meshes": 2,
+    "size": {
+      "x": 0.92,
+      "y": 0.9,
+      "z": 0.92
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd_tavern.wood",
+      "texture": "tex/models/dnd_tavern.wood.png"
+    },
+    {
+      "slot": "dnd_tavern.wood_dark",
+      "texture": "tex/models/dnd_tavern.wood_dark.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.crate@1.0.0",
+    "geometryHash": "70b87e1e"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/dnd.crate/1.0.0.png",
+  "report": "reports/dnd.crate/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

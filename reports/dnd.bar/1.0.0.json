@@ -1,0 +1,86 @@
+{
+  "id": "dnd.bar",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:35:59.180Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.bar@1.0.0"
+  },
+  "chain": [
+    "dnd.bar@1.0.0"
+  ],
+  "genMs": 12,
+  "metrics": {
+    "meshes": 3,
+    "materials": 3,
+    "triangles": 148,
+    "vertices": 444,
+    "slots": [
+      "dnd_tavern.beam",
+      "dnd_tavern.bottle_glass",
+      "dnd_tavern.wood_dark"
+    ],
+    "size": {
+      "x": 1.524,
+      "y": 1.33,
+      "z": 0.7
+    },
+    "box": {
+      "min": [
+        -0.762,
+        0,
+        -0.35
+      ],
+      "max": [
+        0.762,
+        1.33,
+        0.35
+      ]
+    },
+    "drawCallsEstimate": 3
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 1.524,
+        "y": 1.33,
+        "z": 0.7
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "54c3b42d"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 148,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_tavern.beam",
+        "dnd_tavern.bottle_glass",
+        "dnd_tavern.wood_dark"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.bar/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

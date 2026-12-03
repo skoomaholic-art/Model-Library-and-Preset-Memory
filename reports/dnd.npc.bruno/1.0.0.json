@@ -1,0 +1,100 @@
+{
+  "id": "dnd.npc.bruno",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:27.257Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.npc.bruno@1.0.0"
+  ],
+  "genMs": 21,
+  "metrics": {
+    "meshes": 24,
+    "materials": 10,
+    "triangles": 2678,
+    "vertices": 8034,
+    "slots": [
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_top",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.hair",
+      "dnd_figure.human_skin",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal_gold"
+    ],
+    "size": {
+      "x": 0.53,
+      "y": 1.782,
+      "z": 0.274
+    },
+    "box": {
+      "min": [
+        -0.265,
+        0,
+        -0.117
+      ],
+      "max": [
+        0.265,
+        1.782,
+        0.157
+      ]
+    },
+    "drawCallsEstimate": 24
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.53,
+        "y": 1.782,
+        "z": 0.274
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "aecb0167"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 2678,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_top",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.hair",
+        "dnd_figure.human_skin",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal_gold"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.npc.bruno/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

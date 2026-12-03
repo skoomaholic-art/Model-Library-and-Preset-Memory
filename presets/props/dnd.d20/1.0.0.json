@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd.d20",
+  "title": "Кубик d20",
+  "category": "props",
+  "generator": "dnd.d20@1.0.0",
+  "seed": 1,
+  "params": {
+    "size": 0.03
+  },
+  "style": "stylized",
+  "tags": [
+    "dnd",
+    "dice",
+    "d20"
+  ],
+  "usedIn": [
+    "D&D-стол: бросок, значок загрузки, значок игры"
+  ],
+  "version": "1.0.0",
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "create-draft",
+      "by": "claude",
+      "note": "выгружено из D&D-стола"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 40,
+    "meshes": 2,
+    "size": {
+      "x": 0.026,
+      "y": 0.026,
+      "z": 0.026
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd_d20.edges",
+      "texture": "tex/models/dnd_d20.edges.png"
+    },
+    {
+      "slot": "dnd_d20.faces",
+      "texture": "tex/models/dnd_d20.faces.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.d20@1.0.0",
+    "geometryHash": "acf9910d"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/dnd.d20/1.0.0.png",
+  "report": "reports/dnd.d20/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

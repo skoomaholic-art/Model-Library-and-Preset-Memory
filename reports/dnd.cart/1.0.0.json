@@ -1,0 +1,88 @@
+{
+  "id": "dnd.cart",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:02.846Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.cart@1.0.0"
+  },
+  "chain": [
+    "dnd.cart@1.0.0"
+  ],
+  "genMs": 25,
+  "metrics": {
+    "meshes": 4,
+    "materials": 4,
+    "triangles": 992,
+    "vertices": 2976,
+    "slots": [
+      "dnd_tavern.beam",
+      "dnd_tavern.iron",
+      "dnd_tavern.wood",
+      "dnd_tavern.wood_dark"
+    ],
+    "size": {
+      "x": 4.153,
+      "y": 1.08,
+      "z": 1.5
+    },
+    "box": {
+      "min": [
+        -2.076,
+        0,
+        -0.75
+      ],
+      "max": [
+        2.076,
+        1.08,
+        0.75
+      ]
+    },
+    "drawCallsEstimate": 4
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 4.153,
+        "y": 1.08,
+        "z": 1.5
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "524266de"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 992,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_tavern.beam",
+        "dnd_tavern.iron",
+        "dnd_tavern.wood",
+        "dnd_tavern.wood_dark"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.cart/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

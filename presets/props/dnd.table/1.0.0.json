@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd.table",
+  "title": "Стол из досок",
+  "category": "props",
+  "generator": "dnd.table@1.0.0",
+  "seed": 1,
+  "params": {
+    "small": false
+  },
+  "style": "stylized",
+  "tags": [
+    "dnd",
+    "tavern",
+    "table",
+    "furniture"
+  ],
+  "usedIn": [
+    "D&D-стол (Ойынхана): карта локаций"
+  ],
+  "version": "1.0.0",
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "create-draft",
+      "by": "claude",
+      "note": "выгружено из D&D-стола"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 160,
+    "meshes": 3,
+    "size": {
+      "x": 1.202,
+      "y": 0.9,
+      "z": 0.798
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd_tavern.beam",
+      "texture": "tex/models/dnd_tavern.beam.png"
+    },
+    {
+      "slot": "dnd_tavern.mug_tin",
+      "texture": "tex/models/dnd_tavern.mug_tin.png"
+    },
+    {
+      "slot": "dnd_tavern.wood_dark",
+      "texture": "tex/models/dnd_tavern.wood_dark.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.table@1.0.0",
+    "geometryHash": "901a0139"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/dnd.table/1.0.0.png",
+  "report": "reports/dnd.table/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

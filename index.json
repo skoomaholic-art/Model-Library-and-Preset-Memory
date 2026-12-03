@@ -21,6 +21,564 @@
       "preview": "previews/birch.tree.base/1.0.0.png"
     },
     {
+      "id": "dnd.bar",
+      "version": "1.0.0",
+      "title": "Стойка трактира",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.bar/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "bar",
+        "furniture"
+      ],
+      "style": "stylized",
+      "generator": "dnd.bar@1.0.0",
+      "triangles": 148,
+      "preview": "previews/dnd.bar/1.0.0.png"
+    },
+    {
+      "id": "dnd.barrel",
+      "version": "1.0.0",
+      "title": "Бочка 1 м",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.barrel/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "barrel",
+        "container"
+      ],
+      "style": "stylized",
+      "generator": "dnd.barrel@1.0.0",
+      "triangles": 1480,
+      "preview": "previews/dnd.barrel/1.0.0.png"
+    },
+    {
+      "id": "dnd.barrel.oil",
+      "version": "1.0.0",
+      "title": "Бочка масла с ярлыком (горит при разрушении)",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.barrel.oil/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "barrel",
+        "oil"
+      ],
+      "style": "stylized",
+      "generator": "dnd.barrel@1.0.0",
+      "triangles": 1492,
+      "preview": "previews/dnd.barrel.oil/1.0.0.png"
+    },
+    {
+      "id": "dnd.cart",
+      "version": "1.0.0",
+      "title": "Телега на две клетки",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.cart/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "cart",
+        "vehicle"
+      ],
+      "style": "stylized",
+      "generator": "dnd.cart@1.0.0",
+      "triangles": 992,
+      "preview": "previews/dnd.cart/1.0.0.png"
+    },
+    {
+      "id": "dnd.crate",
+      "version": "1.0.0",
+      "title": "Ящик 0,9 м",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.crate/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "crate",
+        "container"
+      ],
+      "style": "stylized",
+      "generator": "dnd.crate@1.0.0",
+      "triangles": 396,
+      "preview": "previews/dnd.crate/1.0.0.png"
+    },
+    {
+      "id": "dnd.d20",
+      "version": "1.0.0",
+      "title": "Кубик d20",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.d20/1.0.0.json",
+      "tags": [
+        "dnd",
+        "dice",
+        "d20"
+      ],
+      "style": "stylized",
+      "generator": "dnd.d20@1.0.0",
+      "triangles": 40,
+      "preview": "previews/dnd.d20/1.0.0.png"
+    },
+    {
+      "id": "dnd.door",
+      "version": "1.0.0",
+      "title": "Дверь в проёме стены",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.door/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "door"
+      ],
+      "style": "stylized",
+      "generator": "dnd.door@1.0.0",
+      "triangles": 84,
+      "preview": "previews/dnd.door/1.0.0.png"
+    },
+    {
+      "id": "dnd.enemy.bandit",
+      "version": "1.0.0",
+      "title": "Бандит",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.enemy.bandit/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "enemy",
+        "bandit"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3068,
+      "preview": "previews/dnd.enemy.bandit/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.dragonborn",
+      "version": "1.0.0",
+      "title": "Драконорождённый паладин",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.dragonborn/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "dragonborn",
+        "paladin"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3386,
+      "preview": "previews/dnd.figure.dragonborn/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.forest_gnome",
+      "version": "1.0.0",
+      "title": "Лесной гном-друид",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.forest_gnome/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "forest_gnome",
+        "druid"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3276,
+      "preview": "previews/dnd.figure.forest_gnome/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.half_elf",
+      "version": "1.0.0",
+      "title": "Полуэльфийка-бард",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.half_elf/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "half_elf",
+        "bard"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3514,
+      "preview": "previews/dnd.figure.half_elf/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.half_orc",
+      "version": "1.0.0",
+      "title": "Полуорк-варвар",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.half_orc/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "half_orc",
+        "barbarian"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3612,
+      "preview": "previews/dnd.figure.half_orc/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.high_elf",
+      "version": "1.0.0",
+      "title": "Высшая эльфийка-волшебница",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.high_elf/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "high_elf",
+        "wizard"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3602,
+      "preview": "previews/dnd.figure.high_elf/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.hill_dwarf",
+      "version": "1.0.0",
+      "title": "Холмовой дварф-жрица",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.hill_dwarf/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "hill_dwarf",
+        "cleric"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3914,
+      "preview": "previews/dnd.figure.hill_dwarf/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.human",
+      "version": "1.0.0",
+      "title": "Человек-воин",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.human/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "human",
+        "fighter"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3992,
+      "preview": "previews/dnd.figure.human/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.lightfoot",
+      "version": "1.0.0",
+      "title": "Легконогий полурослик-плут",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.lightfoot/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "lightfoot",
+        "rogue"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 2936,
+      "preview": "previews/dnd.figure.lightfoot/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.mountain_dwarf",
+      "version": "1.0.0",
+      "title": "Горный дварф-воин",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.mountain_dwarf/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "mountain_dwarf",
+        "fighter"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3981,
+      "preview": "previews/dnd.figure.mountain_dwarf/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.orc",
+      "version": "1.0.0",
+      "title": "Орк-плут",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.orc/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "orc",
+        "rogue"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 2852,
+      "preview": "previews/dnd.figure.orc/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.rock_gnome",
+      "version": "1.0.0",
+      "title": "Скальный гном-бард",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.rock_gnome/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "rock_gnome",
+        "bard"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3496,
+      "preview": "previews/dnd.figure.rock_gnome/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.stout",
+      "version": "1.0.0",
+      "title": "Коренастая полурослица-монах",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.stout/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "stout",
+        "monk"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3744,
+      "preview": "previews/dnd.figure.stout/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.tiefling",
+      "version": "1.0.0",
+      "title": "Тифлинг-колдунья",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.tiefling/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "tiefling",
+        "warlock"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 4410,
+      "preview": "previews/dnd.figure.tiefling/1.0.0.png"
+    },
+    {
+      "id": "dnd.figure.wood_elf",
+      "version": "1.0.0",
+      "title": "Лесной эльф-следопыт",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.figure.wood_elf/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "wood_elf",
+        "ranger"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 2978,
+      "preview": "previews/dnd.figure.wood_elf/1.0.0.png"
+    },
+    {
+      "id": "dnd.hatch",
+      "version": "1.0.0",
+      "title": "Люк в полу",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.hatch/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "hatch"
+      ],
+      "style": "stylized",
+      "generator": "dnd.hatch@1.0.0",
+      "triangles": 192,
+      "preview": "previews/dnd.hatch/1.0.0.png"
+    },
+    {
+      "id": "dnd.lantern",
+      "version": "1.0.0",
+      "title": "Уличный фонарь",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.lantern/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "lantern",
+        "light"
+      ],
+      "style": "stylized",
+      "generator": "dnd.lantern@1.0.0",
+      "triangles": 48,
+      "preview": "previews/dnd.lantern/1.0.0.png"
+    },
+    {
+      "id": "dnd.npc.bruno",
+      "version": "1.0.0",
+      "title": "Бруно, ночной сторож склада",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.npc.bruno/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "npc",
+        "commoner"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 2678,
+      "preview": "previews/dnd.npc.bruno/1.0.0.png"
+    },
+    {
+      "id": "dnd.npc.fenn",
+      "version": "1.0.0",
+      "title": "Фенн, полурослик-вор",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.npc.fenn/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "npc",
+        "rogue",
+        "halfling"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 2936,
+      "preview": "previews/dnd.npc.fenn/1.0.0.png"
+    },
+    {
+      "id": "dnd.npc.marta",
+      "version": "1.0.0",
+      "title": "Марта, хозяйка таверны",
+      "category": "people",
+      "status": "review",
+      "path": "presets/people/dnd.npc.marta/1.0.0.json",
+      "tags": [
+        "dnd",
+        "figure",
+        "humanoid",
+        "npc",
+        "commoner",
+        "tavern"
+      ],
+      "style": "stylized",
+      "generator": "dnd.figure@1.0.0",
+      "triangles": 3120,
+      "preview": "previews/dnd.npc.marta/1.0.0.png"
+    },
+    {
+      "id": "dnd.table",
+      "version": "1.0.0",
+      "title": "Стол из досок",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.table/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "table",
+        "furniture"
+      ],
+      "style": "stylized",
+      "generator": "dnd.table@1.0.0",
+      "triangles": 160,
+      "preview": "previews/dnd.table/1.0.0.png"
+    },
+    {
+      "id": "dnd.table.small",
+      "version": "1.0.0",
+      "title": "Столик",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.table.small/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "table",
+        "furniture"
+      ],
+      "style": "stylized",
+      "generator": "dnd.table@1.0.0",
+      "triangles": 160,
+      "preview": "previews/dnd.table.small/1.0.0.png"
+    },
+    {
+      "id": "dnd.wine",
+      "version": "1.0.0",
+      "title": "Ящик вина с печатью Скалетта",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/dnd.wine/1.0.0.json",
+      "tags": [
+        "dnd",
+        "tavern",
+        "crate",
+        "wine",
+        "quest"
+      ],
+      "style": "stylized",
+      "generator": "dnd.wine@1.0.0",
+      "triangles": 696,
+      "preview": "previews/dnd.wine/1.0.0.png"
+    },
+    {
       "id": "horse.base",
       "version": "1.0.0",
       "title": "Казахская степная лошадь (жабы), гнедая",

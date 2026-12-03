@@ -1,0 +1,112 @@
+{
+  "id": "dnd.figure.tiefling",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:35:49.693Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.tiefling@1.0.0"
+  ],
+  "genMs": 34,
+  "metrics": {
+    "meshes": 33,
+    "materials": 16,
+    "triangles": 4410,
+    "vertices": 13230,
+    "slots": [
+      "dnd_figure.cloth_cloak",
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_robe",
+      "dnd_figure.cloth_top",
+      "dnd_figure.cloth_trim",
+      "dnd_figure.eye_glow",
+      "dnd_figure.eye_white",
+      "dnd_figure.hair",
+      "dnd_figure.horn",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal",
+      "dnd_figure.metal_gold",
+      "dnd_figure.orb",
+      "dnd_figure.tiefling_skin"
+    ],
+    "size": {
+      "x": 0.51,
+      "y": 1.708,
+      "z": 0.681
+    },
+    "box": {
+      "min": [
+        -0.255,
+        0.005,
+        -0.334
+      ],
+      "max": [
+        0.255,
+        1.713,
+        0.347
+      ]
+    },
+    "drawCallsEstimate": 33
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.51,
+        "y": 1.708,
+        "z": 0.681
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "64653851"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 4410,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_cloak",
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_robe",
+        "dnd_figure.cloth_top",
+        "dnd_figure.cloth_trim",
+        "dnd_figure.eye_glow",
+        "dnd_figure.eye_white",
+        "dnd_figure.hair",
+        "dnd_figure.horn",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal",
+        "dnd_figure.metal_gold",
+        "dnd_figure.orb",
+        "dnd_figure.tiefling_skin"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.tiefling/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd.lantern",
+  "title": "Уличный фонарь",
+  "category": "props",
+  "generator": "dnd.lantern@1.0.0",
+  "seed": 1,
+  "params": {},
+  "style": "stylized",
+  "tags": [
+    "dnd",
+    "tavern",
+    "lantern",
+    "light"
+  ],
+  "usedIn": [
+    "D&D-стол (Ойынхана): карта локаций"
+  ],
+  "version": "1.0.0",
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "create-draft",
+      "by": "claude",
+      "note": "выгружено из D&D-стола"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 48,
+    "meshes": 3,
+    "size": {
+      "x": 0.47,
+      "y": 2.2,
+      "z": 0.24
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd_tavern.beam",
+      "texture": "tex/models/dnd_tavern.beam.png"
+    },
+    {
+      "slot": "dnd_tavern.iron",
+      "texture": "tex/models/dnd_tavern.iron.png"
+    },
+    {
+      "slot": "dnd_tavern.lamp",
+      "texture": "tex/models/dnd_tavern.lamp.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.lantern@1.0.0",
+    "geometryHash": "4e2e2c18"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/dnd.lantern/1.0.0.png",
+  "report": "reports/dnd.lantern/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

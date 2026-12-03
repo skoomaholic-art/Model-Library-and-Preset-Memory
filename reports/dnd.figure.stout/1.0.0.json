@@ -1,0 +1,104 @@
+{
+  "id": "dnd.figure.stout",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:22.474Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.stout@1.0.0"
+  ],
+  "genMs": 25,
+  "metrics": {
+    "meshes": 28,
+    "materials": 12,
+    "triangles": 3744,
+    "vertices": 11232,
+    "slots": [
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_top",
+      "dnd_figure.cloth_wrap",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.hair",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_wrap",
+      "dnd_figure.lip",
+      "dnd_figure.metal_gold",
+      "dnd_figure.stout_skin",
+      "dnd_figure.wood_haft"
+    ],
+    "size": {
+      "x": 0.231,
+      "y": 1.18,
+      "z": 0.249
+    },
+    "box": {
+      "min": [
+        -0.117,
+        -0.003,
+        -0.11
+      ],
+      "max": [
+        0.115,
+        1.177,
+        0.139
+      ]
+    },
+    "drawCallsEstimate": 28
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.231,
+        "y": 1.18,
+        "z": 0.249
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "a10e4f22"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 3744,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_top",
+        "dnd_figure.cloth_wrap",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.hair",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_wrap",
+        "dnd_figure.lip",
+        "dnd_figure.metal_gold",
+        "dnd_figure.stout_skin",
+        "dnd_figure.wood_haft"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.stout/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

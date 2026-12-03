@@ -1,0 +1,112 @@
+{
+  "id": "dnd.figure.hill_dwarf",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:15.117Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.hill_dwarf@1.0.0"
+  ],
+  "genMs": 27,
+  "metrics": {
+    "meshes": 31,
+    "materials": 15,
+    "triangles": 3914,
+    "vertices": 11742,
+    "slots": [
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_robe",
+      "dnd_figure.cloth_tabard",
+      "dnd_figure.cloth_top",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.hair",
+      "dnd_figure.hill_dwarf_skin",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal",
+      "dnd_figure.metal_gold",
+      "dnd_figure.wood_haft",
+      "dnd_figure.wood_shield"
+    ],
+    "size": {
+      "x": 0.486,
+      "y": 1.209,
+      "z": 0.752
+    },
+    "box": {
+      "min": [
+        -0.236,
+        -0.01,
+        -0.236
+      ],
+      "max": [
+        0.251,
+        1.199,
+        0.516
+      ]
+    },
+    "drawCallsEstimate": 31
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.486,
+        "y": 1.209,
+        "z": 0.752
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "35f343bf"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 3914,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_robe",
+        "dnd_figure.cloth_tabard",
+        "dnd_figure.cloth_top",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.hair",
+        "dnd_figure.hill_dwarf_skin",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal",
+        "dnd_figure.metal_gold",
+        "dnd_figure.wood_haft",
+        "dnd_figure.wood_shield"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.hill_dwarf/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "центр не в 0 (x=0.01, z=0.14)"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "dnd.barrel",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:00.475Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.barrel@1.0.0"
+  },
+  "chain": [
+    "dnd.barrel@1.0.0"
+  ],
+  "genMs": 28,
+  "metrics": {
+    "meshes": 3,
+    "materials": 3,
+    "triangles": 1480,
+    "vertices": 4440,
+    "slots": [
+      "dnd_tavern.iron",
+      "dnd_tavern.wood",
+      "dnd_tavern.wood_dark"
+    ],
+    "size": {
+      "x": 0.823,
+      "y": 1,
+      "z": 0.81
+    },
+    "box": {
+      "min": [
+        -0.412,
+        0,
+        -0.405
+      ],
+      "max": [
+        0.412,
+        1,
+        0.405
+      ]
+    },
+    "drawCallsEstimate": 3
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.823,
+        "y": 1,
+        "z": 0.81
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "61e0ea2e"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 1480,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_tavern.iron",
+        "dnd_tavern.wood",
+        "dnd_tavern.wood_dark"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.barrel/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

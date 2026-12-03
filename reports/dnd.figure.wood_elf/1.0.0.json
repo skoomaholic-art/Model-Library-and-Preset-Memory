@@ -1,0 +1,110 @@
+{
+  "id": "dnd.figure.wood_elf",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:23.685Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.wood_elf@1.0.0"
+  ],
+  "genMs": 25,
+  "metrics": {
+    "meshes": 30,
+    "materials": 14,
+    "triangles": 2978,
+    "vertices": 8934,
+    "slots": [
+      "dnd_figure.cloth_cloak",
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_top",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.feather",
+      "dnd_figure.hair",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal_gold",
+      "dnd_figure.string",
+      "dnd_figure.wood_elf_skin",
+      "dnd_figure.wood_haft"
+    ],
+    "size": {
+      "x": 0.652,
+      "y": 1.817,
+      "z": 0.442
+    },
+    "box": {
+      "min": [
+        -0.272,
+        0.007,
+        -0.295
+      ],
+      "max": [
+        0.38,
+        1.825,
+        0.147
+      ]
+    },
+    "drawCallsEstimate": 30
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.652,
+        "y": 1.817,
+        "z": 0.442
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "e4c2ce03"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 2978,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_cloak",
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_top",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.feather",
+        "dnd_figure.hair",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal_gold",
+        "dnd_figure.string",
+        "dnd_figure.wood_elf_skin",
+        "dnd_figure.wood_haft"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.wood_elf/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "центр не в 0 (x=0.05, z=-0.07)"
+  ]
+}

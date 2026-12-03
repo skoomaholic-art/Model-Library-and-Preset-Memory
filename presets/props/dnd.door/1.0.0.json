@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd.door",
+  "title": "Дверь в проёме стены",
+  "category": "props",
+  "generator": "dnd.door@1.0.0",
+  "seed": 1,
+  "params": {
+    "alongX": true
+  },
+  "style": "stylized",
+  "tags": [
+    "dnd",
+    "tavern",
+    "door"
+  ],
+  "usedIn": [
+    "D&D-стол (Ойынхана): карта локаций"
+  ],
+  "version": "1.0.0",
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "create-draft",
+      "by": "claude",
+      "note": "выгружено из D&D-стола"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 84,
+    "meshes": 3,
+    "size": {
+      "x": 1.532,
+      "y": 1.895,
+      "z": 0.2
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd_tavern.beam",
+      "texture": "tex/models/dnd_tavern.beam.png"
+    },
+    {
+      "slot": "dnd_tavern.door",
+      "texture": "tex/models/dnd_tavern.door.png"
+    },
+    {
+      "slot": "dnd_tavern.iron",
+      "texture": "tex/models/dnd_tavern.iron.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.door@1.0.0",
+    "geometryHash": "b523cd8e"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/dnd.door/1.0.0.png",
+  "report": "reports/dnd.door/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

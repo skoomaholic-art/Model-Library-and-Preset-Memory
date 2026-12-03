@@ -1,0 +1,88 @@
+{
+  "id": "dnd.wine",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:33.194Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.wine@1.0.0"
+  },
+  "chain": [
+    "dnd.wine@1.0.0"
+  ],
+  "genMs": 27,
+  "metrics": {
+    "meshes": 4,
+    "materials": 4,
+    "triangles": 696,
+    "vertices": 2088,
+    "slots": [
+      "dnd_tavern.bottle_glass",
+      "dnd_tavern.seal_wax",
+      "dnd_tavern.wood",
+      "dnd_tavern.wood_dark"
+    ],
+    "size": {
+      "x": 0.92,
+      "y": 1.01,
+      "z": 0.966
+    },
+    "box": {
+      "min": [
+        -0.46,
+        0,
+        -0.483
+      ],
+      "max": [
+        0.46,
+        1.01,
+        0.483
+      ]
+    },
+    "drawCallsEstimate": 4
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.92,
+        "y": 1.01,
+        "z": 0.966
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "20762c3f"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 696,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_tavern.bottle_glass",
+        "dnd_tavern.seal_wax",
+        "dnd_tavern.wood",
+        "dnd_tavern.wood_dark"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.wine/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

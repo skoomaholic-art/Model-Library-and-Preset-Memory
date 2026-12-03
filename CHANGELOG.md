@@ -1,4 +1,8 @@
 # Changelog
+## 2026-12-03 — модели D&D-стола (review)
+- Генераторы `models/people/dnd.figure.js`, `models/props/dnd.tavern.js`, `models/props/dnd.d20.js` — выгружены из игры D-D.
+- 30 пресетов на проверке (review): 14 рас `dnd.figure.*`, NPC `dnd.npc.bruno|marta|fenn`, враг `dnd.enemy.bandit`, предметы `dnd.crate`, `dnd.barrel`, `dnd.barrel.oil`, `dnd.table`, `dnd.table.small`, `dnd.bar`, `dnd.cart`, `dnd.door`, `dnd.wine`, `dnd.hatch`, `dnd.lantern`, `dnd.d20`. Технические проверки пройдены, превью 6 ракурсов; утверждение — за владельцем.
+- Проверка рига в студии пока знает только четвероногого, поэтому у фигурок риг двуногого (`hips, spine, neck, head, upperArm*, foreArm*, thigh*, shin*`) в отчёте не проверялся.
 ## 2026-12-03 — утверждение
 - Все 12 пилотных пресетов утверждены владельцем (approved).
 

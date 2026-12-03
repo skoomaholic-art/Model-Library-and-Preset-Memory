@@ -1,0 +1,104 @@
+{
+  "id": "dnd.figure.orc",
+  "version": "1.0.0",
+  "date": "2026-12-03T03:36:20.041Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "dnd.figure@1.0.0"
+  },
+  "chain": [
+    "dnd.figure.orc@1.0.0"
+  ],
+  "genMs": 22,
+  "metrics": {
+    "meshes": 30,
+    "materials": 12,
+    "triangles": 2852,
+    "vertices": 8556,
+    "slots": [
+      "dnd_figure.cloth_cloak",
+      "dnd_figure.cloth_pants",
+      "dnd_figure.cloth_top",
+      "dnd_figure.eye",
+      "dnd_figure.eye_white",
+      "dnd_figure.leather_belt",
+      "dnd_figure.leather_boot",
+      "dnd_figure.lip",
+      "dnd_figure.metal",
+      "dnd_figure.metal_gold",
+      "dnd_figure.orc_skin",
+      "dnd_figure.tusk"
+    ],
+    "size": {
+      "x": 0.879,
+      "y": 1.929,
+      "z": 0.812
+    },
+    "box": {
+      "min": [
+        -0.44,
+        -0.015,
+        -0.465
+      ],
+      "max": [
+        0.44,
+        1.914,
+        0.347
+      ]
+    },
+    "drawCallsEstimate": 30
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.879,
+        "y": 1.929,
+        "z": 0.812
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "1cee0b8e"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 2852,
+      "budget": 6000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "dnd_figure.cloth_cloak",
+        "dnd_figure.cloth_pants",
+        "dnd_figure.cloth_top",
+        "dnd_figure.eye",
+        "dnd_figure.eye_white",
+        "dnd_figure.leather_belt",
+        "dnd_figure.leather_boot",
+        "dnd_figure.lip",
+        "dnd_figure.metal",
+        "dnd_figure.metal_gold",
+        "dnd_figure.orc_skin",
+        "dnd_figure.tusk"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/dnd.figure.orc/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
