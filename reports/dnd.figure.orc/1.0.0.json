@@ -1,7 +1,7 @@
 {
   "id": "dnd.figure.orc",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:20.041Z",
+  "date": "2026-12-03T03:48:06.204Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -89,8 +89,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

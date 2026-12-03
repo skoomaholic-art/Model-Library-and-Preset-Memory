@@ -1,7 +1,7 @@
 {
   "id": "dnd.figure.high_elf",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:13.830Z",
+  "date": "2026-12-03T03:47:59.525Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.figure.high_elf@1.0.0"
   ],
-  "genMs": 33,
+  "genMs": 27,
   "metrics": {
     "meshes": 30,
     "materials": 15,
@@ -95,8 +95,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

@@ -1,7 +1,7 @@
 {
   "id": "dnd.figure.half_elf",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:11.248Z",
+  "date": "2026-12-03T03:47:56.815Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.figure.half_elf@1.0.0"
   ],
-  "genMs": 27,
+  "genMs": 22,
   "metrics": {
     "meshes": 31,
     "materials": 15,
@@ -95,8 +95,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

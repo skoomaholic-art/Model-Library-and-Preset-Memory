@@ -349,7 +349,7 @@
   // шарниры фигурки → имена рига двуногого студии
   const JMAP = { hips: 'hips', spine: 'spine', neck: 'neck', head: 'head', shL: 'upperArmL', elL: 'foreArmL', shR: 'upperArmR', elR: 'foreArmR', thL: 'thighL', knL: 'shinL', thR: 'thighR', knR: 'shinR', tail: 'tail' };
   P3D.defineGenerator({
-    id: 'dnd.figure', version: '1.0.0', category: 'people', budget: { lod0: 6000, lod1: 3000, lod2: 1200 },
+    id: 'dnd.figure', version: '1.0.0', category: 'people', rig: 'biped', budget: { lod0: 6000, lod1: 3000, lod2: 1200 },
     description: 'Фигурка D&D 5e: раса (рост и приметы по книге 2014 года), пол, класс (одежда и оружие), волосы, сложение; риг двуногого и анимации',
     params: {
       race: { type: 'enum', values: RACES_3D, default: 'human' },

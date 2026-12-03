@@ -1,7 +1,7 @@
 {
   "id": "dnd.npc.fenn",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:28.443Z",
+  "date": "2026-12-03T03:48:14.226Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -87,8 +87,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

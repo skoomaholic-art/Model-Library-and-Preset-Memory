@@ -1,7 +1,7 @@
 {
   "id": "dnd.figure.tiefling",
   "version": "1.0.0",
-  "date": "2026-12-03T03:35:49.693Z",
+  "date": "2026-12-03T03:48:10.212Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.figure.tiefling@1.0.0"
   ],
-  "genMs": 34,
+  "genMs": 26,
   "metrics": {
     "meshes": 33,
     "materials": 16,
@@ -97,8 +97,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

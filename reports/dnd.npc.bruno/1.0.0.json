@@ -1,7 +1,7 @@
 {
   "id": "dnd.npc.bruno",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:27.257Z",
+  "date": "2026-12-03T03:48:12.938Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.npc.bruno@1.0.0"
   ],
-  "genMs": 21,
+  "genMs": 19,
   "metrics": {
     "meshes": 24,
     "materials": 10,
@@ -85,8 +85,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

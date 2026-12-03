@@ -1,7 +1,7 @@
 {
   "id": "dnd.figure.mountain_dwarf",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:18.825Z",
+  "date": "2026-12-03T03:48:04.907Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.figure.mountain_dwarf@1.0.0"
   ],
-  "genMs": 36,
+  "genMs": 22,
   "metrics": {
     "meshes": 32,
     "materials": 12,
@@ -89,8 +89,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

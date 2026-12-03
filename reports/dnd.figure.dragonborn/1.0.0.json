@@ -1,7 +1,7 @@
 {
   "id": "dnd.figure.dragonborn",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:08.709Z",
+  "date": "2026-12-03T03:47:54.143Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.figure.dragonborn@1.0.0"
   ],
-  "genMs": 25,
+  "genMs": 24,
   "metrics": {
     "meshes": 32,
     "materials": 12,
@@ -89,8 +89,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

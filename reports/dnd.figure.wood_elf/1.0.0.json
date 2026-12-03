@@ -1,7 +1,7 @@
 {
   "id": "dnd.figure.wood_elf",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:23.685Z",
+  "date": "2026-12-03T03:48:11.578Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.figure.wood_elf@1.0.0"
   ],
-  "genMs": 25,
+  "genMs": 24,
   "metrics": {
     "meshes": 30,
     "materials": 14,
@@ -93,8 +93,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,

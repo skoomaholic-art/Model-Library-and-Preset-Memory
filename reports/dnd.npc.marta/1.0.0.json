@@ -1,7 +1,7 @@
 {
   "id": "dnd.npc.marta",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:29.606Z",
+  "date": "2026-12-03T03:48:15.568Z",
   "ok": true,
   "engine": {
     "studio": "2.0.0",
@@ -11,7 +11,7 @@
   "chain": [
     "dnd.npc.marta@1.0.0"
   ],
-  "genMs": 21,
+  "genMs": 20,
   "metrics": {
     "meshes": 25,
     "materials": 11,
@@ -87,8 +87,9 @@
       ]
     },
     "rig": {
+      "type": "biped",
       "ok": true,
-      "details": "без рига"
+      "missing": []
     },
     "visual": {
       "ok": true,
