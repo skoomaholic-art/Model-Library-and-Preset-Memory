@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.woodpile",
+  "version": "1.1.0",
+  "title": "Поленница колотых дров",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.woodpile/1.1.0.glb",
+    "sha1": "6cc8edab1dd6d913f5d2409936bf24ac856ecdcb"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 2478,
+    "meshes": 5,
+    "size": {
+      "x": 2.164,
+      "y": 1.137,
+      "z": 1.38
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "woodpile.bark"
+    },
+    {
+      "slot": "woodpile.boards"
+    },
+    {
+      "slot": "woodpile.end"
+    },
+    {
+      "slot": "woodpile.fill"
+    },
+    {
+      "slot": "woodpile.split"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c161d821"
+  },
+  "preview": "previews/nature.woodpile/1.1.0.jpg",
+  "report": "reports/nature.woodpile/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

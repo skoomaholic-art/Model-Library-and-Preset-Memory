@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "props.crate-planks",
+  "version": "1.1.0",
+  "title": "Ящик дощатый",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.crate-planks/1.1.0.glb",
+    "sha1": "132e7988c580c59a974751ddd145a353f94415c7"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 948,
+    "meshes": 1,
+    "size": {
+      "x": 0.82,
+      "y": 0.812,
+      "z": 0.82
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "box.crate"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "bd874a4e"
+  },
+  "preview": "previews/props.crate-planks/1.1.0.jpg",
+  "report": "reports/props.crate-planks/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

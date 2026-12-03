@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "props.kerosene-can",
+  "version": "1.1.0",
+  "title": "Бидон для керосина",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.kerosene-can/1.1.0.glb",
+    "sha1": "9c317b06fc632b9c14e914273da6739db8745ad8"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1788,
+    "meshes": 5,
+    "size": {
+      "x": 0.227,
+      "y": 0.396,
+      "z": 0.227
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "kerosene-can.body"
+    },
+    {
+      "slot": "kerosene-can.cap"
+    },
+    {
+      "slot": "kerosene-can.grip"
+    },
+    {
+      "slot": "kerosene-can.stencil"
+    },
+    {
+      "slot": "kerosene-can.wire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "46797942"
+  },
+  "preview": "previews/props.kerosene-can/1.1.0.jpg",
+  "report": "reports/props.kerosene-can/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

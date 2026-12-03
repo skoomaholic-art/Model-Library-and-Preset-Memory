@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.pz4",
+  "version": "1.1.0",
+  "title": "Pz.Kpfw. IV Ausf. F2/G",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.pz4/1.1.0.glb",
+    "sha1": "1c2c328d85430793ab0ab95f173de93febfaeac1"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 11880,
+    "meshes": 6,
+    "size": {
+      "x": 2.9,
+      "y": 2.693,
+      "z": 7.155
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "pz4.dark"
+    },
+    {
+      "slot": "pz4.decal"
+    },
+    {
+      "slot": "pz4.gear"
+    },
+    {
+      "slot": "pz4.hull"
+    },
+    {
+      "slot": "pz4.rubber"
+    },
+    {
+      "slot": "pz4.tracks"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "2a8a563e"
+  },
+  "preview": "previews/vehicles.pz4/1.1.0.jpg",
+  "report": "reports/vehicles.pz4/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

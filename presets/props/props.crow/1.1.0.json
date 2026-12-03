@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "props.crow",
+  "version": "1.1.0",
+  "title": "Серая ворона",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.crow/1.1.0.glb",
+    "sha1": "38b8be479fa57bb1b7891f68e985e13a4bc4135e"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1945,
+    "meshes": 4,
+    "size": {
+      "x": 0.133,
+      "y": 0.276,
+      "z": 0.489
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "crow.beak"
+    },
+    {
+      "slot": "crow.black"
+    },
+    {
+      "slot": "crow.eye"
+    },
+    {
+      "slot": "crow.grey"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "aa16060d"
+  },
+  "preview": "previews/props.crow/1.1.0.jpg",
+  "report": "reports/props.crow/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

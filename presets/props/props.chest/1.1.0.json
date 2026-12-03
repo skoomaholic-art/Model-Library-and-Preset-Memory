@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.chest",
+  "version": "1.1.0",
+  "title": "Сундук казахский",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.chest/1.1.0.glb",
+    "sha1": "aa3bb473520c2bc7a516b39026fed1d7840428b0"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1112,
+    "meshes": 3,
+    "size": {
+      "x": 0.964,
+      "y": 0.55,
+      "z": 0.575
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "chest.iron"
+    },
+    {
+      "slot": "chest.tin"
+    },
+    {
+      "slot": "chest.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "ed021c49"
+  },
+  "preview": "previews/props.chest/1.1.0.jpg",
+  "report": "reports/props.chest/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

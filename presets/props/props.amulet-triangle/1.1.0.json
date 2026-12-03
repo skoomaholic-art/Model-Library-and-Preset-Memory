@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "props.amulet-triangle",
+  "version": "1.1.0",
+  "title": "Амулет-оберег треугольный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.amulet-triangle/1.1.0.glb",
+    "sha1": "205231294643e5b852c0ebc934817989e655633d"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 2584,
+    "meshes": 6,
+    "size": {
+      "x": 0.08,
+      "y": 0.175,
+      "z": 0.013
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tumar.carnelian"
+    },
+    {
+      "slot": "tumar.cord"
+    },
+    {
+      "slot": "tumar.leather"
+    },
+    {
+      "slot": "tumar.plate"
+    },
+    {
+      "slot": "tumar.silver"
+    },
+    {
+      "slot": "tumar.tassel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b5950c1e"
+  },
+  "preview": "previews/props.amulet-triangle/1.1.0.jpg",
+  "report": "reports/props.amulet-triangle/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

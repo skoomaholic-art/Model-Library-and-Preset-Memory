@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.greatcoat-roll",
+  "version": "1.1.0",
+  "title": "Шинельная скатка",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.greatcoat-roll/1.1.0.glb",
+    "sha1": "6bd377240321eadcf6f507b9e0e041cb00834e91"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1704,
+    "meshes": 3,
+    "size": {
+      "x": 0.795,
+      "y": 0.104,
+      "z": 0.723
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "greatcoat-roll.end"
+    },
+    {
+      "slot": "greatcoat-roll.strap"
+    },
+    {
+      "slot": "greatcoat-roll.wool"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b505c2cb"
+  },
+  "preview": "previews/props.greatcoat-roll/1.1.0.jpg",
+  "report": "reports/props.greatcoat-roll/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

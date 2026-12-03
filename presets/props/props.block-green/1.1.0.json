@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "props.block-green",
+  "version": "1.1.0",
+  "title": "Блок-препятствие",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.block-green/1.1.0.glb",
+    "sha1": "96e1842fc3b2d366f60d81a9847ac1acdcf328ea"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 56,
+    "meshes": 1,
+    "size": {
+      "x": 1.006,
+      "y": 1,
+      "z": 1.006
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "box.green"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e387d1d6"
+  },
+  "preview": "previews/props.block-green/1.1.0.jpg",
+  "report": "reports/props.block-green/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

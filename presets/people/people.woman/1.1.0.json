@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "people.woman",
+  "version": "1.1.0",
+  "title": "Человек: женщина",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.woman/1.1.0.glb",
+    "sha1": "8b272691088ebb1f678e8d04e444b1691111a020"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "people"
+  ],
+  "measured": {
+    "triangles": 3140,
+    "meshes": 18,
+    "size": {
+      "x": 0.579,
+      "y": 1.809,
+      "z": 0.333
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "person.boots"
+    },
+    {
+      "slot": "person.coat-civil"
+    },
+    {
+      "slot": "person.eye"
+    },
+    {
+      "slot": "person.fur"
+    },
+    {
+      "slot": "person.hair"
+    },
+    {
+      "slot": "person.mouth"
+    },
+    {
+      "slot": "person.skin"
+    },
+    {
+      "slot": "person.trousers"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "31ae8a5e"
+  },
+  "preview": "previews/people.woman/1.1.0.jpg",
+  "report": "reports/people.woman/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная"
+    }
+  ],
+  "previous": "1.0.0"
+}

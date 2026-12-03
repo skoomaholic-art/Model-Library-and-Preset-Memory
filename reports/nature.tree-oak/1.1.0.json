@@ -1,0 +1,67 @@
+{
+ "id": "nature.tree-oak",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:56.998750",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 2904,
+  "vertices": 8712,
+  "slots": [
+   "tree-oak.bark",
+   "tree-oak.leaves"
+  ],
+  "size": {
+   "x": 13.832,
+   "y": 14.037,
+   "z": 17.069
+  },
+  "box": {
+   "min": [
+    -6.637,
+    -0.049,
+    -9.75
+   ],
+   "max": [
+    7.195,
+    13.989,
+    7.319
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 13.832,
+    "y": 14.037,
+    "z": 17.069
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "aa43dc33",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.tree-oak/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.049)"
+ ],
+ "warnings": []
+}

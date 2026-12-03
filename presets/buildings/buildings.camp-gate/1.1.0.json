@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.camp-gate",
+  "version": "1.1.0",
+  "title": "Ворота лагеря военнопленных",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.camp-gate/1.1.0.glb",
+    "sha1": "3b67b1942698f1213cde5b4599c61e6703578e39"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 5464,
+    "meshes": 7,
+    "size": {
+      "x": 11.34,
+      "y": 5.142,
+      "z": 4.59
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "camp-gate.ao"
+    },
+    {
+      "slot": "camp-gate.iron"
+    },
+    {
+      "slot": "camp-gate.paint"
+    },
+    {
+      "slot": "camp-gate.roof"
+    },
+    {
+      "slot": "camp-gate.sign"
+    },
+    {
+      "slot": "camp-gate.timber"
+    },
+    {
+      "slot": "camp-gate.wire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "bad95ba1"
+  },
+  "preview": "previews/buildings.camp-gate/1.1.0.jpg",
+  "report": "reports/buildings.camp-gate/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.t34-wreck",
+  "version": "1.1.0",
+  "title": "Подбитый Т-34-76 обр. 1942",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.t34-wreck/1.1.0.glb",
+    "sha1": "8937af3ef57ec602b37cff83eb9e76b1c5a91d7a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 10280,
+    "meshes": 8,
+    "size": {
+      "x": 5.598,
+      "y": 3.114,
+      "z": 8.251
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "t34-wreck.burnt"
+    },
+    {
+      "slot": "t34-wreck.dark"
+    },
+    {
+      "slot": "t34-wreck.gear"
+    },
+    {
+      "slot": "t34-wreck.hole"
+    },
+    {
+      "slot": "t34-wreck.hull"
+    },
+    {
+      "slot": "t34-wreck.rubber"
+    },
+    {
+      "slot": "t34-wreck.soot"
+    },
+    {
+      "slot": "t34-wreck.tracks"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "253a09a5"
+  },
+  "preview": "previews/vehicles.t34-wreck/1.1.0.jpg",
+  "report": "reports/vehicles.t34-wreck/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

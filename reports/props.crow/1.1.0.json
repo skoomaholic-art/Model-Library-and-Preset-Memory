@@ -1,0 +1,67 @@
+{
+ "id": "props.crow",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:48.996861",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1945,
+  "vertices": 5835,
+  "slots": [
+   "crow.beak",
+   "crow.black",
+   "crow.eye",
+   "crow.grey"
+  ],
+  "size": {
+   "x": 0.133,
+   "y": 0.276,
+   "z": 0.489
+  },
+  "box": {
+   "min": [
+    -0.067,
+    0,
+    -0.244
+   ],
+   "max": [
+    0.067,
+    0.276,
+    0.244
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.133,
+    "y": 0.276,
+    "z": 0.489
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "aa16060d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.crow/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

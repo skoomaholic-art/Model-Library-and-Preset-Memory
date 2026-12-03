@@ -1,0 +1,68 @@
+{
+ "id": "props.kerosene-can",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:49.363635",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 1788,
+  "vertices": 5364,
+  "slots": [
+   "kerosene-can.body",
+   "kerosene-can.cap",
+   "kerosene-can.grip",
+   "kerosene-can.stencil",
+   "kerosene-can.wire"
+  ],
+  "size": {
+   "x": 0.227,
+   "y": 0.396,
+   "z": 0.227
+  },
+  "box": {
+   "min": [
+    -0.114,
+    0,
+    -0.114
+   ],
+   "max": [
+    0.114,
+    0.396,
+    0.114
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.227,
+    "y": 0.396,
+    "z": 0.227
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "46797942",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.kerosene-can/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

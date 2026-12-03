@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.stuka",
+  "version": "1.1.0",
+  "title": "Пикировщик Ju 87 D «Штука»",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.stuka/1.1.0.glb",
+    "sha1": "d2dc156cfa143b414a7dadab4a8d8cbdf998dd3b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 3132,
+    "meshes": 6,
+    "size": {
+      "x": 13.8,
+      "y": 4.085,
+      "z": 11.807
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "stuka.dark"
+    },
+    {
+      "slot": "stuka.decal"
+    },
+    {
+      "slot": "stuka.glass"
+    },
+    {
+      "slot": "stuka.top"
+    },
+    {
+      "slot": "stuka.under"
+    },
+    {
+      "slot": "stuka.yellow"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5d8b7041"
+  },
+  "preview": "previews/vehicles.stuka/1.1.0.jpg",
+  "report": "reports/vehicles.stuka/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

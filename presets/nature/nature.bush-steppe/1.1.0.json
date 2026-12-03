@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.bush-steppe",
+  "version": "1.1.0",
+  "title": "Караганник",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.bush-steppe/1.1.0.glb",
+    "sha1": "fd0c55c6d0424444c28cd783da8f4876c788f694"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 776,
+    "meshes": 2,
+    "size": {
+      "x": 1.845,
+      "y": 1.376,
+      "z": 1.705
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "bush-steppe.leaves"
+    },
+    {
+      "slot": "bush-steppe.twigs"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "1b7980ef"
+  },
+  "preview": "previews/nature.bush-steppe/1.1.0.jpg",
+  "report": "reports/nature.bush-steppe/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

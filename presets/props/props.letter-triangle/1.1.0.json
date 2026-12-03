@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "props.letter-triangle",
+  "version": "1.1.0",
+  "title": "Солдатское письмо-треугольник",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.letter-triangle/1.1.0.glb",
+    "sha1": "79caf84d0af302070fc60796bb1c9875fe3e9c8a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 86,
+    "meshes": 1,
+    "size": {
+      "x": 0.122,
+      "y": 0.003,
+      "z": 0.061
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "letter-triangle.paper"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a0a6d04b"
+  },
+  "preview": "previews/props.letter-triangle/1.1.0.jpg",
+  "report": "reports/props.letter-triangle/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

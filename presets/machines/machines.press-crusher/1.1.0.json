@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "machines.press-crusher",
+  "version": "1.1.0",
+  "title": "Пресс-дробилка",
+  "category": "machines",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/machines.press-crusher/1.1.0.glb",
+    "sha1": "f53a5ab5efc8de62bbb774dec0c411f2608a2374"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "machines"
+  ],
+  "measured": {
+    "triangles": 228,
+    "meshes": 1,
+    "size": {
+      "x": 2.024,
+      "y": 1.018,
+      "z": 2.024
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "box.crusher"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5b345f1f"
+  },
+  "preview": "previews/machines.press-crusher/1.1.0.jpg",
+  "report": "reports/machines.press-crusher/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

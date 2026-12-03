@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "props.ration-tin",
+  "version": "1.1.0",
+  "title": "Банка говяжьей тушёнки",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.ration-tin/1.1.0.glb",
+    "sha1": "bbcc8d258582ec2d54bfbcd463393dfca010bd79"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1344,
+    "meshes": 2,
+    "size": {
+      "x": 0.106,
+      "y": 0.115,
+      "z": 0.106
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "ration-tin.label"
+    },
+    {
+      "slot": "ration-tin.tin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "eb43a804"
+  },
+  "preview": "previews/props.ration-tin/1.1.0.jpg",
+  "report": "reports/props.ration-tin/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

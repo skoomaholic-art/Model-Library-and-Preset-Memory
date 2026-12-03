@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "props.notebook",
+  "version": "1.1.0",
+  "title": "Потрёпанный блокнот с карандашом",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.notebook/1.1.0.glb",
+    "sha1": "55e0e98dd0563c8b88193b78575813db598c8b8c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 784,
+    "meshes": 6,
+    "size": {
+      "x": 0.146,
+      "y": 0.021,
+      "z": 0.098
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "notebook.cover"
+    },
+    {
+      "slot": "notebook.graphite"
+    },
+    {
+      "slot": "notebook.pages"
+    },
+    {
+      "slot": "notebook.pencil"
+    },
+    {
+      "slot": "notebook.spine"
+    },
+    {
+      "slot": "notebook.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7640e799"
+  },
+  "preview": "previews/props.notebook/1.1.0.jpg",
+  "report": "reports/props.notebook/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

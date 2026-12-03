@@ -1,0 +1,66 @@
+{
+ "id": "machines.press-crusher",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:54.713833",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 228,
+  "vertices": 684,
+  "slots": [
+   "box.crusher"
+  ],
+  "size": {
+   "x": 2.024,
+   "y": 1.018,
+   "z": 2.024
+  },
+  "box": {
+   "min": [
+    -1.012,
+    -0.5,
+    -1.012
+   ],
+   "max": [
+    1.012,
+    0.518,
+    1.012
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.024,
+    "y": 1.018,
+    "z": 2.024
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5b345f1f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/machines.press-crusher/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.5)"
+ ],
+ "warnings": []
+}

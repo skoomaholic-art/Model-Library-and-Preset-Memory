@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.sunflower-field",
+  "version": "1.1.0",
+  "title": "Куст поникших подсолнухов",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.sunflower-field/1.1.0.glb",
+    "sha1": "ddc1777b70cf55e5d15fb9b059ca31294a6b2b5b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 950,
+    "meshes": 2,
+    "size": {
+      "x": 0.831,
+      "y": 1,
+      "z": 0.875
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sunflower-field.cards"
+    },
+    {
+      "slot": "sunflower-field.stem"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "2ffc51ad"
+  },
+  "preview": "previews/nature.sunflower-field/1.1.0.jpg",
+  "report": "reports/nature.sunflower-field/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.copper-rings",
+  "version": "1.1.0",
+  "title": "Три медных кольца",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.copper-rings/1.1.0.glb",
+    "sha1": "3807da36e3ae3388a96672d5cc3065ca1f097d8b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1776,
+    "meshes": 3,
+    "size": {
+      "x": 0.049,
+      "y": 0.017,
+      "z": 0.047
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "copper-rings.copper"
+    },
+    {
+      "slot": "copper-rings.engraved"
+    },
+    {
+      "slot": "copper-rings.wire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d4762579"
+  },
+  "preview": "previews/props.copper-rings/1.1.0.jpg",
+  "report": "reports/props.copper-rings/1.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    }
+  ],
+  "previous": "1.0.0"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "vehicles.pz4",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:41.999250",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 11880,
+  "vertices": 35640,
+  "slots": [
+   "pz4.dark",
+   "pz4.decal",
+   "pz4.gear",
+   "pz4.hull",
+   "pz4.rubber",
+   "pz4.tracks"
+  ],
+  "size": {
+   "x": 2.9,
+   "y": 2.693,
+   "z": 7.155
+  },
+  "box": {
+   "min": [
+    -1.45,
+    -0.003,
+    -3.2
+   ],
+   "max": [
+    1.45,
+    2.69,
+    3.955
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.9,
+    "y": 2.693,
+    "z": 7.155
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "2a8a563e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.pz4/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}
