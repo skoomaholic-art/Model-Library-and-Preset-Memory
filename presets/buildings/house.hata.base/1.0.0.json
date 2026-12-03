@@ -37,8 +37,9 @@
   "status": "review",
   "source": {
     "type": "original-procedural",
-    "license": "TBD",
-    "origin": "Procedural 3D Studio"
+    "license": "CC-BY-NC-4.0",
+    "origin": "Procedural 3D Studio",
+    "author": "skoomaholic-art"
   },
   "history": [
     {
