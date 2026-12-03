@@ -1,0 +1,68 @@
+{
+ "id": "props.lantern-signal",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:31.651056",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 2168,
+  "vertices": 1558,
+  "slots": [
+   "lantern-signal.body",
+   "lantern-signal.green",
+   "lantern-signal.lens",
+   "lantern-signal.red",
+   "lantern-signal.trim"
+  ],
+  "size": {
+   "x": 0.149,
+   "y": 0.29,
+   "z": 0.168
+  },
+  "box": {
+   "min": [
+    -0.075,
+    0,
+    -0.084
+   ],
+   "max": [
+    0.075,
+    0.29,
+    0.084
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.149,
+    "y": 0.29,
+    "z": 0.168
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "106b22de",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.lantern-signal/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

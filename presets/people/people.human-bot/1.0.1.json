@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-bot",
+  "version": "1.0.1",
+  "title": "Человек-робот",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-bot/1.0.1.glb",
+    "sha1": "9c9ae2f257bcaac16c57b8639c2fb324c1ef1b5e"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1248,
+    "meshes": 16,
+    "size": {
+      "x": 0.547,
+      "y": 1.814,
+      "z": 0.277
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.pants.bot"
+    },
+    {
+      "slot": "human.shirt.bot"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7342d132"
+  },
+  "preview": "previews/people.human-bot/1.0.1.jpg",
+  "report": "reports/people.human-bot/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 1.13 → 0.03 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

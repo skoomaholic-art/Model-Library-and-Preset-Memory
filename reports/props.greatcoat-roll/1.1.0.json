@@ -1,7 +1,7 @@
 {
  "id": "props.greatcoat-roll",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:47.182353",
+ "date": "2026-12-03T11:53:00.449045",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 3,
   "materials": 3,
   "triangles": 1704,
-  "vertices": 5112,
+  "vertices": 1596,
   "slots": [
    "greatcoat-roll.end",
    "greatcoat-roll.strap",
@@ -52,7 +52,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "b505c2cb",
+   "hash": "bd912344",
    "note": "файл GLB фиксирован"
   },
   "visual": {

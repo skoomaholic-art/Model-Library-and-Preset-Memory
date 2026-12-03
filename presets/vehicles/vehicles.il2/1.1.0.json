@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/vehicles.il2/1.1.0.glb",
-    "sha1": "d98d4e8dc9b5dd0469ec6f1f85da8168842b9618"
+    "sha1": "011bff02d5deb7b087ebda92eb1cecbf78ddc039"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -44,14 +44,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "51814e64"
+    "geometryHash": "c998b7a6"
   },
   "preview": "previews/vehicles.il2/1.1.0.jpg",
   "report": "reports/vehicles.il2/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -64,7 +64,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.52 → 0.29 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

@@ -1,7 +1,7 @@
 {
  "id": "nature.woodpile",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:41.583893",
+ "date": "2026-12-03T11:52:56.553514",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 5,
   "materials": 5,
   "triangles": 2478,
-  "vertices": 7434,
+  "vertices": 4698,
   "slots": [
    "woodpile.bark",
    "woodpile.boards",
@@ -54,7 +54,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "c161d821",
+   "hash": "5bc31a4b",
    "note": "файл GLB фиксирован"
   },
   "visual": {

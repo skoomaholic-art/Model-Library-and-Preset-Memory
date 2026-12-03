@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.zis5",
+  "version": "1.0.1",
+  "title": "Грузовик ЗИС-5В «Захар»",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.zis5/1.0.1.glb",
+    "sha1": "3369d9a9367572926d268f06552b1173b821f3b9"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 4612,
+    "meshes": 7,
+    "size": {
+      "x": 2.275,
+      "y": 2.185,
+      "z": 6.1
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "zis5.body"
+    },
+    {
+      "slot": "zis5.cab"
+    },
+    {
+      "slot": "zis5.chassis"
+    },
+    {
+      "slot": "zis5.chrome"
+    },
+    {
+      "slot": "zis5.glass"
+    },
+    {
+      "slot": "zis5.tire"
+    },
+    {
+      "slot": "zis5.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e100e633"
+  },
+  "preview": "previews/vehicles.zis5/1.0.1.jpg",
+  "report": "reports/vehicles.zis5/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.45 → 0.23 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

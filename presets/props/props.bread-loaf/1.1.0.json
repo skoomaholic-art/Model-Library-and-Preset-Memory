@@ -42,10 +42,10 @@
   },
   "preview": "previews/props.bread-loaf/1.1.0.jpg",
   "report": "reports/props.bread-loaf/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -59,6 +59,12 @@
       "action": "improve",
       "by": "claude",
       "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

@@ -1,7 +1,7 @@
 {
  "id": "props.crow",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:48.996861",
+ "date": "2026-12-03T11:52:59.618033",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 4,
   "materials": 4,
   "triangles": 1945,
-  "vertices": 5835,
+  "vertices": 1858,
   "slots": [
    "crow.beak",
    "crow.black",
@@ -53,7 +53,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "aa16060d",
+   "hash": "3fc9e243",
    "note": "файл GLB фиксирован"
   },
   "visual": {

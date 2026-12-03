@@ -1,7 +1,7 @@
 {
  "id": "nature.tree-oak",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:56.998750",
+ "date": "2026-12-03T11:52:55.315682",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 2,
   "materials": 2,
   "triangles": 2904,
-  "vertices": 8712,
+  "vertices": 3707,
   "slots": [
    "tree-oak.bark",
    "tree-oak.leaves"
@@ -51,7 +51,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "aa43dc33",
+   "hash": "5c364480",
    "note": "файл GLB фиксирован"
   },
   "visual": {

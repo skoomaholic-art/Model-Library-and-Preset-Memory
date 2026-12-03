@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "people.fantasy-lightfoot",
+  "version": "1.0.1",
+  "title": "Персонаж фэнтези: полурослик-легконогий",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.fantasy-lightfoot/1.0.1.glb",
+    "sha1": "96ed0e005e621d2d9db585738bed537631dd2749"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 3648,
+    "meshes": 24,
+    "size": {
+      "x": 0.236,
+      "y": 0.97,
+      "z": 0.255
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.fig.cloth.pants"
+    },
+    {
+      "slot": "dnd.fig.cloth.top"
+    },
+    {
+      "slot": "dnd.fig.eye"
+    },
+    {
+      "slot": "dnd.fig.eye.white"
+    },
+    {
+      "slot": "dnd.fig.hair"
+    },
+    {
+      "slot": "dnd.fig.leather.belt"
+    },
+    {
+      "slot": "dnd.fig.lightfoot.skin"
+    },
+    {
+      "slot": "dnd.fig.lip"
+    },
+    {
+      "slot": "dnd.fig.metal.gold"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e7c6338d"
+  },
+  "preview": "previews/people.fantasy-lightfoot/1.0.1.jpg",
+  "report": "reports/people.fantasy-lightfoot/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.37 → 0.12 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

@@ -1,7 +1,7 @@
 {
  "id": "nature.tree-birch",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:39.614056",
+ "date": "2026-12-03T11:52:54.845357",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 3,
   "materials": 3,
   "triangles": 3094,
-  "vertices": 9282,
+  "vertices": 4949,
   "slots": [
    "tree-birch.bark",
    "tree-birch.clump",
@@ -52,7 +52,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "e22501d6",
+   "hash": "0b3531af",
    "note": "файл GLB фиксирован"
   },
   "visual": {

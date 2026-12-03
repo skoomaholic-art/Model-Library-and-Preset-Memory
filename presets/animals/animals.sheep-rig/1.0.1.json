@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.sheep-rig",
+  "version": "1.0.1",
+  "title": "Овца со скелетом",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.sheep-rig/1.0.1.glb",
+    "sha1": "19446acae3f6650fbd620a8e963c351da3dd0f43"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals"
+  ],
+  "measured": {
+    "triangles": 2114,
+    "meshes": 19,
+    "size": {
+      "x": 1.287,
+      "y": 0.96,
+      "z": 0.557
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sheep.eye"
+    },
+    {
+      "slot": "sheep.head"
+    },
+    {
+      "slot": "sheep.hoof"
+    },
+    {
+      "slot": "sheep.wool"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "40fedcb7"
+  },
+  "preview": "previews/animals.sheep-rig/1.0.1.jpg",
+  "report": "reports/animals.sheep-rig/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 1.85 → 0.08 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

@@ -1,7 +1,7 @@
 {
  "id": "nature.tree-spruce",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:40.051526",
+ "date": "2026-12-03T11:52:56.133927",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 3,
   "materials": 3,
   "triangles": 2610,
-  "vertices": 7830,
+  "vertices": 4833,
   "slots": [
    "tree-spruce.bark",
    "tree-spruce.core",
@@ -52,7 +52,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "3704c9aa",
+   "hash": "bd037960",
    "note": "файл GLB фиксирован"
   },
   "visual": {

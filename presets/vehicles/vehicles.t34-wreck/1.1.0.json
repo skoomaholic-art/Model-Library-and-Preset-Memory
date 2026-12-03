@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/vehicles.t34-wreck/1.1.0.glb",
-    "sha1": "8937af3ef57ec602b37cff83eb9e76b1c5a91d7a"
+    "sha1": "60b22cd53286390e57453e06c1d8c7b08ebb4304"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -53,14 +53,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "253a09a5"
+    "geometryHash": "b5f41a7a"
   },
   "preview": "previews/vehicles.t34-wreck/1.1.0.jpg",
   "report": "reports/vehicles.t34-wreck/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -73,7 +73,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 1.00 → 0.55 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

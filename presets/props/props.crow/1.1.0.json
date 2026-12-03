@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/props.crow/1.1.0.glb",
-    "sha1": "38b8be479fa57bb1b7891f68e985e13a4bc4135e"
+    "sha1": "a181aa67a3cf3bc61689beda87cf0e9b2fee91e2"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -41,14 +41,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "aa16060d"
+    "geometryHash": "3fc9e243"
   },
   "preview": "previews/props.crow/1.1.0.jpg",
   "report": "reports/props.crow/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -61,7 +61,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.19 → 0.08 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

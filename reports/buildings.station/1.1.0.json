@@ -1,7 +1,7 @@
 {
  "id": "buildings.station",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:39.173622",
+ "date": "2026-12-03T11:52:53.869011",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 9,
   "materials": 9,
   "triangles": 2766,
-  "vertices": 8298,
+  "vertices": 4189,
   "slots": [
    "station.ao",
    "station.brick",
@@ -58,7 +58,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "43bfa5d0",
+   "hash": "7d62011a",
    "note": "файл GLB фиксирован"
   },
   "visual": {

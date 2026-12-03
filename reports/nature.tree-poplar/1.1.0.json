@@ -1,7 +1,7 @@
 {
  "id": "nature.tree-poplar",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:57.413747",
+ "date": "2026-12-03T11:52:55.677324",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 2,
   "materials": 2,
   "triangles": 2328,
-  "vertices": 6984,
+  "vertices": 3206,
   "slots": [
    "tree-poplar.bark",
    "tree-poplar.leaves"
@@ -51,7 +51,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "dd9d4dbc",
+   "hash": "fcef87b6",
    "note": "файл GLB фиксирован"
   },
   "visual": {

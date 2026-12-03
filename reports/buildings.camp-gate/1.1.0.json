@@ -1,7 +1,7 @@
 {
  "id": "buildings.camp-gate",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:44.765098",
+ "date": "2026-12-03T11:52:53.445574",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 7,
   "materials": 7,
   "triangles": 5464,
-  "vertices": 16392,
+  "vertices": 9320,
   "slots": [
    "camp-gate.ao",
    "camp-gate.iron",
@@ -56,7 +56,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "bad95ba1",
+   "hash": "f6b6f993",
    "note": "файл GLB фиксирован"
   },
   "visual": {

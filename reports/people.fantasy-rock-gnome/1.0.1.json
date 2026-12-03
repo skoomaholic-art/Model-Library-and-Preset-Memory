@@ -1,0 +1,73 @@
+{
+ "id": "people.fantasy-rock-gnome",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:23.810803",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 10,
+  "triangles": 3152,
+  "vertices": 2532,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold",
+   "dnd.fig.rock_gnome.skin"
+  ],
+  "size": {
+   "x": 0.313,
+   "y": 1.04,
+   "z": 0.311
+  },
+  "box": {
+   "min": [
+    -0.156,
+    -0.002,
+    -0.136
+   ],
+   "max": [
+    0.156,
+    1.038,
+    0.175
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.313,
+    "y": 1.04,
+    "z": 0.311
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8523aa78",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-rock-gnome/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

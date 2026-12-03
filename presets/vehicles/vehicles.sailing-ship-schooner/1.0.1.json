@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-schooner",
+  "version": "1.0.1",
+  "title": "Парусный корабль: шхуна",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-schooner/1.0.1.glb",
+    "sha1": "e433d8e939fe4e11063a958f4f1fcde44a8f2fbf"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 22437,
+    "meshes": 63,
+    "size": {
+      "x": 6.333,
+      "y": 17.248,
+      "z": 23.322
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "03ac9ec2"
+  },
+  "preview": "previews/vehicles.sailing-ship-schooner/1.0.1.jpg",
+  "report": "reports/vehicles.sailing-ship-schooner/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 1.69 → 0.81 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

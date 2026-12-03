@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/people.soldier/1.1.0.glb",
-    "sha1": "f3a534cec0d03cfa60ddf6fe1afb8bd98e527b39"
+    "sha1": "dbe5e396cb25e4c1087d7945d058c3b2793664db"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -53,14 +53,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "6636af93"
+    "geometryHash": "8a3a7648"
   },
   "preview": "previews/people.soldier/1.1.0.jpg",
   "report": "reports/people.soldier/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -73,7 +73,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная; файл уменьшен без изменения вида: 2.34 → 0.12 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

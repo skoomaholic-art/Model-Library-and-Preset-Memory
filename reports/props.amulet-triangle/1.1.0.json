@@ -1,7 +1,7 @@
 {
  "id": "props.amulet-triangle",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:47.612718",
+ "date": "2026-12-03T11:52:58.827155",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 6,
   "materials": 6,
   "triangles": 2584,
-  "vertices": 7752,
+  "vertices": 3322,
   "slots": [
    "amulet-triangle.carnelian",
    "amulet-triangle.cord",
@@ -55,7 +55,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "b5950c1e",
+   "hash": "924c6b75",
    "note": "файл GLB фиксирован"
   },
   "visual": {

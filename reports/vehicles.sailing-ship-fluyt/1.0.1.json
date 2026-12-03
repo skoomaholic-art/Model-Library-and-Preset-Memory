@@ -1,0 +1,80 @@
+{
+ "id": "vehicles.sailing-ship-fluyt",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:41.815393",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 74,
+  "materials": 17,
+  "triangles": 25410,
+  "vertices": 29289,
+  "slots": [],
+  "size": {
+   "x": 10.16,
+   "y": 20.923,
+   "z": 28.165
+  },
+  "box": {
+   "min": [
+    -5.08,
+    -2.693,
+    -10.792
+   ],
+   "max": [
+    5.08,
+    18.229,
+    17.373
+   ]
+  },
+  "drawCallsEstimate": 74
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 10.16,
+    "y": 20.923,
+    "z": 28.165
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "85b4d3f5",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-fluyt/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-2.693)"
+ ],
+ "warnings": [
+  "mesh_10_instance_0: нет UV",
+  "mesh_10_instance_1: нет UV",
+  "mesh_10_instance_2: нет UV",
+  "mesh_10_instance_3: нет UV",
+  "mesh_10_instance_4: нет UV",
+  "mesh_10_instance_5: нет UV",
+  "mesh_11_instance_0: нет UV",
+  "mesh_11_instance_1: нет UV",
+  "mesh_11_instance_2: нет UV",
+  "mesh_11_instance_3: нет UV",
+  "mesh_11_instance_4: нет UV",
+  "mesh_11_instance_5: нет UV",
+  "extrasboat: нет UV",
+  "mesh_48: нет UV",
+  "mesh_49: нет UV"
+ ]
+}

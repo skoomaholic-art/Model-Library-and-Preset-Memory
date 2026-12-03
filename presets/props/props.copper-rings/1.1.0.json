@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/props.copper-rings/1.1.0.glb",
-    "sha1": "3807da36e3ae3388a96672d5cc3065ca1f097d8b"
+    "sha1": "67a3815801cfefd4e64e2376d9a1b2902d3812f2"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -38,14 +38,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "d4762579"
+    "geometryHash": "81300601"
   },
   "preview": "previews/props.copper-rings/1.1.0.jpg",
   "report": "reports/props.copper-rings/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -58,7 +58,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.17 → 0.05 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

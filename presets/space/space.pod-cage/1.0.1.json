@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "space.pod-cage",
+  "version": "1.0.1",
+  "title": "Клетка для капсулы",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.pod-cage/1.0.1.glb",
+    "sha1": "de2a2fc822976907e38c4d4a388549d4df47bb1d"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1996,
+    "meshes": 3,
+    "size": {
+      "x": 2.166,
+      "y": 2.127,
+      "z": 2.071
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "cage.plug"
+    },
+    {
+      "slot": "cage.rib"
+    },
+    {
+      "slot": "cage.root"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "455a7675"
+  },
+  "preview": "previews/space.pod-cage/1.0.1.jpg",
+  "report": "reports/space.pod-cage/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.15 → 0.04 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

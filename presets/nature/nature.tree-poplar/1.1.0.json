@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/nature.tree-poplar/1.1.0.glb",
-    "sha1": "48876a90ad9394334084dbf1a5351f205a05a982"
+    "sha1": "528d938d3de3526f2ad02d72a74c870abdcdc9a3"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -35,14 +35,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "dd9d4dbc"
+    "geometryHash": "fcef87b6"
   },
   "preview": "previews/nature.tree-poplar/1.1.0.jpg",
   "report": "reports/nature.tree-poplar/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -55,7 +55,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвет листве (была белой: цвет держался на картинке-фактуре)"
+      "note": "вернул цвет листве (была белой: цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.31 → 0.16 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

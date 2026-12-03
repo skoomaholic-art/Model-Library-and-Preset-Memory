@@ -1,0 +1,76 @@
+{
+ "id": "people.fantasy-class-bandit",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:14.915155",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 29,
+  "materials": 13,
+  "triangles": 3452,
+  "vertices": 2801,
+  "slots": [
+   "dnd.fig.cloth.cloak",
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.scarf",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.592,
+   "y": 1.742,
+   "z": 1.146
+  },
+  "box": {
+   "min": [
+    -0.296,
+    -0.0,
+    -0.32
+   ],
+   "max": [
+    0.296,
+    1.741,
+    0.826
+   ]
+  },
+  "drawCallsEstimate": 29
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.592,
+    "y": 1.742,
+    "z": 1.146
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "ecec1c0d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-bandit/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "machines.assault-machine",
+  "version": "1.0.1",
+  "title": "Боевая машина",
+  "category": "machines",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/machines.assault-machine/1.0.1.glb",
+    "sha1": "43478f7ae94556a0794429c456ce614464c29800"
+  },
+  "style": "stylized",
+  "tags": [
+    "machines",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 2112,
+    "meshes": 3,
+    "size": {
+      "x": 4.533,
+      "y": 7.156,
+      "z": 6.615
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "machine.body"
+    },
+    {
+      "slot": "machine.eye"
+    },
+    {
+      "slot": "machine.tentacle"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "ae870c92"
+  },
+  "preview": "previews/machines.assault-machine/1.0.1.jpg",
+  "report": "reports/machines.assault-machine/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.15 → 0.04 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

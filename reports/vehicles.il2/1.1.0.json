@@ -1,7 +1,7 @@
 {
  "id": "vehicles.il2",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:46.166727",
+ "date": "2026-12-03T11:53:01.616366",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 5,
   "materials": 5,
   "triangles": 5382,
-  "vertices": 16146,
+  "vertices": 7823,
   "slots": [
    "il2.dark",
    "il2.decal",
@@ -54,7 +54,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "51814e64",
+   "hash": "c998b7a6",
    "note": "файл GLB фиксирован"
   },
   "visual": {

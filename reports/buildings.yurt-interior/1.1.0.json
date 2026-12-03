@@ -1,7 +1,7 @@
 {
  "id": "buildings.yurt-interior",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:45.249977",
+ "date": "2026-12-03T11:52:54.365961",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 8,
   "materials": 8,
   "triangles": 9118,
-  "vertices": 27354,
+  "vertices": 11570,
   "slots": [
    "yurt-interior.chest",
    "yurt-interior.felt",
@@ -57,7 +57,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "b3b7190a",
+   "hash": "adbf04e6",
    "note": "файл GLB фиксирован"
   },
   "visual": {

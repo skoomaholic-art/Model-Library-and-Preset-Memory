@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/nature.tree-birch/1.1.0.glb",
-    "sha1": "dd81ca07075b1e1480977e743bf42ec0d512b97d"
+    "sha1": "ef4b9b9d42217d41040537b049962cc5f192462c"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -38,14 +38,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "e22501d6"
+    "geometryHash": "0b3531af"
   },
   "preview": "previews/nature.tree-birch/1.1.0.jpg",
   "report": "reports/nature.tree-birch/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -58,7 +58,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.41 → 0.24 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

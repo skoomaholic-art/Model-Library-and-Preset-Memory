@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/people.woman/1.1.0.glb",
-    "sha1": "8b272691088ebb1f678e8d04e444b1691111a020"
+    "sha1": "25e42c0e46148ffe4487c5e027cc222120cb222b"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -53,14 +53,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "31ae8a5e"
+    "geometryHash": "4364dac0"
   },
   "preview": "previews/people.woman/1.1.0.jpg",
   "report": "reports/people.woman/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -73,7 +73,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная; файл уменьшен без изменения вида: 2.34 → 0.12 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

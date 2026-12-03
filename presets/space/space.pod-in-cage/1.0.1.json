@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "space.pod-in-cage",
+  "version": "1.0.1",
+  "title": "Капсула в клетке",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.pod-in-cage/1.0.1.glb",
+    "sha1": "6926420589cd907b7f39cb379ab03774c685441a"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 5864,
+    "meshes": 9,
+    "size": {
+      "x": 2.166,
+      "y": 2.127,
+      "z": 2.071
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "cage.plug"
+    },
+    {
+      "slot": "cage.rib"
+    },
+    {
+      "slot": "cage.root"
+    },
+    {
+      "slot": "pod.bubble"
+    },
+    {
+      "slot": "pod.fitting"
+    },
+    {
+      "slot": "pod.glass"
+    },
+    {
+      "slot": "pod.glow"
+    },
+    {
+      "slot": "pod.sleeper"
+    },
+    {
+      "slot": "pod.tube"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "cf395ece"
+  },
+  "preview": "previews/space.pod-in-cage/1.0.1.jpg",
+  "report": "reports/space.pod-in-cage/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.43 → 0.13 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

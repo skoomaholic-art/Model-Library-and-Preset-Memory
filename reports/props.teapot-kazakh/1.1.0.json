@@ -1,7 +1,7 @@
 {
  "id": "props.teapot-kazakh",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:50.384701",
+ "date": "2026-12-03T11:53:01.211972",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 5,
   "materials": 5,
   "triangles": 1774,
-  "vertices": 5322,
+  "vertices": 1044,
   "slots": [
    "teapot-kazakh.glaze",
    "teapot-kazakh.lid",
@@ -54,7 +54,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "c25f621b",
+   "hash": "d587fd1c",
    "note": "файл GLB фиксирован"
   },
   "visual": {

@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/buildings.camp-gate/1.1.0.glb",
-    "sha1": "3b67b1942698f1213cde5b4599c61e6703578e39"
+    "sha1": "fb2809d52074f3a7543a74bd19b7b39a166cf82f"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -50,14 +50,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "bad95ba1"
+    "geometryHash": "f6b6f993"
   },
   "preview": "previews/buildings.camp-gate/1.1.0.jpg",
   "report": "reports/buildings.camp-gate/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -70,7 +70,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.53 → 0.34 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

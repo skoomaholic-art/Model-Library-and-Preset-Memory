@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-carrier",
+  "version": "1.0.1",
+  "title": "Человек: носитель",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-carrier/1.0.1.glb",
+    "sha1": "6caac073b9407aa99443fdc9e32042412c7ac432"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1684,
+    "meshes": 19,
+    "size": {
+      "x": 0.617,
+      "y": 1.828,
+      "z": 0.617
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.aura"
+    },
+    {
+      "slot": "human.eye"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.pants.carrier"
+    },
+    {
+      "slot": "human.shirt.carrier"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d8b2b395"
+  },
+  "preview": "previews/people.human-carrier/1.0.1.jpg",
+  "report": "reports/people.human-carrier/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 1.66 → 0.04 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

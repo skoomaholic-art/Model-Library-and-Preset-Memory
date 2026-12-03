@@ -1,0 +1,72 @@
+{
+ "id": "buildings.dugout",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:09.420458",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 7,
+  "triangles": 2136,
+  "vertices": 2352,
+  "slots": [
+   "dugout.bags",
+   "dugout.dark",
+   "dugout.earth",
+   "dugout.grass",
+   "dugout.iron",
+   "dugout.logs",
+   "dugout.planks"
+  ],
+  "size": {
+   "x": 4.275,
+   "y": 1.425,
+   "z": 4.553
+  },
+  "box": {
+   "min": [
+    -2.137,
+    -0.02,
+    -2.022
+   ],
+   "max": [
+    2.137,
+    1.405,
+    2.531
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.275,
+    "y": 1.425,
+    "z": 4.553
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a2b86d9f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.dugout/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_6: вырожденных граней 96 из 288"
+ ]
+}

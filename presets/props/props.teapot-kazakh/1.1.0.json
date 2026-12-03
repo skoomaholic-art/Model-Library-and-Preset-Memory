@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/props.teapot-kazakh/1.1.0.glb",
-    "sha1": "f0d9859d06d0a45a430c948ba94391e32eb28754"
+    "sha1": "37e04cfb5618ec4003044e4840132b571bae17dc"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -44,14 +44,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "c25f621b"
+    "geometryHash": "d587fd1c"
   },
   "preview": "previews/props.teapot-kazakh/1.1.0.jpg",
   "report": "reports/props.teapot-kazakh/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -64,7 +64,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.18 → 0.05 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

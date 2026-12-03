@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/props.kerosene-can/1.1.0.glb",
-    "sha1": "9c317b06fc632b9c14e914273da6739db8745ad8"
+    "sha1": "f5fc8e1358e5a5da6b2b75a39cada0330f6e26a1"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -44,14 +44,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "46797942"
+    "geometryHash": "15c9406c"
   },
   "preview": "previews/props.kerosene-can/1.1.0.jpg",
   "report": "reports/props.kerosene-can/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -64,7 +64,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.18 → 0.06 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

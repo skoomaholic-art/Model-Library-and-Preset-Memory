@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.church",
+  "version": "1.0.1",
+  "title": "Сельская церковь-капелла",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.church/1.0.1.glb",
+    "sha1": "0b1ee085fe3d01fcd566e2e2dfb18cb4450c07f9"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 7310,
+    "meshes": 7,
+    "size": {
+      "x": 14.45,
+      "y": 11.08,
+      "z": 7.198
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "church.copper"
+    },
+    {
+      "slot": "church.glass"
+    },
+    {
+      "slot": "church.iron"
+    },
+    {
+      "slot": "church.plaster"
+    },
+    {
+      "slot": "church.roof"
+    },
+    {
+      "slot": "church.stone"
+    },
+    {
+      "slot": "church.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3ba16654"
+  },
+  "preview": "previews/buildings.church/1.0.1.jpg",
+  "report": "reports/buildings.church/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.71 → 0.38 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

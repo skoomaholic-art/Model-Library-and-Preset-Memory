@@ -1,0 +1,71 @@
+{
+ "id": "vehicles.sailing-ship-tartane",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:45.949304",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 38,
+  "materials": 15,
+  "triangles": 14031,
+  "vertices": 18068,
+  "slots": [],
+  "size": {
+   "x": 4.27,
+   "y": 16.326,
+   "z": 16.207
+  },
+  "box": {
+   "min": [
+    -1.87,
+    -1.826,
+    -5.462
+   ],
+   "max": [
+    2.4,
+    14.5,
+    10.745
+   ]
+  },
+  "drawCallsEstimate": 38
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.27,
+    "y": 16.326,
+    "z": 16.207
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e59020fe",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-tartane/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-1.826)"
+ ],
+ "warnings": [
+  "mesh_6_instance_0: нет UV",
+  "mesh_6_instance_1: нет UV",
+  "mesh_7_instance_0: нет UV",
+  "mesh_7_instance_1: нет UV",
+  "mesh_28: нет UV",
+  "mesh_29: нет UV"
+ ]
+}

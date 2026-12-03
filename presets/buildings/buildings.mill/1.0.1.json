@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.mill",
+  "version": "1.0.1",
+  "title": "Водяная мельница австрийского хутора: каменный низ",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.mill/1.0.1.glb",
+    "sha1": "5f7a3b2d45373e82a3e4e043e8209a14db93b731"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 9272,
+    "meshes": 8,
+    "size": {
+      "x": 10.501,
+      "y": 9.212,
+      "z": 11.441
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "mill.ao"
+    },
+    {
+      "slot": "mill.boards"
+    },
+    {
+      "slot": "mill.iron"
+    },
+    {
+      "slot": "mill.roof"
+    },
+    {
+      "slot": "mill.sacks"
+    },
+    {
+      "slot": "mill.stone"
+    },
+    {
+      "slot": "mill.timber"
+    },
+    {
+      "slot": "mill.water"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "4766cbdb"
+  },
+  "preview": "previews/buildings.mill/1.0.1.jpg",
+  "report": "reports/buildings.mill/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.90 → 0.48 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

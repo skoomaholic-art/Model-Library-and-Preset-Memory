@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/vehicles.loco/1.1.0.glb",
-    "sha1": "0563e7d560c1bdca51ab054a9565aeafbccadfec"
+    "sha1": "31e8825403820488b9fb6af91edc3fc9f56846f4"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -50,14 +50,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "ea496190"
+    "geometryHash": "a52da738"
   },
   "preview": "previews/vehicles.loco/1.1.0.jpg",
   "report": "reports/vehicles.loco/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -70,7 +70,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 1.28 → 0.66 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

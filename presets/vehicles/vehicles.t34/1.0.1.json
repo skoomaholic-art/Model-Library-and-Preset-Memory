@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.t34",
+  "version": "1.0.1",
+  "title": "Танк Т-34-76",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.t34/1.0.1.glb",
+    "sha1": "ac121b71316ad2d77691b421fc421bad9a09b4d8"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 10496,
+    "meshes": 6,
+    "size": {
+      "x": 3.175,
+      "y": 2.46,
+      "z": 7.202
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "t34.dark"
+    },
+    {
+      "slot": "t34.gear"
+    },
+    {
+      "slot": "t34.hull"
+    },
+    {
+      "slot": "t34.log"
+    },
+    {
+      "slot": "t34.rubber"
+    },
+    {
+      "slot": "t34.tracks"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5c4816c2"
+  },
+  "preview": "previews/vehicles.t34/1.0.1.jpg",
+  "report": "reports/vehicles.t34/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 1.01 → 0.58 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

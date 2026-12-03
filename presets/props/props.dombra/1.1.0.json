@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/props.dombra/1.1.0.glb",
-    "sha1": "af50fd1efbdb650608bf35dfefa751e35d30f6ad"
+    "sha1": "b93a1bc27c8fa192f13c8ce9f154764f843c9d0d"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -44,14 +44,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "6dc6c0fa"
+    "geometryHash": "1792dede"
   },
   "preview": "previews/props.dombra/1.1.0.jpg",
   "report": "reports/props.dombra/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -64,7 +64,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.21 → 0.08 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

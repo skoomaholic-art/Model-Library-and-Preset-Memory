@@ -1,7 +1,7 @@
 {
  "id": "props.copper-rings",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:47.963460",
+ "date": "2026-12-03T11:52:59.205545",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 3,
   "materials": 3,
   "triangles": 1776,
-  "vertices": 5328,
+  "vertices": 1059,
   "slots": [
    "copper-rings.copper",
    "copper-rings.engraved",
@@ -52,7 +52,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "d4762579",
+   "hash": "81300601",
    "note": "файл GLB фиксирован"
   },
   "visual": {

@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/people.old-man/1.1.0.glb",
-    "sha1": "64079fcfc7a78cad581cdc296b6618188c5310ba"
+    "sha1": "4daf2bfd8aa898ab6fd39aba59e2e01bb4a87e32"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -53,14 +53,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "a5c8559f"
+    "geometryHash": "9650c6ba"
   },
   "preview": "previews/people.old-man/1.1.0.jpg",
   "report": "reports/people.old-man/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -73,7 +73,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная; файл уменьшен без изменения вида: 2.34 → 0.12 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

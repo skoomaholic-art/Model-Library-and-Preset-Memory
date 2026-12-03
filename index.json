@@ -35,6 +35,21 @@
       "preview": "previews/animals.cow-rig/1.0.0.jpg"
     },
     {
+      "id": "animals.cow-rig",
+      "version": "1.0.1",
+      "title": "Корова со скелетом",
+      "category": "animals",
+      "status": "approved",
+      "path": "presets/animals/animals.cow-rig/1.0.1.json",
+      "tags": [
+        "animals"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2650,
+      "preview": "previews/animals.cow-rig/1.0.1.jpg"
+    },
+    {
       "id": "animals.deer",
       "version": "1.0.0",
       "title": "Олень",
@@ -64,6 +79,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2018,
       "preview": "previews/animals.dog-rig/1.0.0.jpg"
+    },
+    {
+      "id": "animals.dog-rig",
+      "version": "1.0.1",
+      "title": "Собака-овчарка со скелетом",
+      "category": "animals",
+      "status": "approved",
+      "path": "presets/animals/animals.dog-rig/1.0.1.json",
+      "tags": [
+        "animals"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2018,
+      "preview": "previews/animals.dog-rig/1.0.1.jpg"
     },
     {
       "id": "animals.hare",
@@ -97,6 +127,21 @@
       "preview": "previews/animals.horse-rig/1.0.0.jpg"
     },
     {
+      "id": "animals.horse-rig",
+      "version": "1.0.1",
+      "title": "Лошадь со скелетом, под седлом",
+      "category": "animals",
+      "status": "approved",
+      "path": "presets/animals/animals.horse-rig/1.0.1.json",
+      "tags": [
+        "animals"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 7498,
+      "preview": "previews/animals.horse-rig/1.0.1.jpg"
+    },
+    {
       "id": "animals.sheep-rig",
       "version": "1.0.0",
       "title": "Овца со скелетом",
@@ -110,6 +155,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2114,
       "preview": "previews/animals.sheep-rig/1.0.0.jpg"
+    },
+    {
+      "id": "animals.sheep-rig",
+      "version": "1.0.1",
+      "title": "Овца со скелетом",
+      "category": "animals",
+      "status": "approved",
+      "path": "presets/animals/animals.sheep-rig/1.0.1.json",
+      "tags": [
+        "animals"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2114,
+      "preview": "previews/animals.sheep-rig/1.0.1.jpg"
     },
     {
       "id": "animals.wolf",
@@ -160,6 +220,21 @@
       "preview": "previews/buildings.adobe-house/1.0.0.jpg"
     },
     {
+      "id": "buildings.adobe-house",
+      "version": "1.0.1",
+      "title": "Саманный дом",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.adobe-house/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4026,
+      "preview": "previews/buildings.adobe-house/1.0.1.jpg"
+    },
+    {
       "id": "buildings.adobe-house-simple",
       "version": "1.0.0",
       "title": "Саманный дом (упрощённый)",
@@ -190,6 +265,21 @@
       "preview": "previews/buildings.barn/1.0.0.jpg"
     },
     {
+      "id": "buildings.barn",
+      "version": "1.0.1",
+      "title": "Амбар-сеновал хутора",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.barn/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3550,
+      "preview": "previews/buildings.barn/1.0.1.jpg"
+    },
+    {
       "id": "buildings.barrack-interior",
       "version": "1.0.0",
       "title": "Барак шталага изнутри",
@@ -203,6 +293,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 8424,
       "preview": "previews/buildings.barrack-interior/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.barrack-interior",
+      "version": "1.0.1",
+      "title": "Барак шталага изнутри",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.barrack-interior/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 8424,
+      "preview": "previews/buildings.barrack-interior/1.0.1.jpg"
     },
     {
       "id": "buildings.barrack-simple",
@@ -284,7 +389,7 @@
       "version": "1.1.0",
       "title": "Ворота лагеря военнопленных",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.camp-gate/1.1.0.json",
       "tags": [
         "buildings"
@@ -310,6 +415,21 @@
       "preview": "previews/buildings.chimney/1.0.0.jpg"
     },
     {
+      "id": "buildings.chimney",
+      "version": "1.0.1",
+      "title": "Печная труба среди пепелища",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.chimney/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2694,
+      "preview": "previews/buildings.chimney/1.0.1.jpg"
+    },
+    {
       "id": "buildings.church",
       "version": "1.0.0",
       "title": "Сельская церковь-капелла",
@@ -323,6 +443,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 7310,
       "preview": "previews/buildings.church/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.church",
+      "version": "1.0.1",
+      "title": "Сельская церковь-капелла",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.church/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 7310,
+      "preview": "previews/buildings.church/1.0.1.jpg"
     },
     {
       "id": "buildings.city-house-ruin",
@@ -340,6 +475,21 @@
       "preview": "previews/buildings.city-house-ruin/1.0.0.jpg"
     },
     {
+      "id": "buildings.city-house-ruin",
+      "version": "1.0.1",
+      "title": "Разбитый четырёхэтажный кирпичный жилой дом",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.city-house-ruin/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 12792,
+      "preview": "previews/buildings.city-house-ruin/1.0.1.jpg"
+    },
+    {
       "id": "buildings.corral",
       "version": "1.0.0",
       "title": "Кошара",
@@ -353,6 +503,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4006,
       "preview": "previews/buildings.corral/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.corral",
+      "version": "1.0.1",
+      "title": "Кошара",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.corral/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4006,
+      "preview": "previews/buildings.corral/1.0.1.jpg"
     },
     {
       "id": "buildings.crater",
@@ -370,6 +535,21 @@
       "preview": "previews/buildings.crater/1.0.0.jpg"
     },
     {
+      "id": "buildings.crater",
+      "version": "1.0.1",
+      "title": "Воронка от снаряда ø4 м",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.crater/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2820,
+      "preview": "previews/buildings.crater/1.0.1.jpg"
+    },
+    {
       "id": "buildings.dugout",
       "version": "1.0.0",
       "title": "Блиндаж/землянка с накатом",
@@ -383,6 +563,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2136,
       "preview": "previews/buildings.dugout/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.dugout",
+      "version": "1.0.1",
+      "title": "Блиндаж/землянка с накатом",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.dugout/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2136,
+      "preview": "previews/buildings.dugout/1.0.1.jpg"
     },
     {
       "id": "buildings.duval",
@@ -413,6 +608,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 6326,
       "preview": "previews/buildings.farmhouse/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.farmhouse",
+      "version": "1.0.1",
+      "title": "Крестьянский дом австрийского/немецкого хутора",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.farmhouse/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 6326,
+      "preview": "previews/buildings.farmhouse/1.0.1.jpg"
     },
     {
       "id": "buildings.fence-wood",
@@ -460,6 +670,21 @@
       "preview": "previews/buildings.hata/1.0.0.jpg"
     },
     {
+      "id": "buildings.hata",
+      "version": "1.0.1",
+      "title": "Украинская хата-мазанка под соломой",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.hata/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3434,
+      "preview": "previews/buildings.hata/1.0.1.jpg"
+    },
+    {
       "id": "buildings.hata-burnt",
       "version": "1.0.0",
       "title": "Сгоревшая хата: обвалившиеся стены",
@@ -490,6 +715,21 @@
       "preview": "previews/buildings.mill/1.0.0.jpg"
     },
     {
+      "id": "buildings.mill",
+      "version": "1.0.1",
+      "title": "Водяная мельница австрийского хутора: каменный низ",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.mill/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 9272,
+      "preview": "previews/buildings.mill/1.0.1.jpg"
+    },
+    {
       "id": "buildings.office-nkvd",
       "version": "1.0.0",
       "title": "Кабинет следователя НКВД",
@@ -503,6 +743,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3019,
       "preview": "previews/buildings.office-nkvd/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.office-nkvd",
+      "version": "1.0.1",
+      "title": "Кабинет следователя НКВД",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.office-nkvd/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3019,
+      "preview": "previews/buildings.office-nkvd/1.0.1.jpg"
     },
     {
       "id": "buildings.outhouse",
@@ -539,7 +794,7 @@
       "version": "1.1.0",
       "title": "Платформа",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.platform/1.1.0.json",
       "tags": [
         "buildings"
@@ -744,7 +999,7 @@
       "version": "1.1.0",
       "title": "Полустанок-разъезд в степи",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.station/1.1.0.json",
       "tags": [
         "buildings"
@@ -774,7 +1029,7 @@
       "version": "1.1.0",
       "title": "Балка",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.steel-beam/1.1.0.json",
       "tags": [
         "buildings"
@@ -830,6 +1085,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2752,
       "preview": "previews/buildings.village-houses-set/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.village-houses-set",
+      "version": "1.0.1",
+      "title": "Набор деревенских домов",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.village-houses-set/1.0.1.json",
+      "tags": [
+        "buildings",
+        "winter"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2752,
+      "preview": "previews/buildings.village-houses-set/1.0.1.jpg"
     },
     {
       "id": "buildings.wall-log-1",
@@ -899,7 +1170,7 @@
       "version": "1.1.0",
       "title": "Стеновая панель",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.wall-panel/1.1.0.json",
       "tags": [
         "buildings"
@@ -970,6 +1241,21 @@
       "preview": "previews/buildings.yurt/1.0.0.jpg"
     },
     {
+      "id": "buildings.yurt",
+      "version": "1.0.1",
+      "title": "Казахская юрта",
+      "category": "buildings",
+      "status": "approved",
+      "path": "presets/buildings/buildings.yurt/1.0.1.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 5962,
+      "preview": "previews/buildings.yurt/1.0.1.jpg"
+    },
+    {
       "id": "buildings.yurt-interior",
       "version": "1.0.0",
       "title": "Казахская юрта изнутри",
@@ -989,7 +1275,7 @@
       "version": "1.1.0",
       "title": "Казахская юрта изнутри",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.yurt-interior/1.1.0.json",
       "tags": [
         "buildings"
@@ -1156,6 +1442,22 @@
       "preview": "previews/machines.assault-machine/1.0.0.jpg"
     },
     {
+      "id": "machines.assault-machine",
+      "version": "1.0.1",
+      "title": "Боевая машина",
+      "category": "machines",
+      "status": "approved",
+      "path": "presets/machines/machines.assault-machine/1.0.1.json",
+      "tags": [
+        "machines",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2112,
+      "preview": "previews/machines.assault-machine/1.0.1.jpg"
+    },
+    {
       "id": "machines.press-crusher",
       "version": "1.0.0",
       "title": "Пресс-дробилка",
@@ -1175,7 +1477,7 @@
       "version": "1.1.0",
       "title": "Пресс-дробилка",
       "category": "machines",
-      "status": "review",
+      "status": "approved",
       "path": "presets/machines/machines.press-crusher/1.1.0.json",
       "tags": [
         "machines"
@@ -1202,6 +1504,22 @@
       "preview": "previews/machines.walker-harvester/1.0.0.jpg"
     },
     {
+      "id": "machines.walker-harvester",
+      "version": "1.0.1",
+      "title": "Шагоход-сборщик",
+      "category": "machines",
+      "status": "approved",
+      "path": "presets/machines/machines.walker-harvester/1.0.1.json",
+      "tags": [
+        "machines",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 7304,
+      "preview": "previews/machines.walker-harvester/1.0.1.jpg"
+    },
+    {
       "id": "machines.walker-harvester-body",
       "version": "1.0.0",
       "title": "Шагоход-сборщик: корпус",
@@ -1216,6 +1534,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4056,
       "preview": "previews/machines.walker-harvester-body/1.0.0.jpg"
+    },
+    {
+      "id": "machines.walker-harvester-body",
+      "version": "1.0.1",
+      "title": "Шагоход-сборщик: корпус",
+      "category": "machines",
+      "status": "approved",
+      "path": "presets/machines/machines.walker-harvester-body/1.0.1.json",
+      "tags": [
+        "machines",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4056,
+      "preview": "previews/machines.walker-harvester-body/1.0.1.jpg"
     },
     {
       "id": "nature.birch-winter",
@@ -1253,7 +1587,7 @@
       "version": "1.1.0",
       "title": "Караганник",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.bush-steppe/1.1.0.json",
       "tags": [
         "nature"
@@ -1311,6 +1645,21 @@
       "preview": "previews/nature.haystack/1.0.0.jpg"
     },
     {
+      "id": "nature.haystack",
+      "version": "1.0.1",
+      "title": "Стог сена круглый со стожаром",
+      "category": "nature",
+      "status": "approved",
+      "path": "presets/nature/nature.haystack/1.0.1.json",
+      "tags": [
+        "nature"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1452,
+      "preview": "previews/nature.haystack/1.0.1.jpg"
+    },
+    {
       "id": "nature.park-tree",
       "version": "1.0.0",
       "title": "Дерево парковое",
@@ -1340,6 +1689,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2502,
       "preview": "previews/nature.reeds/1.0.0.jpg"
+    },
+    {
+      "id": "nature.reeds",
+      "version": "1.0.1",
+      "title": "Камыш у реки",
+      "category": "nature",
+      "status": "approved",
+      "path": "presets/nature/nature.reeds/1.0.1.json",
+      "tags": [
+        "nature"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2502,
+      "preview": "previews/nature.reeds/1.0.1.jpg"
     },
     {
       "id": "nature.rock-a",
@@ -1438,7 +1802,7 @@
       "version": "1.1.0",
       "title": "Подсолнух",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.sunflower/1.1.0.json",
       "tags": [
         "nature"
@@ -1468,7 +1832,7 @@
       "version": "1.1.0",
       "title": "Куст поникших подсолнухов",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.sunflower-field/1.1.0.json",
       "tags": [
         "nature"
@@ -1513,7 +1877,7 @@
       "version": "1.1.0",
       "title": "Берёза повислая",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-birch/1.1.0.json",
       "tags": [
         "nature"
@@ -1558,7 +1922,7 @@
       "version": "1.1.0",
       "title": "Дуб черешчатый",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-oak/1.1.0.json",
       "tags": [
         "nature"
@@ -1588,7 +1952,7 @@
       "version": "1.1.0",
       "title": "Тополь пирамидальный",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-poplar/1.1.0.json",
       "tags": [
         "nature"
@@ -1618,7 +1982,7 @@
       "version": "1.1.0",
       "title": "Ель обыкновенная",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-spruce/1.1.0.json",
       "tags": [
         "nature"
@@ -1648,7 +2012,7 @@
       "version": "1.1.0",
       "title": "Поленница колотых дров",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.woodpile/1.1.0.json",
       "tags": [
         "nature"
@@ -1740,6 +2104,22 @@
       "preview": "previews/people.fantasy-class-bandit/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-class-bandit",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: разбойник",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-bandit/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3452,
+      "preview": "previews/people.fantasy-class-bandit/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-class-barbarian",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: варвар",
@@ -1754,6 +2134,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3446,
       "preview": "previews/people.fantasy-class-barbarian/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-class-barbarian",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: варвар",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-barbarian/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3446,
+      "preview": "previews/people.fantasy-class-barbarian/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-class-bard",
@@ -1772,6 +2168,22 @@
       "preview": "previews/people.fantasy-class-bard/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-class-bard",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: бард",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-bard/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3696,
+      "preview": "previews/people.fantasy-class-bard/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-class-cleric",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: жрец",
@@ -1786,6 +2198,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3844,
       "preview": "previews/people.fantasy-class-cleric/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-class-cleric",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: жрец",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-cleric/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3844,
+      "preview": "previews/people.fantasy-class-cleric/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-class-druid",
@@ -1804,6 +2232,22 @@
       "preview": "previews/people.fantasy-class-druid/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-class-druid",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: друид",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-druid/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3476,
+      "preview": "previews/people.fantasy-class-druid/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-class-fighter",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: воин",
@@ -1818,6 +2262,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3992,
       "preview": "previews/people.fantasy-class-fighter/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-class-fighter",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: воин",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-fighter/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3992,
+      "preview": "previews/people.fantasy-class-fighter/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-class-monk",
@@ -1836,6 +2296,22 @@
       "preview": "previews/people.fantasy-class-monk/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-class-monk",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: монах",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-monk/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3292,
+      "preview": "previews/people.fantasy-class-monk/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-class-paladin",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: паладин",
@@ -1850,6 +2326,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4016,
       "preview": "previews/people.fantasy-class-paladin/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-class-paladin",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: паладин",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-paladin/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4016,
+      "preview": "previews/people.fantasy-class-paladin/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-class-ranger",
@@ -1868,6 +2360,22 @@
       "preview": "previews/people.fantasy-class-ranger/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-class-ranger",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: следопыт",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-ranger/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3300,
+      "preview": "previews/people.fantasy-class-ranger/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-class-rogue",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: плут",
@@ -1882,6 +2390,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3144,
       "preview": "previews/people.fantasy-class-rogue/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-class-rogue",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: плут",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-rogue/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3144,
+      "preview": "previews/people.fantasy-class-rogue/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-class-sorcerer",
@@ -1900,6 +2424,22 @@
       "preview": "previews/people.fantasy-class-sorcerer/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-class-sorcerer",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: чародей",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-sorcerer/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3616,
+      "preview": "previews/people.fantasy-class-sorcerer/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-class-warlock",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: колдун",
@@ -1914,6 +2454,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3744,
       "preview": "previews/people.fantasy-class-warlock/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-class-warlock",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: колдун",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-warlock/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3744,
+      "preview": "previews/people.fantasy-class-warlock/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-class-wizard",
@@ -1932,6 +2488,22 @@
       "preview": "previews/people.fantasy-class-wizard/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-class-wizard",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: волшебник",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-class-wizard/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3784,
+      "preview": "previews/people.fantasy-class-wizard/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-dragonborn",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: драконорождённый",
@@ -1946,6 +2518,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2530,
       "preview": "previews/people.fantasy-dragonborn/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-dragonborn",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: драконорождённый",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-dragonborn/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2530,
+      "preview": "previews/people.fantasy-dragonborn/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-forest-gnome",
@@ -1964,6 +2552,22 @@
       "preview": "previews/people.fantasy-forest-gnome/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-forest-gnome",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: лесной гном",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-forest-gnome/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3152,
+      "preview": "previews/people.fantasy-forest-gnome/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-half-elf",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: полуэльф",
@@ -1978,6 +2582,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3030,
       "preview": "previews/people.fantasy-half-elf/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-half-elf",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: полуэльф",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-half-elf/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3030,
+      "preview": "previews/people.fantasy-half-elf/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-half-orc",
@@ -1996,6 +2616,22 @@
       "preview": "previews/people.fantasy-half-orc/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-half-orc",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: полуорк",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-half-orc/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2868,
+      "preview": "previews/people.fantasy-half-orc/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-high-elf",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: высший эльф",
@@ -2010,6 +2646,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2838,
       "preview": "previews/people.fantasy-high-elf/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-high-elf",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: высший эльф",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-high-elf/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2838,
+      "preview": "previews/people.fantasy-high-elf/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-hill-dwarf",
@@ -2028,6 +2680,22 @@
       "preview": "previews/people.fantasy-hill-dwarf/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-hill-dwarf",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: холмовой дварф",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-hill-dwarf/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3341,
+      "preview": "previews/people.fantasy-hill-dwarf/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-human",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: человек",
@@ -2042,6 +2710,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3160,
       "preview": "previews/people.fantasy-human/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-human",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: человек",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-human/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3160,
+      "preview": "previews/people.fantasy-human/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-human-female",
@@ -2060,6 +2744,22 @@
       "preview": "previews/people.fantasy-human-female/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-human-female",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: человек (женщина)",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-human-female/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3108,
+      "preview": "previews/people.fantasy-human-female/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-lightfoot",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: полурослик-легконогий",
@@ -2074,6 +2774,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3648,
       "preview": "previews/people.fantasy-lightfoot/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-lightfoot",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: полурослик-легконогий",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-lightfoot/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3648,
+      "preview": "previews/people.fantasy-lightfoot/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-mountain-dwarf",
@@ -2092,6 +2808,22 @@
       "preview": "previews/people.fantasy-mountain-dwarf/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-mountain-dwarf",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: горный дварф",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-mountain-dwarf/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3341,
+      "preview": "previews/people.fantasy-mountain-dwarf/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-orc",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: орк",
@@ -2106,6 +2838,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2868,
       "preview": "previews/people.fantasy-orc/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-orc",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: орк",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-orc/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2868,
+      "preview": "previews/people.fantasy-orc/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-rock-gnome",
@@ -2124,6 +2872,22 @@
       "preview": "previews/people.fantasy-rock-gnome/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-rock-gnome",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: скальный гном",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-rock-gnome/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3152,
+      "preview": "previews/people.fantasy-rock-gnome/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-stout",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: полурослик-коренастый",
@@ -2138,6 +2902,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3648,
       "preview": "previews/people.fantasy-stout/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-stout",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: полурослик-коренастый",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-stout/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3648,
+      "preview": "previews/people.fantasy-stout/1.0.1.jpg"
     },
     {
       "id": "people.fantasy-tiefling",
@@ -2156,6 +2936,22 @@
       "preview": "previews/people.fantasy-tiefling/1.0.0.jpg"
     },
     {
+      "id": "people.fantasy-tiefling",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: тифлинг",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-tiefling/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3878,
+      "preview": "previews/people.fantasy-tiefling/1.0.1.jpg"
+    },
+    {
       "id": "people.fantasy-wood-elf",
       "version": "1.0.0",
       "title": "Персонаж фэнтези: лесной эльф",
@@ -2170,6 +2966,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2838,
       "preview": "previews/people.fantasy-wood-elf/1.0.0.jpg"
+    },
+    {
+      "id": "people.fantasy-wood-elf",
+      "version": "1.0.1",
+      "title": "Персонаж фэнтези: лесной эльф",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.fantasy-wood-elf/1.0.1.json",
+      "tags": [
+        "people",
+        "fantasy"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2838,
+      "preview": "previews/people.fantasy-wood-elf/1.0.1.jpg"
     },
     {
       "id": "people.human-bot",
@@ -2188,6 +3000,22 @@
       "preview": "previews/people.human-bot/1.0.0.jpg"
     },
     {
+      "id": "people.human-bot",
+      "version": "1.0.1",
+      "title": "Человек-робот",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-bot/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1248,
+      "preview": "previews/people.human-bot/1.0.1.jpg"
+    },
+    {
       "id": "people.human-carrier",
       "version": "1.0.0",
       "title": "Человек: носитель",
@@ -2202,6 +3030,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1684,
       "preview": "previews/people.human-carrier/1.0.0.jpg"
+    },
+    {
+      "id": "people.human-carrier",
+      "version": "1.0.1",
+      "title": "Человек: носитель",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-carrier/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1684,
+      "preview": "previews/people.human-carrier/1.0.1.jpg"
     },
     {
       "id": "people.human-carrier-rebel",
@@ -2220,6 +3064,22 @@
       "preview": "previews/people.human-carrier-rebel/1.0.0.jpg"
     },
     {
+      "id": "people.human-carrier-rebel",
+      "version": "1.0.1",
+      "title": "Человек: носитель-повстанец",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-carrier-rebel/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1768,
+      "preview": "previews/people.human-carrier-rebel/1.0.1.jpg"
+    },
+    {
       "id": "people.human-choice",
       "version": "1.0.0",
       "title": "Человек: выбор",
@@ -2234,6 +3094,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1516,
       "preview": "previews/people.human-choice/1.0.0.jpg"
+    },
+    {
+      "id": "people.human-choice",
+      "version": "1.0.1",
+      "title": "Человек: выбор",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-choice/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1516,
+      "preview": "previews/people.human-choice/1.0.1.jpg"
     },
     {
       "id": "people.human-connected",
@@ -2252,6 +3128,22 @@
       "preview": "previews/people.human-connected/1.0.0.jpg"
     },
     {
+      "id": "people.human-connected",
+      "version": "1.0.1",
+      "title": "Человек с подключением",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-connected/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1516,
+      "preview": "previews/people.human-connected/1.0.1.jpg"
+    },
+    {
       "id": "people.human-copy",
       "version": "1.0.0",
       "title": "Человек: копия",
@@ -2266,6 +3158,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1660,
       "preview": "previews/people.human-copy/1.0.0.jpg"
+    },
+    {
+      "id": "people.human-copy",
+      "version": "1.0.1",
+      "title": "Человек: копия",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-copy/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1660,
+      "preview": "previews/people.human-copy/1.0.1.jpg"
     },
     {
       "id": "people.human-doubt",
@@ -2284,6 +3192,22 @@
       "preview": "previews/people.human-doubt/1.0.0.jpg"
     },
     {
+      "id": "people.human-doubt",
+      "version": "1.0.1",
+      "title": "Человек: сомнение",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-doubt/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1768,
+      "preview": "previews/people.human-doubt/1.0.1.jpg"
+    },
+    {
       "id": "people.human-guard",
       "version": "1.0.0",
       "title": "Человек: страж",
@@ -2298,6 +3222,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1580,
       "preview": "previews/people.human-guard/1.0.0.jpg"
+    },
+    {
+      "id": "people.human-guard",
+      "version": "1.0.1",
+      "title": "Человек: страж",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-guard/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1580,
+      "preview": "previews/people.human-guard/1.0.1.jpg"
     },
     {
       "id": "people.human-linked",
@@ -2316,6 +3256,22 @@
       "preview": "previews/people.human-linked/1.0.0.jpg"
     },
     {
+      "id": "people.human-linked",
+      "version": "1.0.1",
+      "title": "Человек: связанный",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-linked/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1516,
+      "preview": "previews/people.human-linked/1.0.1.jpg"
+    },
+    {
       "id": "people.human-rebel",
       "version": "1.0.0",
       "title": "Человек: повстанец",
@@ -2330,6 +3286,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1832,
       "preview": "previews/people.human-rebel/1.0.0.jpg"
+    },
+    {
+      "id": "people.human-rebel",
+      "version": "1.0.1",
+      "title": "Человек: повстанец",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.human-rebel/1.0.1.json",
+      "tags": [
+        "people",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1832,
+      "preview": "previews/people.human-rebel/1.0.1.jpg"
     },
     {
       "id": "people.man-steppe",
@@ -2351,7 +3323,7 @@
       "version": "1.1.0",
       "title": "Человек: мужчина в халате",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.man-steppe/1.1.0.json",
       "tags": [
         "people"
@@ -2381,7 +3353,7 @@
       "version": "1.1.0",
       "title": "Человек: старик",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.old-man/1.1.0.json",
       "tags": [
         "people"
@@ -2408,6 +3380,22 @@
       "preview": "previews/people.person-18c-merchant/1.0.0.jpg"
     },
     {
+      "id": "people.person-18c-merchant",
+      "version": "1.0.1",
+      "title": "Человек: купец XVIII века",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.person-18c-merchant/1.0.1.json",
+      "tags": [
+        "people",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4116,
+      "preview": "previews/people.person-18c-merchant/1.0.1.jpg"
+    },
+    {
       "id": "people.person-18c-sailor",
       "version": "1.0.0",
       "title": "Человек: матрос XVIII века",
@@ -2424,6 +3412,22 @@
       "preview": "previews/people.person-18c-sailor/1.0.0.jpg"
     },
     {
+      "id": "people.person-18c-sailor",
+      "version": "1.0.1",
+      "title": "Человек: матрос XVIII века",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.person-18c-sailor/1.0.1.json",
+      "tags": [
+        "people",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4268,
+      "preview": "previews/people.person-18c-sailor/1.0.1.jpg"
+    },
+    {
       "id": "people.person-18c-soldier",
       "version": "1.0.0",
       "title": "Человек: солдат XVIII века",
@@ -2438,6 +3442,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4760,
       "preview": "previews/people.person-18c-soldier/1.0.0.jpg"
+    },
+    {
+      "id": "people.person-18c-soldier",
+      "version": "1.0.1",
+      "title": "Человек: солдат XVIII века",
+      "category": "people",
+      "status": "approved",
+      "path": "presets/people/people.person-18c-soldier/1.0.1.json",
+      "tags": [
+        "people",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4760,
+      "preview": "previews/people.person-18c-soldier/1.0.1.jpg"
     },
     {
       "id": "people.soldier",
@@ -2459,7 +3479,7 @@
       "version": "1.1.0",
       "title": "Человек: солдат",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.soldier/1.1.0.json",
       "tags": [
         "people"
@@ -2489,7 +3509,7 @@
       "version": "1.1.0",
       "title": "Человек: солдат в каске",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.soldier-helmet/1.1.0.json",
       "tags": [
         "people"
@@ -2535,7 +3555,7 @@
       "version": "1.1.0",
       "title": "Человек: женщина",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.woman/1.1.0.json",
       "tags": [
         "people"
@@ -2613,7 +3633,7 @@
       "version": "1.1.0",
       "title": "Коробка для ленты «Максима» на 250 патронов",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.ammo-box-mg/1.1.0.json",
       "tags": [
         "props"
@@ -2643,7 +3663,7 @@
       "version": "1.1.0",
       "title": "Амулет-оберег треугольный",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.amulet-triangle/1.1.0.json",
       "tags": [
         "props"
@@ -2699,6 +3719,21 @@
       "preview": "previews/props.belt-gear/1.0.0.jpg"
     },
     {
+      "id": "props.belt-gear",
+      "version": "1.0.1",
+      "title": "Солдатский ремень с подсумками и МПЛ-50",
+      "category": "props",
+      "status": "approved",
+      "path": "presets/props/props.belt-gear/1.0.1.json",
+      "tags": [
+        "props"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2104,
+      "preview": "previews/props.belt-gear/1.0.1.jpg"
+    },
+    {
       "id": "props.bench",
       "version": "1.0.0",
       "title": "Лавка крестьянская на ногах-щитах",
@@ -2733,7 +3768,7 @@
       "version": "1.1.0",
       "title": "Блок-препятствие",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.block-green/1.1.0.json",
       "tags": [
         "props"
@@ -2778,7 +3813,7 @@
       "version": "1.1.0",
       "title": "Буханка ржаного формового хлеба",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.bread-loaf/1.1.0.json",
       "tags": [
         "props"
@@ -2817,6 +3852,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1932,
       "preview": "previews/props.bunks/1.0.0.jpg"
+    },
+    {
+      "id": "props.bunks",
+      "version": "1.0.1",
+      "title": "Лагерные нары в три яруса",
+      "category": "props",
+      "status": "approved",
+      "path": "presets/props/props.bunks/1.0.1.json",
+      "tags": [
+        "props"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1932,
+      "preview": "previews/props.bunks/1.0.1.jpg"
     },
     {
       "id": "props.campfire",
@@ -2869,7 +3919,7 @@
       "version": "1.1.0",
       "title": "Сундук казахский",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.chest/1.1.0.json",
       "tags": [
         "props"
@@ -2899,7 +3949,7 @@
       "version": "1.1.0",
       "title": "Пачка махорки и самокрутка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.cigarette-pack/1.1.0.json",
       "tags": [
         "props"
@@ -2929,7 +3979,7 @@
       "version": "1.1.0",
       "title": "Три медных кольца",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.copper-rings/1.1.0.json",
       "tags": [
         "props"
@@ -2974,7 +4024,7 @@
       "version": "1.1.0",
       "title": "Ящик армейский для патронов/гранат",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crate/1.1.0.json",
       "tags": [
         "props"
@@ -3004,7 +4054,7 @@
       "version": "1.1.0",
       "title": "Ящик дощатый",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crate-planks/1.1.0.json",
       "tags": [
         "props"
@@ -3050,7 +4100,7 @@
       "version": "1.1.0",
       "title": "Серая ворона",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crow/1.1.0.json",
       "tags": [
         "props"
@@ -3076,6 +4126,21 @@
       "preview": "previews/props.dastarkhan/1.0.0.jpg"
     },
     {
+      "id": "props.dastarkhan",
+      "version": "1.0.1",
+      "title": "Дастархан: столик-үстел под скатертью с чайником",
+      "category": "props",
+      "status": "approved",
+      "path": "presets/props/props.dastarkhan/1.0.1.json",
+      "tags": [
+        "props"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2782,
+      "preview": "previews/props.dastarkhan/1.0.1.jpg"
+    },
+    {
       "id": "props.dombra",
       "version": "1.0.0",
       "title": "Домбра",
@@ -3095,7 +4160,7 @@
       "version": "1.1.0",
       "title": "Домбра",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.dombra/1.1.0.json",
       "tags": [
         "props"
@@ -3317,7 +4382,7 @@
       "version": "1.1.0",
       "title": "Шинельная скатка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.greatcoat-roll/1.1.0.json",
       "tags": [
         "props"
@@ -3347,7 +4412,7 @@
       "version": "1.1.0",
       "title": "Мат спортивный",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.gym-mat/1.1.0.json",
       "tags": [
         "props"
@@ -3440,7 +4505,7 @@
       "version": "1.1.0",
       "title": "Кобура кожаная к ТТ",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.holster-tt/1.1.0.json",
       "tags": [
         "props"
@@ -3485,7 +4550,7 @@
       "version": "1.1.0",
       "title": "Бидон для керосина",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.kerosene-can/1.1.0.json",
       "tags": [
         "props"
@@ -3526,6 +4591,21 @@
       "preview": "previews/props.lantern-signal/1.0.0.jpg"
     },
     {
+      "id": "props.lantern-signal",
+      "version": "1.0.1",
+      "title": "Ручной железнодорожный сигнальный фонарь",
+      "category": "props",
+      "status": "approved",
+      "path": "presets/props/props.lantern-signal/1.0.1.json",
+      "tags": [
+        "props"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2168,
+      "preview": "previews/props.lantern-signal/1.0.1.jpg"
+    },
+    {
       "id": "props.letter-triangle",
       "version": "1.0.0",
       "title": "Солдатское письмо-треугольник",
@@ -3545,7 +4625,7 @@
       "version": "1.1.0",
       "title": "Солдатское письмо-треугольник",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.letter-triangle/1.1.0.json",
       "tags": [
         "props"
@@ -3605,7 +4685,7 @@
       "version": "1.1.0",
       "title": "Потрёпанный блокнот с карандашом",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.notebook/1.1.0.json",
       "tags": [
         "props"
@@ -3651,7 +4731,7 @@
       "version": "1.1.0",
       "title": "Немецкая листовка-пропуск",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.propaganda-leaflet/1.1.0.json",
       "tags": [
         "props"
@@ -3678,6 +4758,22 @@
       "preview": "previews/props.props-set/1.0.0.jpg"
     },
     {
+      "id": "props.props-set",
+      "version": "1.0.1",
+      "title": "Набор мелочей",
+      "category": "props",
+      "status": "approved",
+      "path": "presets/props/props.props-set/1.0.1.json",
+      "tags": [
+        "props",
+        "winter"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 7828,
+      "preview": "previews/props.props-set/1.0.1.jpg"
+    },
+    {
       "id": "props.radio",
       "version": "1.0.0",
       "title": "Полевая радиостанция РБ с упаковкой питания",
@@ -3697,7 +4793,7 @@
       "version": "1.1.0",
       "title": "Полевая радиостанция РБ с упаковкой питания",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.radio/1.1.0.json",
       "tags": [
         "props"
@@ -3727,7 +4823,7 @@
       "version": "1.1.0",
       "title": "Банка говяжьей тушёнки",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.ration-tin/1.1.0.json",
       "tags": [
         "props"
@@ -3766,6 +4862,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1900,
       "preview": "previews/props.samovar/1.0.0.jpg"
+    },
+    {
+      "id": "props.samovar",
+      "version": "1.0.1",
+      "title": "Самовар тульский на подносе с заварным чайником",
+      "category": "props",
+      "status": "approved",
+      "path": "presets/props/props.samovar/1.0.1.json",
+      "tags": [
+        "props"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1900,
+      "preview": "previews/props.samovar/1.0.1.jpg"
     },
     {
       "id": "props.sandbags",
@@ -3926,7 +5037,7 @@
       "version": "1.1.0",
       "title": "Чайник заварной фаянсовый",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.teapot-kazakh/1.1.0.json",
       "tags": [
         "props"
@@ -4079,7 +5190,7 @@
       "version": "1.1.0",
       "title": "Пистолет ТТ обр. 1933",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.tt-pistol/1.1.0.json",
       "tags": [
         "props"
@@ -4184,6 +5295,22 @@
       "preview": "previews/space.pod-cage/1.0.0.jpg"
     },
     {
+      "id": "space.pod-cage",
+      "version": "1.0.1",
+      "title": "Клетка для капсулы",
+      "category": "space",
+      "status": "approved",
+      "path": "presets/space/space.pod-cage/1.0.1.json",
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1996,
+      "preview": "previews/space.pod-cage/1.0.1.jpg"
+    },
+    {
       "id": "space.pod-egg",
       "version": "1.0.0",
       "title": "Капсула-яйцо",
@@ -4200,6 +5327,22 @@
       "preview": "previews/space.pod-egg/1.0.0.jpg"
     },
     {
+      "id": "space.pod-egg",
+      "version": "1.0.1",
+      "title": "Капсула-яйцо",
+      "category": "space",
+      "status": "approved",
+      "path": "presets/space/space.pod-egg/1.0.1.json",
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3868,
+      "preview": "previews/space.pod-egg/1.0.1.jpg"
+    },
+    {
       "id": "space.pod-in-cage",
       "version": "1.0.0",
       "title": "Капсула в клетке",
@@ -4214,6 +5357,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 5864,
       "preview": "previews/space.pod-in-cage/1.0.0.jpg"
+    },
+    {
+      "id": "space.pod-in-cage",
+      "version": "1.0.1",
+      "title": "Капсула в клетке",
+      "category": "space",
+      "status": "approved",
+      "path": "presets/space/space.pod-in-cage/1.0.1.json",
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 5864,
+      "preview": "previews/space.pod-in-cage/1.0.1.jpg"
     },
     {
       "id": "space.ship",
@@ -4246,6 +5405,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4048,
       "preview": "previews/space.sorting-channel/1.0.0.jpg"
+    },
+    {
+      "id": "space.sorting-channel",
+      "version": "1.0.1",
+      "title": "Канал-сортировка",
+      "category": "space",
+      "status": "approved",
+      "path": "presets/space/space.sorting-channel/1.0.1.json",
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4048,
+      "preview": "previews/space.sorting-channel/1.0.1.jpg"
     },
     {
       "id": "spruce.tree.winter",
@@ -4286,7 +5461,7 @@
       "version": "1.1.0",
       "title": "Гора",
       "category": "terrain",
-      "status": "review",
+      "status": "approved",
       "path": "presets/terrain/terrain.mountain/1.1.0.json",
       "tags": [
         "terrain"
@@ -4344,6 +5519,21 @@
       "preview": "previews/vehicles.balloon/1.0.0.jpg"
     },
     {
+      "id": "vehicles.balloon",
+      "version": "1.0.1",
+      "title": "Немецкий привязной аэростат наблюдения",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.balloon/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1844,
+      "preview": "previews/vehicles.balloon/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.bmw-sidecar",
       "version": "1.0.0",
       "title": "Мотоцикл BMW R 75 с коляской",
@@ -4357,6 +5547,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4576,
       "preview": "previews/vehicles.bmw-sidecar/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.bmw-sidecar",
+      "version": "1.0.1",
+      "title": "Мотоцикл BMW R 75 с коляской",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.bmw-sidecar/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4576,
+      "preview": "previews/vehicles.bmw-sidecar/1.0.1.jpg"
     },
     {
       "id": "vehicles.boat",
@@ -4374,6 +5579,21 @@
       "preview": "previews/vehicles.boat/1.0.0.jpg"
     },
     {
+      "id": "vehicles.boat",
+      "version": "1.0.1",
+      "title": "Деревянная плоскодонка с вёслами",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.boat/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2308,
+      "preview": "previews/vehicles.boat/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.boxcar",
       "version": "1.0.0",
       "title": "Двухосная теплушка",
@@ -4389,6 +5609,21 @@
       "preview": "previews/vehicles.boxcar/1.0.0.jpg"
     },
     {
+      "id": "vehicles.boxcar",
+      "version": "1.0.1",
+      "title": "Двухосная теплушка",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.boxcar/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 5304,
+      "preview": "previews/vehicles.boxcar/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.boxcar-interior",
       "version": "1.0.0",
       "title": "Теплушка изнутри",
@@ -4402,6 +5637,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 10680,
       "preview": "previews/vehicles.boxcar-interior/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.boxcar-interior",
+      "version": "1.0.1",
+      "title": "Теплушка изнутри",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.boxcar-interior/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 10680,
+      "preview": "previews/vehicles.boxcar-interior/1.0.1.jpg"
     },
     {
       "id": "vehicles.boxcar-simple",
@@ -4432,6 +5682,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 5192,
       "preview": "previews/vehicles.car-sedan/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.car-sedan",
+      "version": "1.0.1",
+      "title": "Легковой автомобиль",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.car-sedan/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 5192,
+      "preview": "previews/vehicles.car-sedan/1.0.1.jpg"
     },
     {
       "id": "vehicles.car-wheel",
@@ -4480,6 +5745,21 @@
       "preview": "previews/vehicles.cart/1.0.0.jpg"
     },
     {
+      "id": "vehicles.cart",
+      "version": "1.0.1",
+      "title": "Телега на дробинах",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.cart/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2856,
+      "preview": "previews/vehicles.cart/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.flatcar",
       "version": "1.0.0",
       "title": "Четырёхосная платформа 50 т с танком Т-34 под брезентом",
@@ -4495,6 +5775,21 @@
       "preview": "previews/vehicles.flatcar/1.0.0.jpg"
     },
     {
+      "id": "vehicles.flatcar",
+      "version": "1.0.1",
+      "title": "Четырёхосная платформа 50 т с танком Т-34 под брезентом",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.flatcar/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 14794,
+      "preview": "previews/vehicles.flatcar/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.gaz-aa",
       "version": "1.0.0",
       "title": "Грузовик ГАЗ-АА «полуторка»",
@@ -4508,6 +5803,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4420,
       "preview": "previews/vehicles.gaz-aa/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.gaz-aa",
+      "version": "1.0.1",
+      "title": "Грузовик ГАЗ-АА «полуторка»",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.gaz-aa/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4420,
+      "preview": "previews/vehicles.gaz-aa/1.0.1.jpg"
     },
     {
       "id": "vehicles.il2",
@@ -4529,7 +5839,7 @@
       "version": "1.1.0",
       "title": "Штурмовик Ил-2",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.il2/1.1.0.json",
       "tags": [
         "vehicles"
@@ -4555,6 +5865,21 @@
       "preview": "previews/vehicles.jeep/1.0.0.jpg"
     },
     {
+      "id": "vehicles.jeep",
+      "version": "1.0.1",
+      "title": "Willys MB с брезентовым верхом",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.jeep/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4158,
+      "preview": "previews/vehicles.jeep/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.loco",
       "version": "1.0.0",
       "title": "Паровоз серии Э",
@@ -4574,7 +5899,7 @@
       "version": "1.1.0",
       "title": "Паровоз серии Э",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.loco/1.1.0.json",
       "tags": [
         "vehicles"
@@ -4615,6 +5940,21 @@
       "preview": "previews/vehicles.opel-blitz/1.0.0.jpg"
     },
     {
+      "id": "vehicles.opel-blitz",
+      "version": "1.0.1",
+      "title": "Opel Blitz 3",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.opel-blitz/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 5388,
+      "preview": "previews/vehicles.opel-blitz/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.pz4",
       "version": "1.0.0",
       "title": "Pz.Kpfw. IV Ausf. F2/G",
@@ -4634,7 +5974,7 @@
       "version": "1.1.0",
       "title": "Pz.Kpfw. IV Ausf. F2/G",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.pz4/1.1.0.json",
       "tags": [
         "vehicles"
@@ -4658,6 +5998,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3390,
       "preview": "previews/vehicles.raft/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.raft",
+      "version": "1.0.1",
+      "title": "Плот из брёвен с шестом",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.raft/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3390,
+      "preview": "previews/vehicles.raft/1.0.1.jpg"
     },
     {
       "id": "vehicles.rail-bogie",
@@ -4691,6 +6046,22 @@
       "preview": "previews/vehicles.sailing-ship-brig/1.0.0.jpg"
     },
     {
+      "id": "vehicles.sailing-ship-brig",
+      "version": "1.0.1",
+      "title": "Парусный корабль: бриг",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-brig/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 24629,
+      "preview": "previews/vehicles.sailing-ship-brig/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.sailing-ship-brigantine",
       "version": "1.0.0",
       "title": "Парусный корабль: бригантина",
@@ -4705,6 +6076,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 21057,
       "preview": "previews/vehicles.sailing-ship-brigantine/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.sailing-ship-brigantine",
+      "version": "1.0.1",
+      "title": "Парусный корабль: бригантина",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-brigantine/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 21057,
+      "preview": "previews/vehicles.sailing-ship-brigantine/1.0.1.jpg"
     },
     {
       "id": "vehicles.sailing-ship-corvette",
@@ -4723,6 +6110,22 @@
       "preview": "previews/vehicles.sailing-ship-corvette/1.0.0.jpg"
     },
     {
+      "id": "vehicles.sailing-ship-corvette",
+      "version": "1.0.1",
+      "title": "Парусный корабль: корвет",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-corvette/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 30161,
+      "preview": "previews/vehicles.sailing-ship-corvette/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.sailing-ship-fluyt",
       "version": "1.0.0",
       "title": "Парусный корабль: флейт",
@@ -4737,6 +6140,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 25410,
       "preview": "previews/vehicles.sailing-ship-fluyt/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.sailing-ship-fluyt",
+      "version": "1.0.1",
+      "title": "Парусный корабль: флейт",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-fluyt/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 25410,
+      "preview": "previews/vehicles.sailing-ship-fluyt/1.0.1.jpg"
     },
     {
       "id": "vehicles.sailing-ship-frigate",
@@ -4755,6 +6174,22 @@
       "preview": "previews/vehicles.sailing-ship-frigate/1.0.0.jpg"
     },
     {
+      "id": "vehicles.sailing-ship-frigate",
+      "version": "1.0.1",
+      "title": "Парусный корабль: фрегат",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-frigate/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 34937,
+      "preview": "previews/vehicles.sailing-ship-frigate/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.sailing-ship-galleon",
       "version": "1.0.0",
       "title": "Парусный корабль: галеон",
@@ -4769,6 +6204,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 32061,
       "preview": "previews/vehicles.sailing-ship-galleon/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.sailing-ship-galleon",
+      "version": "1.0.1",
+      "title": "Парусный корабль: галеон",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-galleon/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 32061,
+      "preview": "previews/vehicles.sailing-ship-galleon/1.0.1.jpg"
     },
     {
       "id": "vehicles.sailing-ship-indiaman",
@@ -4787,6 +6238,22 @@
       "preview": "previews/vehicles.sailing-ship-indiaman/1.0.0.jpg"
     },
     {
+      "id": "vehicles.sailing-ship-indiaman",
+      "version": "1.0.1",
+      "title": "Парусный корабль: ост-индский корабль",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-indiaman/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 43261,
+      "preview": "previews/vehicles.sailing-ship-indiaman/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.sailing-ship-manowar",
       "version": "1.0.0",
       "title": "Парусный корабль: линейный корабль",
@@ -4801,6 +6268,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 50657,
       "preview": "previews/vehicles.sailing-ship-manowar/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.sailing-ship-manowar",
+      "version": "1.0.1",
+      "title": "Парусный корабль: линейный корабль",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-manowar/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 50657,
+      "preview": "previews/vehicles.sailing-ship-manowar/1.0.1.jpg"
     },
     {
       "id": "vehicles.sailing-ship-schooner",
@@ -4819,6 +6302,22 @@
       "preview": "previews/vehicles.sailing-ship-schooner/1.0.0.jpg"
     },
     {
+      "id": "vehicles.sailing-ship-schooner",
+      "version": "1.0.1",
+      "title": "Парусный корабль: шхуна",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-schooner/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 22437,
+      "preview": "previews/vehicles.sailing-ship-schooner/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.sailing-ship-sloop",
       "version": "1.0.0",
       "title": "Парусный корабль: шлюп",
@@ -4833,6 +6332,22 @@
       "generator": "import.glb@1.0.0",
       "triangles": 19151,
       "preview": "previews/vehicles.sailing-ship-sloop/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.sailing-ship-sloop",
+      "version": "1.0.1",
+      "title": "Парусный корабль: шлюп",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-sloop/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 19151,
+      "preview": "previews/vehicles.sailing-ship-sloop/1.0.1.jpg"
     },
     {
       "id": "vehicles.sailing-ship-tartane",
@@ -4851,6 +6366,22 @@
       "preview": "previews/vehicles.sailing-ship-tartane/1.0.0.jpg"
     },
     {
+      "id": "vehicles.sailing-ship-tartane",
+      "version": "1.0.1",
+      "title": "Парусный корабль: тартана",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sailing-ship-tartane/1.0.1.json",
+      "tags": [
+        "vehicles",
+        "18th-century"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 14031,
+      "preview": "previews/vehicles.sailing-ship-tartane/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.sherman",
       "version": "1.0.0",
       "title": "M4A2 «Шерман»",
@@ -4864,6 +6395,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 10072,
       "preview": "previews/vehicles.sherman/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.sherman",
+      "version": "1.0.1",
+      "title": "M4A2 «Шерман»",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.sherman/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 10072,
+      "preview": "previews/vehicles.sherman/1.0.1.jpg"
     },
     {
       "id": "vehicles.stuka",
@@ -4885,7 +6431,7 @@
       "version": "1.1.0",
       "title": "Пикировщик Ju 87 D «Штука»",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.stuka/1.1.0.json",
       "tags": [
         "vehicles"
@@ -4911,6 +6457,21 @@
       "preview": "previews/vehicles.t34/1.0.0.jpg"
     },
     {
+      "id": "vehicles.t34",
+      "version": "1.0.1",
+      "title": "Танк Т-34-76",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.t34/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 10496,
+      "preview": "previews/vehicles.t34/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.t34-wreck",
       "version": "1.0.0",
       "title": "Подбитый Т-34-76 обр. 1942",
@@ -4930,7 +6491,7 @@
       "version": "1.1.0",
       "title": "Подбитый Т-34-76 обр. 1942",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.t34-wreck/1.1.0.json",
       "tags": [
         "vehicles"
@@ -4971,6 +6532,21 @@
       "preview": "previews/vehicles.tractor-stz/1.0.0.jpg"
     },
     {
+      "id": "vehicles.tractor-stz",
+      "version": "1.0.1",
+      "title": "Гусеничный трактор СТЗ-НАТИ",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.tractor-stz/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 7320,
+      "preview": "previews/vehicles.tractor-stz/1.0.1.jpg"
+    },
+    {
       "id": "vehicles.zis5",
       "version": "1.0.0",
       "title": "Грузовик ЗИС-5В «Захар»",
@@ -4984,6 +6560,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4612,
       "preview": "previews/vehicles.zis5/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.zis5",
+      "version": "1.0.1",
+      "title": "Грузовик ЗИС-5В «Захар»",
+      "category": "vehicles",
+      "status": "approved",
+      "path": "presets/vehicles/vehicles.zis5/1.0.1.json",
+      "tags": [
+        "vehicles"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4612,
+      "preview": "previews/vehicles.zis5/1.0.1.jpg"
     },
     {
       "id": "weapons.dp27",
@@ -5104,6 +6695,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2412,
       "preview": "previews/weapons.maxim/1.0.0.jpg"
+    },
+    {
+      "id": "weapons.maxim",
+      "version": "1.0.1",
+      "title": "Пулемёт Максим обр. 1910/30 на станке Соколова со щитом",
+      "category": "weapons",
+      "status": "approved",
+      "path": "presets/weapons/weapons.maxim/1.0.1.json",
+      "tags": [
+        "weapons"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2412,
+      "preview": "previews/weapons.maxim/1.0.1.jpg"
     },
     {
       "id": "weapons.mg42",

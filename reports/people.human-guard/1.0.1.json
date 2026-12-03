@@ -1,0 +1,93 @@
+{
+ "id": "people.human-guard",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:27.962147",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 20,
+  "materials": 8,
+  "triangles": 1580,
+  "vertices": 1235,
+  "slots": [
+   "human.coat.guard",
+   "human.hair",
+   "human.pants.guard",
+   "human.shirt.guard",
+   "human.shoe",
+   "human.skin",
+   "human.visor"
+  ],
+  "size": {
+   "x": 0.547,
+   "y": 1.828,
+   "z": 0.324
+  },
+  "box": {
+   "min": [
+    -0.273,
+    -0.024,
+    -0.16
+   ],
+   "max": [
+    0.273,
+    1.804,
+    0.164
+   ]
+  },
+  "drawCallsEstimate": 20
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.547,
+    "y": 1.828,
+    "z": 0.324
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e94a4397",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.human-guard/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.024)"
+ ],
+ "warnings": [
+  "mesh_0: нет UV",
+  "mesh_1: нет UV",
+  "mesh_2: нет UV",
+  "mesh_3: нет UV",
+  "mesh_7_instance_0: нет UV",
+  "mesh_8_instance_0: нет UV",
+  "mesh_9_instance_0: нет UV",
+  "mesh_7_instance_1: нет UV",
+  "mesh_8_instance_1: нет UV",
+  "mesh_9_instance_1: нет UV",
+  "mesh_4: нет UV",
+  "mesh_5: нет UV",
+  "mesh_6: нет UV",
+  "mesh_11_instance_0: нет UV",
+  "mesh_12_instance_0: нет UV",
+  "mesh_13_instance_0: нет UV",
+  "mesh_11_instance_1: нет UV",
+  "mesh_12_instance_1: нет UV",
+  "mesh_13_instance_1: нет UV",
+  "mesh_10: нет UV"
+ ]
+}

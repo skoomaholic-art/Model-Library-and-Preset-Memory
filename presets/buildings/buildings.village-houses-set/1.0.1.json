@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.village-houses-set",
+  "version": "1.0.1",
+  "title": "Набор деревенских домов",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.village-houses-set/1.0.1.glb",
+    "sha1": "cdc0ae8ea5ec78f3acb1a1ade3b0606bdcf839dc"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 2752,
+    "meshes": 244,
+    "size": {
+      "x": 53.1,
+      "y": 4.602,
+      "z": 337.981
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "glass"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e436386d"
+  },
+  "preview": "previews/buildings.village-houses-set/1.0.1.jpg",
+  "report": "reports/buildings.village-houses-set/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 6.82 → 0.17 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

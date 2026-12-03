@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/people.man-steppe/1.1.0.glb",
-    "sha1": "9a9fe4d8d42a730f8fef7ef0dd8931622e517f25"
+    "sha1": "efc8ca0cc6324edfaf8513c5a87ee40615d549a5"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -53,14 +53,14 @@
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "6d65b6de"
+    "geometryHash": "bb3e416d"
   },
   "preview": "previews/people.man-steppe/1.1.0.jpg",
   "report": "reports/people.man-steppe/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -73,7 +73,13 @@
       "date": "2026-12-03",
       "action": "improve",
       "by": "claude",
-      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); убран чёрный квадрат под ногами"
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); убран чёрный квадрат под ногами; файл уменьшен без изменения вида: 2.33 → 0.12 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

@@ -1,0 +1,67 @@
+{
+ "id": "vehicles.tractor-stz",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:47.326147",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 7320,
+  "vertices": 12043,
+  "slots": [
+   "tractor-stz.body",
+   "tractor-stz.dark",
+   "tractor-stz.seat",
+   "tractor-stz.tracks"
+  ],
+  "size": {
+   "x": 1.9,
+   "y": 2.205,
+   "z": 3.55
+  },
+  "box": {
+   "min": [
+    -0.95,
+    -0.005,
+    -1.795
+   ],
+   "max": [
+    0.95,
+    2.2,
+    1.755
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.9,
+    "y": 2.205,
+    "z": 3.55
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f9815610",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.tractor-stz/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

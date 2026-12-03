@@ -32,10 +32,10 @@
   },
   "preview": "previews/terrain.mountain/1.1.0.jpg",
   "report": "reports/terrain.mountain/1.1.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -49,6 +49,12 @@
       "action": "improve",
       "by": "claude",
       "note": "исправлена: в исходной геометрии были NaN — гора не отображалась; задан размер 60×40 м"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
     }
   ],
   "previous": "1.0.0"

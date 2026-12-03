@@ -1,7 +1,7 @@
 {
  "id": "props.kerosene-can",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:49.363635",
+ "date": "2026-12-03T11:53:00.817129",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 5,
   "materials": 5,
   "triangles": 1788,
-  "vertices": 5364,
+  "vertices": 1354,
   "slots": [
    "kerosene-can.body",
    "kerosene-can.cap",
@@ -54,7 +54,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "46797942",
+   "hash": "15c9406c",
    "note": "файл GLB фиксирован"
   },
   "visual": {

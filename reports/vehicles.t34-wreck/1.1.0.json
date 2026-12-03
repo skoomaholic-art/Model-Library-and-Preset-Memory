@@ -1,7 +1,7 @@
 {
  "id": "vehicles.t34-wreck",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:45.740199",
+ "date": "2026-12-03T11:53:03.429411",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 8,
   "materials": 8,
   "triangles": 10280,
-  "vertices": 30840,
+  "vertices": 15145,
   "slots": [
    "t34-wreck.burnt",
    "t34-wreck.dark",
@@ -57,7 +57,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "253a09a5",
+   "hash": "b5f41a7a",
    "note": "файл GLB фиксирован"
   },
   "visual": {

@@ -1,7 +1,7 @@
 {
  "id": "vehicles.stuka",
  "version": "1.1.0",
- "date": "2026-12-03T11:11:42.837615",
+ "date": "2026-12-03T11:53:02.998392",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -12,7 +12,7 @@
   "meshes": 6,
   "materials": 6,
   "triangles": 3132,
-  "vertices": 9396,
+  "vertices": 4482,
   "slots": [
    "stuka.dark",
    "stuka.decal",
@@ -55,7 +55,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "5d8b7041",
+   "hash": "90ffd079",
    "note": "файл GLB фиксирован"
   },
   "visual": {

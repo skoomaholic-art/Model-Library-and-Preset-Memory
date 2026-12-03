@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.tractor-stz",
+  "version": "1.0.1",
+  "title": "Гусеничный трактор СТЗ-НАТИ",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.tractor-stz/1.0.1.glb",
+    "sha1": "ce4b92ab947ac985895cf5284d610139f80f6793"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 7320,
+    "meshes": 4,
+    "size": {
+      "x": 1.9,
+      "y": 2.205,
+      "z": 3.55
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tractor-stz.body"
+    },
+    {
+      "slot": "tractor-stz.dark"
+    },
+    {
+      "slot": "tractor-stz.seat"
+    },
+    {
+      "slot": "tractor-stz.tracks"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "f9815610"
+  },
+  "preview": "previews/vehicles.tractor-stz/1.0.1.jpg",
+  "report": "reports/vehicles.tractor-stz/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.71 → 0.43 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}
