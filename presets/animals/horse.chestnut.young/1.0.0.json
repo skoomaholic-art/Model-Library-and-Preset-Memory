@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "horse.chestnut.young",
+  "version": "1.0.0",
+  "title": "Рыжая молодая лошадь",
+  "extends": "horse.base@1.0.0",
+  "seed": 571,
+  "overrides": {
+    "coatColor": "#A45C36",
+    "height": 1.48,
+    "maneLength": 0.65,
+    "age": 4,
+    "pose": "idle"
+  },
+  "tags": [
+    "animal",
+    "horse",
+    "chestnut",
+    "young"
+  ],
+  "category": "animals",
+  "status": "review",
+  "source": {
+    "type": "derived",
+    "license": "TBD",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 1716,
+    "meshes": 23,
+    "size": {
+      "x": 0.742,
+      "y": 1.971,
+      "z": 2.749
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "horse.coat",
+      "texture": "tex/models/horse.coat.png"
+    },
+    {
+      "slot": "horse.eye",
+      "texture": "tex/models/horse.eye.png"
+    },
+    {
+      "slot": "horse.hoof",
+      "texture": "tex/models/horse.hoof.png"
+    },
+    {
+      "slot": "horse.leather",
+      "texture": "tex/models/horse.leather.png"
+    },
+    {
+      "slot": "horse.mane",
+      "texture": "tex/models/horse.mane.png"
+    },
+    {
+      "slot": "horse.muzzle",
+      "texture": "tex/models/horse.muzzle.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "animals.horse@2.0.0",
+    "geometryHash": "035e6285"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/horse.chestnut.young/1.0.0.png",
+  "report": "reports/horse.chestnut.young/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

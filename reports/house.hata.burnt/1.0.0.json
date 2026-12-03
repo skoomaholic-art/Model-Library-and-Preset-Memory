@@ -1,0 +1,103 @@
+{
+  "id": "house.hata.burnt",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:42.934Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0"
+  },
+  "chain": [
+    "house.hata.base@1.0.0",
+    "house.hata.burnt@1.0.0"
+  ],
+  "genMs": 57,
+  "metrics": {
+    "meshes": 11,
+    "materials": 11,
+    "triangles": 3380,
+    "vertices": 10140,
+    "slots": [
+      "house_hata.door",
+      "house_hata.gable",
+      "house_hata.glass",
+      "house_hata.plinth",
+      "house_hata.roof",
+      "house_hata.rubble",
+      "house_hata.shutters",
+      "house_hata.soot",
+      "house_hata.trim",
+      "house_hata.void",
+      "house_hata.wall"
+    ],
+    "size": {
+      "x": 8.896,
+      "y": 5.042,
+      "z": 6.783
+    },
+    "box": {
+      "min": [
+        -4.448,
+        0,
+        -3.392
+      ],
+      "max": [
+        4.448,
+        5.042,
+        3.392
+      ]
+    },
+    "drawCallsEstimate": 11
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 8.896,
+        "y": 5.042,
+        "z": 6.783
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "8b079ee6"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 3380,
+      "budget": 12000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "house_hata.door",
+        "house_hata.gable",
+        "house_hata.glass",
+        "house_hata.plinth",
+        "house_hata.roof",
+        "house_hata.rubble",
+        "house_hata.shutters",
+        "house_hata.soot",
+        "house_hata.trim",
+        "house_hata.void",
+        "house_hata.wall"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/house.hata.burnt/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

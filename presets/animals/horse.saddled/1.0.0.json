@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "horse.saddled",
+  "version": "1.0.0",
+  "title": "Лошадь под казахским седлом",
+  "extends": "horse.base@1.0.0",
+  "seed": 1,
+  "overrides": {
+    "saddle": true,
+    "socks": "front",
+    "blaze": true
+  },
+  "tags": [
+    "animal",
+    "horse",
+    "saddle",
+    "riding"
+  ],
+  "category": "animals",
+  "status": "review",
+  "source": {
+    "type": "derived",
+    "license": "TBD",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 2340,
+    "meshes": 27,
+    "size": {
+      "x": 0.764,
+      "y": 2.024,
+      "z": 2.808
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "horse.blaze",
+      "texture": "tex/models/horse.blaze.png"
+    },
+    {
+      "slot": "horse.coat",
+      "texture": "tex/models/horse.coat.png"
+    },
+    {
+      "slot": "horse.eye",
+      "texture": "tex/models/horse.eye.png"
+    },
+    {
+      "slot": "horse.hoof",
+      "texture": "tex/models/horse.hoof.png"
+    },
+    {
+      "slot": "horse.leather",
+      "texture": "tex/models/horse.leather.png"
+    },
+    {
+      "slot": "horse.mane",
+      "texture": "tex/models/horse.mane.png"
+    },
+    {
+      "slot": "horse.metal",
+      "texture": "tex/models/horse.metal.png"
+    },
+    {
+      "slot": "horse.muzzle",
+      "texture": "tex/models/horse.muzzle.png"
+    },
+    {
+      "slot": "horse.saddle_felt",
+      "texture": "tex/models/horse.saddle_felt.png"
+    },
+    {
+      "slot": "horse.socks",
+      "texture": "tex/models/horse.socks.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "animals.horse@2.0.0",
+    "geometryHash": "d5656ec2"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/horse.saddled/1.0.0.png",
+  "report": "reports/horse.saddled/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

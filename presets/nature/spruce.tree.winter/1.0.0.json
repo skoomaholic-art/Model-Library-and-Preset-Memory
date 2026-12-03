@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "spruce.tree.winter",
+  "version": "1.0.0",
+  "title": "Ель зимняя, со снегом",
+  "category": "nature",
+  "generator": "nature.tree@2.0.0",
+  "seed": 5,
+  "params": {
+    "species": "spruce",
+    "height": 14,
+    "trunkRadius": 0.3,
+    "foliageDensity": 0.8,
+    "season": "winter",
+    "age": 50
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "tree",
+    "spruce",
+    "conifer",
+    "winter",
+    "snow"
+  ],
+  "dimensions": {
+    "height": 14
+  },
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "TBD",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 1640,
+    "meshes": 3,
+    "size": {
+      "x": 7.153,
+      "y": 14,
+      "z": 7.708
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree_spruce.bark",
+      "texture": "tex/models/tree_spruce.bark.png"
+    },
+    {
+      "slot": "tree_spruce.needles",
+      "texture": "tex/models/tree_spruce.needles.png"
+    },
+    {
+      "slot": "tree_spruce.snow",
+      "texture": "tex/models/tree_spruce.snow.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0",
+    "geometryHash": "a5510d3f"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/spruce.tree.winter/1.0.0.png",
+  "report": "reports/spruce.tree.winter/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

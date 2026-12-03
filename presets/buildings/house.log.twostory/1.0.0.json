@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "house.log.twostory",
+  "version": "1.0.0",
+  "title": "Двухэтажный сруб с крыльцом",
+  "category": "buildings",
+  "generator": "buildings.house@2.0.0",
+  "seed": 21,
+  "params": {
+    "style": "log",
+    "width": 8,
+    "depth": 6,
+    "floors": 2,
+    "floorHeight": 2.6,
+    "roof": "gable",
+    "roofPitch": 0.7,
+    "windowsFront": 3,
+    "windowsSide": 2,
+    "door": true,
+    "porch": true
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "house",
+    "log",
+    "russia",
+    "timber"
+  ],
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "TBD",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 10544,
+    "meshes": 7,
+    "size": {
+      "x": 9,
+      "y": 7.982,
+      "z": 8.284
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house_log.door",
+      "texture": "tex/models/house_log.door.png"
+    },
+    {
+      "slot": "house_log.glass",
+      "texture": "tex/models/house_log.glass.png"
+    },
+    {
+      "slot": "house_log.plinth",
+      "texture": "tex/models/house_log.plinth.png"
+    },
+    {
+      "slot": "house_log.roof",
+      "texture": "tex/models/house_log.roof.png"
+    },
+    {
+      "slot": "house_log.shutters",
+      "texture": "tex/models/house_log.shutters.png"
+    },
+    {
+      "slot": "house_log.trim",
+      "texture": "tex/models/house_log.trim.png"
+    },
+    {
+      "slot": "house_log.wall",
+      "texture": "tex/models/house_log.wall.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0",
+    "geometryHash": "4d7e62bf"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/house.log.twostory/1.0.0.png",
+  "report": "reports/house.log.twostory/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

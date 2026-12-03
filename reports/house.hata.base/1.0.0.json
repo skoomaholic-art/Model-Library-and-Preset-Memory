@@ -1,0 +1,96 @@
+{
+  "id": "house.hata.base",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:41.635Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0"
+  },
+  "chain": [
+    "house.hata.base@1.0.0"
+  ],
+  "genMs": 43,
+  "metrics": {
+    "meshes": 8,
+    "materials": 8,
+    "triangles": 2444,
+    "vertices": 7332,
+    "slots": [
+      "house_hata.door",
+      "house_hata.glass",
+      "house_hata.plinth",
+      "house_hata.roof",
+      "house_hata.roof_end",
+      "house_hata.shutters",
+      "house_hata.trim",
+      "house_hata.wall"
+    ],
+    "size": {
+      "x": 7.96,
+      "y": 4.902,
+      "z": 5.96
+    },
+    "box": {
+      "min": [
+        -3.98,
+        0,
+        -2.98
+      ],
+      "max": [
+        3.98,
+        4.902,
+        2.98
+      ]
+    },
+    "drawCallsEstimate": 8
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 7.96,
+        "y": 4.902,
+        "z": 5.96
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "b2ffb489"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 2444,
+      "budget": 12000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "house_hata.door",
+        "house_hata.glass",
+        "house_hata.plinth",
+        "house_hata.roof",
+        "house_hata.roof_end",
+        "house_hata.shutters",
+        "house_hata.trim",
+        "house_hata.wall"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/house.hata.base/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

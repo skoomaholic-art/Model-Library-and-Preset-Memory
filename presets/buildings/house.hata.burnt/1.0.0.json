@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "house.hata.burnt",
+  "version": "1.0.0",
+  "title": "Хата сгоревшая",
+  "extends": "house.hata.base@1.0.0",
+  "seed": 9,
+  "overrides": {
+    "damage": 0.75
+  },
+  "tags": [
+    "house",
+    "hata",
+    "ruin",
+    "war"
+  ],
+  "category": "buildings",
+  "status": "review",
+  "source": {
+    "type": "derived",
+    "license": "TBD",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 3380,
+    "meshes": 11,
+    "size": {
+      "x": 8.896,
+      "y": 5.042,
+      "z": 6.783
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house_hata.door",
+      "texture": "tex/models/house_hata.door.png"
+    },
+    {
+      "slot": "house_hata.gable",
+      "texture": "tex/models/house_hata.gable.png"
+    },
+    {
+      "slot": "house_hata.glass",
+      "texture": "tex/models/house_hata.glass.png"
+    },
+    {
+      "slot": "house_hata.plinth",
+      "texture": "tex/models/house_hata.plinth.png"
+    },
+    {
+      "slot": "house_hata.roof",
+      "texture": "tex/models/house_hata.roof.png"
+    },
+    {
+      "slot": "house_hata.rubble",
+      "texture": "tex/models/house_hata.rubble.png"
+    },
+    {
+      "slot": "house_hata.shutters",
+      "texture": "tex/models/house_hata.shutters.png"
+    },
+    {
+      "slot": "house_hata.soot",
+      "texture": "tex/models/house_hata.soot.png"
+    },
+    {
+      "slot": "house_hata.trim",
+      "texture": "tex/models/house_hata.trim.png"
+    },
+    {
+      "slot": "house_hata.void",
+      "texture": "tex/models/house_hata.void.png"
+    },
+    {
+      "slot": "house_hata.wall",
+      "texture": "tex/models/house_hata.wall.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0",
+    "geometryHash": "8b079ee6"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/house.hata.burnt/1.0.0.png",
+  "report": "reports/house.hata.burnt/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "horse.saddled",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:48.139Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "animals.horse@2.0.0"
+  },
+  "chain": [
+    "horse.base@1.0.0",
+    "horse.saddled@1.0.0"
+  ],
+  "genMs": 43,
+  "metrics": {
+    "meshes": 27,
+    "materials": 10,
+    "triangles": 2340,
+    "vertices": 3620,
+    "slots": [
+      "horse.blaze",
+      "horse.coat",
+      "horse.eye",
+      "horse.hoof",
+      "horse.leather",
+      "horse.mane",
+      "horse.metal",
+      "horse.muzzle",
+      "horse.saddle_felt",
+      "horse.socks"
+    ],
+    "size": {
+      "x": 0.764,
+      "y": 2.024,
+      "z": 2.808
+    },
+    "box": {
+      "min": [
+        -0.382,
+        -0.007,
+        -1.163
+      ],
+      "max": [
+        0.382,
+        2.017,
+        1.645
+      ]
+    },
+    "drawCallsEstimate": 27
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.764,
+        "y": 2.024,
+        "z": 2.808
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "d5656ec2"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 2340,
+      "budget": 9000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "horse.blaze",
+        "horse.coat",
+        "horse.eye",
+        "horse.hoof",
+        "horse.leather",
+        "horse.mane",
+        "horse.metal",
+        "horse.muzzle",
+        "horse.saddle_felt",
+        "horse.socks"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "missing": []
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/horse.saddled/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

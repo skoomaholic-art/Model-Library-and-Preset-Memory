@@ -1,0 +1,92 @@
+{
+  "id": "horse.base",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:45.679Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "animals.horse@2.0.0"
+  },
+  "chain": [
+    "horse.base@1.0.0"
+  ],
+  "genMs": 24,
+  "metrics": {
+    "meshes": 23,
+    "materials": 6,
+    "triangles": 1716,
+    "vertices": 2085,
+    "slots": [
+      "horse.coat",
+      "horse.eye",
+      "horse.hoof",
+      "horse.leather",
+      "horse.mane",
+      "horse.muzzle"
+    ],
+    "size": {
+      "x": 0.762,
+      "y": 2.024,
+      "z": 2.808
+    },
+    "box": {
+      "min": [
+        -0.381,
+        -0.007,
+        -1.163
+      ],
+      "max": [
+        0.381,
+        2.017,
+        1.645
+      ]
+    },
+    "drawCallsEstimate": 23
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 0.762,
+        "y": 2.024,
+        "z": 2.808
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "500c4be4"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 1716,
+      "budget": 9000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "horse.coat",
+        "horse.eye",
+        "horse.hoof",
+        "horse.leather",
+        "horse.mane",
+        "horse.muzzle"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "missing": []
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/horse.base/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,87 @@
+{
+  "id": "oak.tree.young",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:34.634Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0"
+  },
+  "chain": [
+    "oak.tree.base@1.0.0",
+    "oak.tree.young@1.0.0"
+  ],
+  "genMs": 135,
+  "metrics": {
+    "meshes": 3,
+    "materials": 3,
+    "triangles": 6616,
+    "vertices": 19848,
+    "slots": [
+      "tree_oak.bark",
+      "tree_oak.leaves",
+      "tree_oak.leaves_shade"
+    ],
+    "size": {
+      "x": 4.675,
+      "y": 5,
+      "z": 4.904
+    },
+    "box": {
+      "min": [
+        -2.337,
+        0,
+        -2.452
+      ],
+      "max": [
+        2.337,
+        5,
+        2.452
+      ]
+    },
+    "drawCallsEstimate": 3
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 4.675,
+        "y": 5,
+        "z": 4.904
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "b3a00e8d"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 6616,
+      "budget": 9000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "tree_oak.bark",
+        "tree_oak.leaves",
+        "tree_oak.leaves_shade"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/oak.tree.young/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

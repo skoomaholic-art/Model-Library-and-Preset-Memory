@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "oak.tree.base",
+  "version": "1.0.0",
+  "title": "Дуб черешчатый, взрослый",
+  "category": "nature",
+  "generator": "nature.tree@2.0.0",
+  "seed": 42,
+  "params": {
+    "species": "oak",
+    "height": 9,
+    "trunkRadius": 0.38,
+    "branchCount": 7,
+    "depth": 3,
+    "foliageDensity": 0.8,
+    "season": "summer",
+    "age": 60
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "tree",
+    "oak",
+    "deciduous",
+    "steppe"
+  ],
+  "dimensions": {
+    "height": 9
+  },
+  "status": "review",
+  "source": {
+    "type": "original-procedural",
+    "license": "TBD",
+    "origin": "Procedural 3D Studio"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 8232,
+    "meshes": 3,
+    "size": {
+      "x": 10.638,
+      "y": 9,
+      "z": 8.766
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree_oak.bark",
+      "texture": "tex/models/tree_oak.bark.png"
+    },
+    {
+      "slot": "tree_oak.leaves",
+      "texture": "tex/models/tree_oak.leaves.png"
+    },
+    {
+      "slot": "tree_oak.leaves_shade",
+      "texture": "tex/models/tree_oak.leaves_shade.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0",
+    "geometryHash": "75272c65"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/oak.tree.base/1.0.0.png",
+  "report": "reports/oak.tree.base/1.0.0.json",
+  "statusReason": "технические проверки пройдены; визуальная приёмка — владельцем"
+}

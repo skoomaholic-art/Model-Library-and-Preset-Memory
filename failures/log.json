@@ -1,0 +1,7 @@
+[
+  { "date": "2026-12-03", "area": "viewer", "symptom": "клетки листа справа белые или пустые", "cause": "проход теней WebGL при нескольких viewport с ножницами пишет в соседние клетки", "fix": "renderer.shadowMap.autoUpdate=false после первого кадра; инфо-панель вынесена под холст", "test": "screenshot.py: все 6 клеток непустые" },
+  { "date": "2026-12-03", "area": "buildings.house", "symptom": "вальмовая крыша висит плитами над стенами", "cause": "неверный знак смещения укороченных полос ската", "fix": "вальма — 4 цельных ската; полосы — только для разрушенной кровли (damage ≥ 0.4)", "test": "tests/generators.test.js: log hip; превью house.log.twostory, house.hata.base" },
+  { "date": "2026-12-03", "area": "nature.tree", "symptom": "крона «леденцами», мало листвы", "cause": "комки листвы только на концах ветвей", "fix": "комки и на серединах последних колен, LOD0 detail 1, LOD1/2 — только концы", "test": "бюджеты lod0/1/2 в tests/generators.test.js" },
+  { "date": "2026-12-03", "area": "oak.tree.base@1.0.0", "symptom": "9064 △ > бюджета 9000", "cause": "branchCount 8 при depth 3", "fix": "branchCount 7 (итерация 2 из 3)", "test": "reports/oak.tree.base/1.0.0.json budget.ok" },
+  { "date": "2026-12-03", "area": "nature.tree spruce", "symptom": "вырожденные грани у вершины ярусов", "cause": "ConeGeometry сходится в точку", "fix": "CylinderGeometry с верхним радиусом 3%", "test": "validateMesh без предупреждений" }
+]

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "engineMin": "2.0.0",
+  "models": [
+    {
+      "id": "birch.tree.base",
+      "version": "1.0.0",
+      "title": "Берёза повислая",
+      "category": "nature",
+      "status": "review",
+      "path": "presets/nature/birch.tree.base/1.0.0.json",
+      "tags": [
+        "tree",
+        "birch",
+        "deciduous"
+      ],
+      "style": "stylized-realistic",
+      "generator": "nature.tree@2.0.0",
+      "triangles": 8296,
+      "preview": "previews/birch.tree.base/1.0.0.png"
+    },
+    {
+      "id": "horse.base",
+      "version": "1.0.0",
+      "title": "Казахская степная лошадь (жабы), гнедая",
+      "category": "animals",
+      "status": "review",
+      "path": "presets/animals/horse.base/1.0.0.json",
+      "tags": [
+        "animal",
+        "horse",
+        "kazakh",
+        "steppe",
+        "quadruped"
+      ],
+      "style": "stylized-realistic",
+      "generator": "animals.horse@2.0.0",
+      "triangles": 1716,
+      "preview": "previews/horse.base/1.0.0.png"
+    },
+    {
+      "id": "horse.chestnut.young",
+      "version": "1.0.0",
+      "title": "Рыжая молодая лошадь",
+      "category": "animals",
+      "status": "review",
+      "path": "presets/animals/horse.chestnut.young/1.0.0.json",
+      "tags": [
+        "animal",
+        "horse",
+        "chestnut",
+        "young"
+      ],
+      "extends": "horse.base@1.0.0",
+      "triangles": 1716,
+      "preview": "previews/horse.chestnut.young/1.0.0.png"
+    },
+    {
+      "id": "horse.saddled",
+      "version": "1.0.0",
+      "title": "Лошадь под казахским седлом",
+      "category": "animals",
+      "status": "review",
+      "path": "presets/animals/horse.saddled/1.0.0.json",
+      "tags": [
+        "animal",
+        "horse",
+        "saddle",
+        "riding"
+      ],
+      "extends": "horse.base@1.0.0",
+      "triangles": 2340,
+      "preview": "previews/horse.saddled/1.0.0.png"
+    },
+    {
+      "id": "house.adobe.base",
+      "version": "1.0.0",
+      "title": "Саманный дом, плоская крыша",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/house.adobe.base/1.0.0.json",
+      "tags": [
+        "house",
+        "adobe",
+        "kazakh-aul",
+        "1940s"
+      ],
+      "style": "stylized-realistic",
+      "generator": "buildings.house@2.0.0",
+      "triangles": 1504,
+      "preview": "previews/house.adobe.base/1.0.0.png"
+    },
+    {
+      "id": "house.hata.base",
+      "version": "1.0.0",
+      "title": "Хата-мазанка под соломой",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/house.hata.base/1.0.0.json",
+      "tags": [
+        "house",
+        "hata",
+        "ukraine",
+        "thatch",
+        "1940s"
+      ],
+      "style": "stylized-realistic",
+      "generator": "buildings.house@2.0.0",
+      "triangles": 2444,
+      "preview": "previews/house.hata.base/1.0.0.png"
+    },
+    {
+      "id": "house.hata.burnt",
+      "version": "1.0.0",
+      "title": "Хата сгоревшая",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/house.hata.burnt/1.0.0.json",
+      "tags": [
+        "house",
+        "hata",
+        "ruin",
+        "war"
+      ],
+      "extends": "house.hata.base@1.0.0",
+      "triangles": 3380,
+      "preview": "previews/house.hata.burnt/1.0.0.png"
+    },
+    {
+      "id": "house.log.twostory",
+      "version": "1.0.0",
+      "title": "Двухэтажный сруб с крыльцом",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/house.log.twostory/1.0.0.json",
+      "tags": [
+        "house",
+        "log",
+        "russia",
+        "timber"
+      ],
+      "style": "stylized-realistic",
+      "generator": "buildings.house@2.0.0",
+      "triangles": 10544,
+      "preview": "previews/house.log.twostory/1.0.0.png"
+    },
+    {
+      "id": "oak.tree.autumn",
+      "version": "1.0.0",
+      "title": "Дуб осенний",
+      "category": "nature",
+      "status": "review",
+      "path": "presets/nature/oak.tree.autumn/1.0.0.json",
+      "tags": [
+        "tree",
+        "oak",
+        "autumn"
+      ],
+      "extends": "oak.tree.base@1.0.0",
+      "triangles": 6012,
+      "preview": "previews/oak.tree.autumn/1.0.0.png"
+    },
+    {
+      "id": "oak.tree.base",
+      "version": "1.0.0",
+      "title": "Дуб черешчатый, взрослый",
+      "category": "nature",
+      "status": "review",
+      "path": "presets/nature/oak.tree.base/1.0.0.json",
+      "tags": [
+        "tree",
+        "oak",
+        "deciduous",
+        "steppe"
+      ],
+      "style": "stylized-realistic",
+      "generator": "nature.tree@2.0.0",
+      "triangles": 8232,
+      "preview": "previews/oak.tree.base/1.0.0.png"
+    },
+    {
+      "id": "oak.tree.young",
+      "version": "1.0.0",
+      "title": "Дуб молодой",
+      "category": "nature",
+      "status": "review",
+      "path": "presets/nature/oak.tree.young/1.0.0.json",
+      "tags": [
+        "tree",
+        "oak",
+        "young"
+      ],
+      "extends": "oak.tree.base@1.0.0",
+      "triangles": 6616,
+      "preview": "previews/oak.tree.young/1.0.0.png"
+    },
+    {
+      "id": "spruce.tree.winter",
+      "version": "1.0.0",
+      "title": "Ель зимняя, со снегом",
+      "category": "nature",
+      "status": "review",
+      "path": "presets/nature/spruce.tree.winter/1.0.0.json",
+      "tags": [
+        "tree",
+        "spruce",
+        "conifer",
+        "winter",
+        "snow"
+      ],
+      "style": "stylized-realistic",
+      "generator": "nature.tree@2.0.0",
+      "triangles": 1640,
+      "preview": "previews/spruce.tree.winter/1.0.0.png"
+    }
+  ]
+}

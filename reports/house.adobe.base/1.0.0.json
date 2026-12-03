@@ -1,0 +1,92 @@
+{
+  "id": "house.adobe.base",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:40.362Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0"
+  },
+  "chain": [
+    "house.adobe.base@1.0.0"
+  ],
+  "genMs": 30,
+  "metrics": {
+    "meshes": 6,
+    "materials": 6,
+    "triangles": 1504,
+    "vertices": 4512,
+    "slots": [
+      "house_adobe.door",
+      "house_adobe.glass",
+      "house_adobe.plinth",
+      "house_adobe.roof",
+      "house_adobe.trim",
+      "house_adobe.wall"
+    ],
+    "size": {
+      "x": 6.3,
+      "y": 3.65,
+      "z": 4.975
+    },
+    "box": {
+      "min": [
+        -3.15,
+        0,
+        -2.487
+      ],
+      "max": [
+        3.15,
+        3.65,
+        2.487
+      ]
+    },
+    "drawCallsEstimate": 6
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 6.3,
+        "y": 3.65,
+        "z": 4.975
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "5090b08a"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 1504,
+      "budget": 12000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "house_adobe.door",
+        "house_adobe.glass",
+        "house_adobe.plinth",
+        "house_adobe.roof",
+        "house_adobe.trim",
+        "house_adobe.wall"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/house.adobe.base/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
