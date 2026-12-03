@@ -1,0 +1,94 @@
+{
+  "id": "house.log.twostory",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:44.297Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0"
+  },
+  "chain": [
+    "house.log.twostory@1.0.0"
+  ],
+  "genMs": 83,
+  "metrics": {
+    "meshes": 7,
+    "materials": 7,
+    "triangles": 10544,
+    "vertices": 31632,
+    "slots": [
+      "house_log.door",
+      "house_log.glass",
+      "house_log.plinth",
+      "house_log.roof",
+      "house_log.shutters",
+      "house_log.trim",
+      "house_log.wall"
+    ],
+    "size": {
+      "x": 9,
+      "y": 7.982,
+      "z": 8.284
+    },
+    "box": {
+      "min": [
+        -4.5,
+        0,
+        -4.142
+      ],
+      "max": [
+        4.5,
+        7.982,
+        4.142
+      ]
+    },
+    "drawCallsEstimate": 7
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 9,
+        "y": 7.982,
+        "z": 8.284
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "4d7e62bf"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 10544,
+      "budget": 12000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "house_log.door",
+        "house_log.glass",
+        "house_log.plinth",
+        "house_log.roof",
+        "house_log.shutters",
+        "house_log.trim",
+        "house_log.wall"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/house.log.twostory/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

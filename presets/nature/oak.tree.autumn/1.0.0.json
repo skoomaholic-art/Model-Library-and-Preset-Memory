@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "oak.tree.autumn",
+  "version": "1.0.0",
+  "title": "Дуб осенний",
+  "extends": "oak.tree.base@1.0.0",
+  "seed": 42,
+  "overrides": {
+    "season": "autumn",
+    "foliageDensity": 0.6
+  },
+  "tags": [
+    "tree",
+    "oak",
+    "autumn"
+  ],
+  "category": "nature",
+  "status": "approved",
+  "source": {
+    "type": "derived",
+    "license": "CC-BY-NC-4.0",
+    "origin": "Procedural 3D Studio",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "визуальная приёмка владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 6012,
+    "meshes": 3,
+    "size": {
+      "x": 10.77,
+      "y": 9,
+      "z": 8.951
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree_oak.bark",
+      "texture": "tex/models/tree_oak.bark.png"
+    },
+    {
+      "slot": "tree_oak.leaves",
+      "texture": "tex/models/tree_oak.leaves.png"
+    },
+    {
+      "slot": "tree_oak.leaves_shade",
+      "texture": "tex/models/tree_oak.leaves_shade.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0",
+    "geometryHash": "6a1c80f0"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/oak.tree.autumn/1.0.0.png",
+  "report": "reports/oak.tree.autumn/1.0.0.json",
+  "statusReason": "визуальная приёмка владельцем"
+}

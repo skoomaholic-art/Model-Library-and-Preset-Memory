@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "birch.tree.base",
+  "version": "1.0.0",
+  "title": "Берёза повислая",
+  "category": "nature",
+  "generator": "nature.tree@2.0.0",
+  "seed": 11,
+  "params": {
+    "species": "birch",
+    "height": 12,
+    "trunkRadius": 0.22,
+    "branchCount": 7,
+    "depth": 3,
+    "foliageDensity": 0.75,
+    "season": "summer",
+    "age": 35
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "tree",
+    "birch",
+    "deciduous"
+  ],
+  "dimensions": {
+    "height": 12
+  },
+  "status": "approved",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "origin": "Procedural 3D Studio",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "визуальная приёмка владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 8296,
+    "meshes": 3,
+    "size": {
+      "x": 5.474,
+      "y": 12,
+      "z": 6.527
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree_birch.bark",
+      "texture": "tex/models/tree_birch.bark.png"
+    },
+    {
+      "slot": "tree_birch.leaves",
+      "texture": "tex/models/tree_birch.leaves.png"
+    },
+    {
+      "slot": "tree_birch.leaves_shade",
+      "texture": "tex/models/tree_birch.leaves_shade.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0",
+    "geometryHash": "5854b8be"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/birch.tree.base/1.0.0.png",
+  "report": "reports/birch.tree.base/1.0.0.json",
+  "statusReason": "визуальная приёмка владельцем"
+}

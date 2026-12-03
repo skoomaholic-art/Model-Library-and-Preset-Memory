@@ -1,0 +1,86 @@
+{
+  "id": "spruce.tree.winter",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:39.085Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0"
+  },
+  "chain": [
+    "spruce.tree.winter@1.0.0"
+  ],
+  "genMs": 32,
+  "metrics": {
+    "meshes": 3,
+    "materials": 3,
+    "triangles": 1640,
+    "vertices": 4920,
+    "slots": [
+      "tree_spruce.bark",
+      "tree_spruce.needles",
+      "tree_spruce.snow"
+    ],
+    "size": {
+      "x": 7.153,
+      "y": 14,
+      "z": 7.708
+    },
+    "box": {
+      "min": [
+        -3.576,
+        0,
+        -3.854
+      ],
+      "max": [
+        3.576,
+        14,
+        3.854
+      ]
+    },
+    "drawCallsEstimate": 3
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 7.153,
+        "y": 14,
+        "z": 7.708
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "a5510d3f"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 1640,
+      "budget": 9000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "tree_spruce.bark",
+        "tree_spruce.needles",
+        "tree_spruce.snow"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/spruce.tree.winter/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

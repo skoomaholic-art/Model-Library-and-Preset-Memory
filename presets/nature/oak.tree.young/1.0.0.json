@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "oak.tree.young",
+  "version": "1.0.0",
+  "title": "Дуб молодой",
+  "extends": "oak.tree.base@1.0.0",
+  "seed": 7,
+  "overrides": {
+    "height": 5,
+    "age": 12,
+    "trunkRadius": 0.16,
+    "branchCount": 6
+  },
+  "tags": [
+    "tree",
+    "oak",
+    "young"
+  ],
+  "category": "nature",
+  "status": "approved",
+  "source": {
+    "type": "derived",
+    "license": "CC-BY-NC-4.0",
+    "origin": "Procedural 3D Studio",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "визуальная приёмка владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 6616,
+    "meshes": 3,
+    "size": {
+      "x": 4.675,
+      "y": 5,
+      "z": 4.904
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree_oak.bark",
+      "texture": "tex/models/tree_oak.bark.png"
+    },
+    {
+      "slot": "tree_oak.leaves",
+      "texture": "tex/models/tree_oak.leaves.png"
+    },
+    {
+      "slot": "tree_oak.leaves_shade",
+      "texture": "tex/models/tree_oak.leaves_shade.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0",
+    "geometryHash": "b3a00e8d"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/oak.tree.young/1.0.0.png",
+  "report": "reports/oak.tree.young/1.0.0.json",
+  "statusReason": "визуальная приёмка владельцем"
+}

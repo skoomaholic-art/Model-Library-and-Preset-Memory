@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "horse.base",
+  "version": "1.0.0",
+  "title": "Казахская степная лошадь (жабы), гнедая",
+  "category": "animals",
+  "generator": "animals.horse@2.0.0",
+  "seed": 1,
+  "params": {
+    "height": 1.52,
+    "coatColor": "#6a4028",
+    "maneLength": 0.6,
+    "tailLength": 0.8,
+    "age": 7,
+    "build": 1.05,
+    "bridle": true
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animal",
+    "horse",
+    "kazakh",
+    "steppe",
+    "quadruped"
+  ],
+  "prototype": {
+    "name": "казахская лошадь типа жабы",
+    "year": "XX век",
+    "note": "рост 152 см в холке; габарит по голове выше"
+  },
+  "status": "approved",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "origin": "Procedural 3D Studio",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "визуальная приёмка владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 1716,
+    "meshes": 23,
+    "size": {
+      "x": 0.762,
+      "y": 2.024,
+      "z": 2.808
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "horse.coat",
+      "texture": "tex/models/horse.coat.png"
+    },
+    {
+      "slot": "horse.eye",
+      "texture": "tex/models/horse.eye.png"
+    },
+    {
+      "slot": "horse.hoof",
+      "texture": "tex/models/horse.hoof.png"
+    },
+    {
+      "slot": "horse.leather",
+      "texture": "tex/models/horse.leather.png"
+    },
+    {
+      "slot": "horse.mane",
+      "texture": "tex/models/horse.mane.png"
+    },
+    {
+      "slot": "horse.muzzle",
+      "texture": "tex/models/horse.muzzle.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "animals.horse@2.0.0",
+    "geometryHash": "500c4be4"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/horse.base/1.0.0.png",
+  "report": "reports/horse.base/1.0.0.json",
+  "statusReason": "визуальная приёмка владельцем"
+}

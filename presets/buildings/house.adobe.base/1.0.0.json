@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "house.adobe.base",
+  "version": "1.0.0",
+  "title": "Саманный дом, плоская крыша",
+  "category": "buildings",
+  "generator": "buildings.house@2.0.0",
+  "seed": 3,
+  "params": {
+    "style": "adobe",
+    "width": 6,
+    "depth": 4.4,
+    "floors": 1,
+    "floorHeight": 2.4,
+    "roof": "flat",
+    "windowsFront": 1,
+    "windowsSide": 1,
+    "door": true,
+    "chimney": true
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "house",
+    "adobe",
+    "kazakh-aul",
+    "1940s"
+  ],
+  "prototype": {
+    "name": "саманный дом аула",
+    "year": "1930–1950"
+  },
+  "usedIn": [
+    "Tumar: аул (makeAdobeHouse)"
+  ],
+  "status": "approved",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "origin": "Procedural 3D Studio",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "визуальная приёмка владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 1504,
+    "meshes": 6,
+    "size": {
+      "x": 6.3,
+      "y": 3.65,
+      "z": 4.975
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house_adobe.door",
+      "texture": "tex/models/house_adobe.door.png"
+    },
+    {
+      "slot": "house_adobe.glass",
+      "texture": "tex/models/house_adobe.glass.png"
+    },
+    {
+      "slot": "house_adobe.plinth",
+      "texture": "tex/models/house_adobe.plinth.png"
+    },
+    {
+      "slot": "house_adobe.roof",
+      "texture": "tex/models/house_adobe.roof.png"
+    },
+    {
+      "slot": "house_adobe.trim",
+      "texture": "tex/models/house_adobe.trim.png"
+    },
+    {
+      "slot": "house_adobe.wall",
+      "texture": "tex/models/house_adobe.wall.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0",
+    "geometryHash": "5090b08a"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/house.adobe.base/1.0.0.png",
+  "report": "reports/house.adobe.base/1.0.0.json",
+  "statusReason": "визуальная приёмка владельцем"
+}

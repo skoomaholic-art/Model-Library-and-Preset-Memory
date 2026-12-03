@@ -1,0 +1,86 @@
+{
+  "id": "birch.tree.base",
+  "version": "1.0.0",
+  "date": "2026-12-03T02:55:37.653Z",
+  "ok": true,
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "nature.tree@2.0.0"
+  },
+  "chain": [
+    "birch.tree.base@1.0.0"
+  ],
+  "genMs": 137,
+  "metrics": {
+    "meshes": 3,
+    "materials": 3,
+    "triangles": 8296,
+    "vertices": 24888,
+    "slots": [
+      "tree_birch.bark",
+      "tree_birch.leaves",
+      "tree_birch.leaves_shade"
+    ],
+    "size": {
+      "x": 5.474,
+      "y": 12,
+      "z": 6.527
+    },
+    "box": {
+      "min": [
+        -2.737,
+        0,
+        -3.263
+      ],
+      "max": [
+        2.737,
+        12,
+        3.263
+      ]
+    },
+    "drawCallsEstimate": 3
+  },
+  "checks": {
+    "geometry": {
+      "ok": true
+    },
+    "scale": {
+      "ok": true,
+      "size": {
+        "x": 5.474,
+        "y": 12,
+        "z": 6.527
+      }
+    },
+    "determinism": {
+      "ok": true,
+      "hash": "5854b8be"
+    },
+    "budget": {
+      "ok": true,
+      "triangles": 8296,
+      "budget": 9000
+    },
+    "slots": {
+      "ok": true,
+      "slots": [
+        "tree_birch.bark",
+        "tree_birch.leaves",
+        "tree_birch.leaves_shade"
+      ]
+    },
+    "rig": {
+      "ok": true,
+      "details": "без рига"
+    },
+    "visual": {
+      "ok": true,
+      "image": "previews/birch.tree.base/1.0.0.png",
+      "consoleErrors": [],
+      "note": "техническая отрисовка 5 ракурсов; художественная приёмка — владельцем"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

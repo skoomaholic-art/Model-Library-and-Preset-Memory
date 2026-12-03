@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "house.hata.base",
+  "version": "1.0.0",
+  "title": "Хата-мазанка под соломой",
+  "category": "buildings",
+  "generator": "buildings.house@2.0.0",
+  "seed": 9,
+  "params": {
+    "style": "hata",
+    "width": 7,
+    "depth": 5,
+    "floors": 1,
+    "floorHeight": 2.4,
+    "roof": "hip",
+    "roofPitch": 0.7,
+    "windowsFront": 3,
+    "windowsSide": 1,
+    "door": true,
+    "chimney": true
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "house",
+    "hata",
+    "ukraine",
+    "thatch",
+    "1940s"
+  ],
+  "prototype": {
+    "name": "украинская хата-мазанка",
+    "year": "1900–1945"
+  },
+  "usedIn": [
+    "Tumar: Дон, Донбасс (makeHata)"
+  ],
+  "status": "approved",
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "origin": "Procedural 3D Studio",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "update-draft",
+      "by": "claude",
+      "note": "пересборка после правки вальмы (damage≥0.4 — полосами)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:review",
+      "by": "claude",
+      "note": "технические проверки пройдены; визуальная приёмка — владельцем"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "визуальная приёмка владельцем"
+    }
+  ],
+  "measured": {
+    "triangles": 2444,
+    "meshes": 8,
+    "size": {
+      "x": 7.96,
+      "y": 4.902,
+      "z": 5.96
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house_hata.door",
+      "texture": "tex/models/house_hata.door.png"
+    },
+    {
+      "slot": "house_hata.glass",
+      "texture": "tex/models/house_hata.glass.png"
+    },
+    {
+      "slot": "house_hata.plinth",
+      "texture": "tex/models/house_hata.plinth.png"
+    },
+    {
+      "slot": "house_hata.roof",
+      "texture": "tex/models/house_hata.roof.png"
+    },
+    {
+      "slot": "house_hata.roof_end",
+      "texture": "tex/models/house_hata.roof_end.png"
+    },
+    {
+      "slot": "house_hata.shutters",
+      "texture": "tex/models/house_hata.shutters.png"
+    },
+    {
+      "slot": "house_hata.trim",
+      "texture": "tex/models/house_hata.trim.png"
+    },
+    {
+      "slot": "house_hata.wall",
+      "texture": "tex/models/house_hata.wall.png"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "generator": "buildings.house@2.0.0",
+    "geometryHash": "b2ffb489"
+  },
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "preview": "previews/house.hata.base/1.0.0.png",
+  "report": "reports/house.hata.base/1.0.0.json",
+  "statusReason": "визуальная приёмка владельцем"
+}
