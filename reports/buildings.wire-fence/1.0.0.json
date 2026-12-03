@@ -1,0 +1,65 @@
+{
+ "id": "buildings.wire-fence",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:43.066957",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 1064,
+  "vertices": 3192,
+  "slots": [
+   "wire-fence.post",
+   "wire-fence.wire"
+  ],
+  "size": {
+   "x": 3.088,
+   "y": 1.903,
+   "z": 0.157
+  },
+  "box": {
+   "min": [
+    -1.515,
+    -0.001,
+    -0.069
+   ],
+   "max": [
+    1.572,
+    1.901,
+    0.089
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 3.088,
+    "y": 1.903,
+    "z": 0.157
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3a4241f8",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.wire-fence/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

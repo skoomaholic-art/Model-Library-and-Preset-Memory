@@ -1,0 +1,66 @@
+{
+ "id": "weapons.mp40",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:51.572142",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 920,
+  "vertices": 2760,
+  "slots": [
+   "mp40.bakelite",
+   "mp40.magazine",
+   "mp40.steel"
+  ],
+  "size": {
+   "x": 0.08,
+   "y": 0.372,
+   "z": 0.63
+  },
+  "box": {
+   "min": [
+    -0.04,
+    0,
+    -0.315
+   ],
+   "max": [
+    0.04,
+    0.372,
+    0.315
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.08,
+    "y": 0.372,
+    "z": 0.63
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "d869c5ef",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.mp40/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

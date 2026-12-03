@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.yurt",
+  "version": "1.0.0",
+  "title": "Казахская юрта",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.yurt/1.0.0.glb",
+    "sha1": "38f9df9d2c46e2a6c5e952312c7ef72e75c8b7a5"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 5962,
+    "meshes": 8,
+    "size": {
+      "x": 6.48,
+      "y": 3.339,
+      "z": 6.48
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "yurt.ao"
+    },
+    {
+      "slot": "yurt.band"
+    },
+    {
+      "slot": "yurt.chiy"
+    },
+    {
+      "slot": "yurt.door"
+    },
+    {
+      "slot": "yurt.felt"
+    },
+    {
+      "slot": "yurt.felt-cover"
+    },
+    {
+      "slot": "yurt.rope"
+    },
+    {
+      "slot": "yurt.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "093ac975"
+  },
+  "preview": "previews/buildings.yurt/1.0.0.jpg",
+  "report": "reports/buildings.yurt/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

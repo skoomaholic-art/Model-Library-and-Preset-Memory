@@ -1,0 +1,68 @@
+{
+ "id": "props.dastarkhan",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:05.257659",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 2782,
+  "vertices": 8346,
+  "slots": [
+   "dastarkhan.bread",
+   "dastarkhan.cloth",
+   "dastarkhan.porcelain",
+   "dastarkhan.tea",
+   "dastarkhan.wood"
+  ],
+  "size": {
+   "x": 1.018,
+   "y": 0.471,
+   "z": 1.014
+  },
+  "box": {
+   "min": [
+    -0.509,
+    0,
+    -0.507
+   ],
+   "max": [
+    0.509,
+    0.471,
+    0.507
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.018,
+    "y": 0.471,
+    "z": 1.014
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "27a2cc84",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.dastarkhan/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

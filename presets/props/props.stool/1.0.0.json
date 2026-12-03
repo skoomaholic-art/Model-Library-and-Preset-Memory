@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "props.stool",
+  "version": "1.0.0",
+  "title": "Табурет",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.stool/1.0.0.glb",
+    "sha1": "f7a4408c8b5c609de2905f96b0eb88d076b76d8f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 100,
+    "meshes": 4,
+    "size": {
+      "x": 0.323,
+      "y": 0.477,
+      "z": 0.34
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b7797291"
+  },
+  "preview": "previews/props.stool/1.0.0.jpg",
+  "report": "reports/props.stool/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

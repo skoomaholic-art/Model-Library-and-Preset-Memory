@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "props.sack",
+  "version": "1.0.0",
+  "title": "Мешок с зерном/мукой",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.sack/1.0.0.glb",
+    "sha1": "3a15bad47b96f6dfa9bf3221677038285fbad8f2"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 636,
+    "meshes": 2,
+    "size": {
+      "x": 0.471,
+      "y": 0.86,
+      "z": 0.469
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sack.burlap"
+    },
+    {
+      "slot": "sack.rope"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "490d820b"
+  },
+  "preview": "previews/props.sack/1.0.0.jpg",
+  "report": "reports/props.sack/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

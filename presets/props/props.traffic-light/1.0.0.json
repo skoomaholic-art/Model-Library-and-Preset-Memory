@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.traffic-light",
+  "version": "1.0.0",
+  "title": "Светофор",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.traffic-light/1.0.0.glb",
+    "sha1": "594623ecc3d985a6b867a77e914b5ae5117d3ab9"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 604,
+    "meshes": 1,
+    "size": {
+      "x": 0.5,
+      "y": 3.32,
+      "z": 0.475
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "4c942224"
+  },
+  "preview": "previews/props.traffic-light/1.0.0.jpg",
+  "report": "reports/props.traffic-light/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

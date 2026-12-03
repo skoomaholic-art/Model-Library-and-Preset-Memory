@@ -1,0 +1,66 @@
+{
+ "id": "props.trolley",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:10.503313",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 300,
+  "vertices": 900,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 0.42,
+   "y": 0.355,
+   "z": 0.38
+  },
+  "box": {
+   "min": [
+    -0.21,
+    -0.205,
+    -0.19
+   ],
+   "max": [
+    0.21,
+    0.15,
+    0.19
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.42,
+    "y": 0.355,
+    "z": 0.38
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8b95c3ac",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.trolley/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.205)"
+ ],
+ "warnings": []
+}

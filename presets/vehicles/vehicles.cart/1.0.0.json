@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.cart",
+  "version": "1.0.0",
+  "title": "Телега на дробинах",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.cart/1.0.0.glb",
+    "sha1": "bacc7a6d98504ebb9ca9b6b353d896097ae2c0c7"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 2856,
+    "meshes": 3,
+    "size": {
+      "x": 1.86,
+      "y": 1.348,
+      "z": 4.806
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "cart.iron"
+    },
+    {
+      "slot": "cart.wheel"
+    },
+    {
+      "slot": "cart.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7e86edaa"
+  },
+  "preview": "previews/vehicles.cart/1.0.0.jpg",
+  "report": "reports/vehicles.cart/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

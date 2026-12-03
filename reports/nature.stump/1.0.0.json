@@ -1,0 +1,64 @@
+{
+ "id": "nature.stump",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:48.488499",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 56,
+  "vertices": 168,
+  "slots": [],
+  "size": {
+   "x": 0.507,
+   "y": 0.385,
+   "z": 0.494
+  },
+  "box": {
+   "min": [
+    -0.253,
+    -0.005,
+    -0.234
+   ],
+   "max": [
+    0.253,
+    0.38,
+    0.26
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.507,
+    "y": 0.385,
+    "z": 0.494
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3dd44918",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.stump/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_0: нет UV"
+ ]
+}

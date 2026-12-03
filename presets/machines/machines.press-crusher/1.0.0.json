@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "machines.press-crusher",
+  "version": "1.0.0",
+  "title": "Пресс-дробилка",
+  "category": "machines",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/machines.press-crusher/1.0.0.glb",
+    "sha1": "f1f063c75d6fae4d80c0daa6d0c1a5c7cb569ced"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "machines"
+  ],
+  "measured": {
+    "triangles": 228,
+    "meshes": 1,
+    "size": {
+      "x": 2.024,
+      "y": 1.018,
+      "z": 2.024
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a9c3060c"
+  },
+  "preview": "previews/machines.press-crusher/1.0.0.jpg",
+  "report": "reports/machines.press-crusher/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

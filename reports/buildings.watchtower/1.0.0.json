@@ -1,0 +1,70 @@
+{
+ "id": "buildings.watchtower",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:38.868119",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 7,
+  "triangles": 1440,
+  "vertices": 4320,
+  "slots": [
+   "watchtower.boards",
+   "watchtower.bounds",
+   "watchtower.footing",
+   "watchtower.iron",
+   "watchtower.lens",
+   "watchtower.roof",
+   "watchtower.timber"
+  ],
+  "size": {
+   "x": 5.1,
+   "y": 7.675,
+   "z": 5.1
+  },
+  "box": {
+   "min": [
+    -2.55,
+    -0.005,
+    -2.55
+   ],
+   "max": [
+    2.55,
+    7.67,
+    2.55
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.1,
+    "y": 7.675,
+    "z": 5.1
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "84530a10",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.watchtower/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

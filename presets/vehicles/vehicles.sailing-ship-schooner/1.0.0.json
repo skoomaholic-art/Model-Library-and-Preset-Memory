@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-schooner",
+  "version": "1.0.0",
+  "title": "Парусный корабль: шхуна",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-schooner/1.0.0.glb",
+    "sha1": "a0de0f7c9d9a0533238008f38fa232a6039970a1"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 22437,
+    "meshes": 63,
+    "size": {
+      "x": 6.333,
+      "y": 17.248,
+      "z": 23.322
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5f64e330"
+  },
+  "preview": "previews/vehicles.sailing-ship-schooner/1.0.0.jpg",
+  "report": "reports/vehicles.sailing-ship-schooner/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

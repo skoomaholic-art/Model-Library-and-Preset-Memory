@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.village-houses-set",
+  "version": "1.0.0",
+  "title": "Набор деревенских домов",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.village-houses-set/1.0.0.glb",
+    "sha1": "28677ea9808df0438689cfb1173704b8003d3919"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 2752,
+    "meshes": 244,
+    "size": {
+      "x": 53.1,
+      "y": 4.602,
+      "z": 337.981
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "glass"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6b35292d"
+  },
+  "preview": "previews/buildings.village-houses-set/1.0.0.jpg",
+  "report": "reports/buildings.village-houses-set/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

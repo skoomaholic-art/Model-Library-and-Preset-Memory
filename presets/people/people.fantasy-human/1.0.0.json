@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "people.fantasy-human",
+  "version": "1.0.0",
+  "title": "Персонаж фэнтези: человек",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.fantasy-human/1.0.0.glb",
+    "sha1": "af85b979ba6c0c6780eb21c622921414515a356e"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 3160,
+    "meshes": 24,
+    "size": {
+      "x": 0.516,
+      "y": 1.742,
+      "z": 0.285
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.fig.cloth.pants"
+    },
+    {
+      "slot": "dnd.fig.cloth.top"
+    },
+    {
+      "slot": "dnd.fig.eye"
+    },
+    {
+      "slot": "dnd.fig.eye.white"
+    },
+    {
+      "slot": "dnd.fig.hair"
+    },
+    {
+      "slot": "dnd.fig.human.skin"
+    },
+    {
+      "slot": "dnd.fig.leather.belt"
+    },
+    {
+      "slot": "dnd.fig.leather.boot"
+    },
+    {
+      "slot": "dnd.fig.lip"
+    },
+    {
+      "slot": "dnd.fig.metal.gold"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "caf6f572"
+  },
+  "preview": "previews/people.fantasy-human/1.0.0.jpg",
+  "report": "reports/people.fantasy-human/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

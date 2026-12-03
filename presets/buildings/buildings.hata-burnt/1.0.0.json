@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.hata-burnt",
+  "version": "1.0.0",
+  "title": "Сгоревшая хата: обвалившиеся стены",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.hata-burnt/1.0.0.glb",
+    "sha1": "5c962525659d3be65ab5e3e67fb841eabc7043ef"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 1968,
+    "meshes": 8,
+    "size": {
+      "x": 11.6,
+      "y": 4.44,
+      "z": 11.6
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "hata-burnt.ao"
+    },
+    {
+      "slot": "hata-burnt.ash"
+    },
+    {
+      "slot": "hata-burnt.bounds"
+    },
+    {
+      "slot": "hata-burnt.char"
+    },
+    {
+      "slot": "hata-burnt.clay"
+    },
+    {
+      "slot": "hata-burnt.prizba"
+    },
+    {
+      "slot": "hata-burnt.soot"
+    },
+    {
+      "slot": "hata-burnt.wall"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "57f467f9"
+  },
+  "preview": "previews/buildings.hata-burnt/1.0.0.jpg",
+  "report": "reports/buildings.hata-burnt/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

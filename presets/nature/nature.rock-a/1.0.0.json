@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.rock-a",
+  "version": "1.0.0",
+  "title": "Валун гранитный",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.rock-a/1.0.0.glb",
+    "sha1": "cc0233a9048b6f92b7477ce412e0404b1e33b768"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 180,
+    "meshes": 1,
+    "size": {
+      "x": 1.397,
+      "y": 0.695,
+      "z": 1.115
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "rock-a.stone"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "4c67e88f"
+  },
+  "preview": "previews/nature.rock-a/1.0.0.jpg",
+  "report": "reports/nature.rock-a/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

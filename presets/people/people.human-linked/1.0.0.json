@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-linked",
+  "version": "1.0.0",
+  "title": "Человек: связанный",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-linked/1.0.0.glb",
+    "sha1": "14e550752c68751a77141246fc8c7bc0987a268f"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1516,
+    "meshes": 18,
+    "size": {
+      "x": 0.547,
+      "y": 1.828,
+      "z": 0.286
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.eye"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.pants.linked"
+    },
+    {
+      "slot": "human.shirt.linked"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "9375296e"
+  },
+  "preview": "previews/people.human-linked/1.0.0.jpg",
+  "report": "reports/people.human-linked/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

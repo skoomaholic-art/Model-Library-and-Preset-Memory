@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "props.bunks",
+  "version": "1.0.0",
+  "title": "Лагерные нары в три яруса",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.bunks/1.0.0.glb",
+    "sha1": "596aa3918d4e6c61bb038612d86be5c308bf9b14"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1932,
+    "meshes": 5,
+    "size": {
+      "x": 2.109,
+      "y": 2.2,
+      "z": 1.7
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "bunks.blanket"
+    },
+    {
+      "slot": "bunks.mattress"
+    },
+    {
+      "slot": "bunks.planks"
+    },
+    {
+      "slot": "bunks.straw"
+    },
+    {
+      "slot": "bunks.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "17b9d39a"
+  },
+  "preview": "previews/props.bunks/1.0.0.jpg",
+  "report": "reports/props.bunks/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "props.fantasy-barrel-oil",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:24.454859",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 18,
+  "materials": 3,
+  "triangles": 1492,
+  "vertices": 1450,
+  "slots": [
+   "dnd.barrel.label",
+   "dnd.barrel.oil",
+   "dnd.hoop.iron"
+  ],
+  "size": {
+   "x": 0.823,
+   "y": 1,
+   "z": 0.82
+  },
+  "box": {
+   "min": [
+    -0.412,
+    0,
+    -0.405
+   ],
+   "max": [
+    0.412,
+    1,
+    0.415
+   ]
+  },
+  "drawCallsEstimate": 18
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.823,
+    "y": 1,
+    "z": 0.82
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c3eccabf",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fantasy-barrel-oil/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

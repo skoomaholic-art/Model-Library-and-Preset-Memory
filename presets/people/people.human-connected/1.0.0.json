@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-connected",
+  "version": "1.0.0",
+  "title": "Человек с подключением",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-connected/1.0.0.glb",
+    "sha1": "acdfbf087f281ff4d72edf32d97c55bb6e2c8418"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1516,
+    "meshes": 18,
+    "size": {
+      "x": 0.547,
+      "y": 1.828,
+      "z": 0.286
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.eye"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.pants.connected"
+    },
+    {
+      "slot": "human.shirt.connected"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3f93f4ee"
+  },
+  "preview": "previews/people.human-connected/1.0.0.jpg",
+  "report": "reports/people.human-connected/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

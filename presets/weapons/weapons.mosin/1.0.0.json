@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.mosin",
+  "version": "1.0.0",
+  "title": "Винтовка Мосина обр. 1891/30",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.mosin/1.0.0.glb",
+    "sha1": "445fdc0f5367f7faad256f37f80f2ad1866e8c29"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1080,
+    "meshes": 4,
+    "size": {
+      "x": 0.112,
+      "y": 0.206,
+      "z": 1.243
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "mosin.bands"
+    },
+    {
+      "slot": "mosin.sling"
+    },
+    {
+      "slot": "mosin.steel"
+    },
+    {
+      "slot": "mosin.stock"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3edb002a"
+  },
+  "preview": "previews/weapons.mosin/1.0.0.jpg",
+  "report": "reports/weapons.mosin/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

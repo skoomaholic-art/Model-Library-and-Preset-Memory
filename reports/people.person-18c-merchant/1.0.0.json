@@ -1,0 +1,65 @@
+{
+ "id": "people.person-18c-merchant",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:20.856024",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 4116,
+  "vertices": 12348,
+  "slots": [],
+  "size": {
+   "x": 0.513,
+   "y": 1.84,
+   "z": 0.912
+  },
+  "box": {
+   "min": [
+    -0.264,
+    0,
+    -0.142
+   ],
+   "max": [
+    0.249,
+    1.84,
+    0.77
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.513,
+    "y": 1.84,
+    "z": 0.912
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "7fd24b4a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.person-18c-merchant/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_0: нет UV",
+  "mesh_1: нет UV"
+ ]
+}

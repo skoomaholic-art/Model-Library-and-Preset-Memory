@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.shelter",
+  "version": "1.0.0",
+  "title": "Укрытие-шалаш",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.shelter/1.0.0.glb",
+    "sha1": "7da4c0e565ccc1a2245630eab69fdd9ce325cfdd"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 72,
+    "meshes": 5,
+    "size": {
+      "x": 2.9,
+      "y": 1.503,
+      "z": 2.182
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a9e0e794"
+  },
+  "preview": "previews/buildings.shelter/1.0.0.jpg",
+  "report": "reports/buildings.shelter/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

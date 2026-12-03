@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.trolley",
+  "version": "1.0.0",
+  "title": "Тележка подвесная",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.trolley/1.0.0.glb",
+    "sha1": "e29e9012eb13fcaedb4ad204f19f982963a3b07f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 300,
+    "meshes": 1,
+    "size": {
+      "x": 0.42,
+      "y": 0.355,
+      "z": 0.38
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "8b95c3ac"
+  },
+  "preview": "previews/props.trolley/1.0.0.jpg",
+  "report": "reports/props.trolley/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

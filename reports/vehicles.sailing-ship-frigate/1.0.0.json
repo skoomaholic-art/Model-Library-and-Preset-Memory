@@ -1,0 +1,92 @@
+{
+ "id": "vehicles.sailing-ship-frigate",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:15.406384",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 104,
+  "materials": 17,
+  "triangles": 34937,
+  "vertices": 77607,
+  "slots": [],
+  "size": {
+   "x": 10.699,
+   "y": 22.225,
+   "z": 34.589
+  },
+  "box": {
+   "min": [
+    -5.349,
+    -2.635,
+    -14.544
+   ],
+   "max": [
+    5.349,
+    19.59,
+    20.045
+   ]
+  },
+  "drawCallsEstimate": 104
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 10.699,
+    "y": 22.225,
+    "z": 34.589
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e9e39929",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-frigate/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-2.635)"
+ ],
+ "warnings": [
+  "mesh_8_instance_0: нет UV",
+  "mesh_8_instance_1: нет UV",
+  "mesh_8_instance_2: нет UV",
+  "mesh_8_instance_3: нет UV",
+  "mesh_8_instance_4: нет UV",
+  "mesh_8_instance_5: нет UV",
+  "mesh_8_instance_6: нет UV",
+  "mesh_8_instance_7: нет UV",
+  "mesh_8_instance_8: нет UV",
+  "mesh_8_instance_9: нет UV",
+  "mesh_8_instance_10: нет UV",
+  "mesh_8_instance_11: нет UV",
+  "mesh_9_instance_0: нет UV",
+  "mesh_9_instance_1: нет UV",
+  "mesh_9_instance_2: нет UV",
+  "mesh_9_instance_3: нет UV",
+  "mesh_9_instance_4: нет UV",
+  "mesh_9_instance_5: нет UV",
+  "mesh_9_instance_6: нет UV",
+  "mesh_9_instance_7: нет UV",
+  "mesh_9_instance_8: нет UV",
+  "mesh_9_instance_9: нет UV",
+  "mesh_9_instance_10: нет UV",
+  "mesh_9_instance_11: нет UV",
+  "mesh_10: нет UV",
+  "mesh_58: нет UV",
+  "mesh_59: нет UV"
+ ]
+}

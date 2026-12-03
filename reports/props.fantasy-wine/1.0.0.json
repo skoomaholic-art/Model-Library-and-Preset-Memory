@@ -1,0 +1,67 @@
+{
+ "id": "props.fantasy-wine",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:26.691158",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 35,
+  "materials": 4,
+  "triangles": 696,
+  "vertices": 1101,
+  "slots": [
+   "dnd.bottle.glass",
+   "dnd.crate.wood",
+   "dnd.furniture.wood",
+   "dnd.seal.wax"
+  ],
+  "size": {
+   "x": 0.92,
+   "y": 1.01,
+   "z": 0.966
+  },
+  "box": {
+   "min": [
+    -0.46,
+    -0.0,
+    -0.46
+   ],
+   "max": [
+    0.46,
+    1.01,
+    0.506
+   ]
+  },
+  "drawCallsEstimate": 35
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.92,
+    "y": 1.01,
+    "z": 0.966
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "4ef69085",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fantasy-wine/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

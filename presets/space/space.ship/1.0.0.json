@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "space.ship",
+  "version": "1.0.0",
+  "title": "Корабль",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.ship/1.0.0.glb",
+    "sha1": "04ab49cdab435d277990e403ebe98fbaa0ca745a"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 616,
+    "meshes": 5,
+    "size": {
+      "x": 14.4,
+      "y": 7.1,
+      "z": 28
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "ship.cockpit"
+    },
+    {
+      "slot": "ship.engine"
+    },
+    {
+      "slot": "ship.flame"
+    },
+    {
+      "slot": "ship.hull"
+    },
+    {
+      "slot": "ship.keel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "627a58ac"
+  },
+  "preview": "previews/space.ship/1.0.0.jpg",
+  "report": "reports/space.ship/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

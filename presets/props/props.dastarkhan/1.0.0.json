@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "props.dastarkhan",
+  "version": "1.0.0",
+  "title": "Дастархан: столик-үстел под скатертью с чайником",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.dastarkhan/1.0.0.glb",
+    "sha1": "0e832e55afbbc4f972b389805c80842ddab5cc03"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 2782,
+    "meshes": 5,
+    "size": {
+      "x": 1.018,
+      "y": 0.471,
+      "z": 1.014
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dastarkhan.bread"
+    },
+    {
+      "slot": "dastarkhan.cloth"
+    },
+    {
+      "slot": "dastarkhan.porcelain"
+    },
+    {
+      "slot": "dastarkhan.tea"
+    },
+    {
+      "slot": "dastarkhan.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "27a2cc84"
+  },
+  "preview": "previews/props.dastarkhan/1.0.0.jpg",
+  "report": "reports/props.dastarkhan/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

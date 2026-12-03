@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.deer",
+  "version": "1.0.0",
+  "title": "Олень",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.deer/1.0.0.glb",
+    "sha1": "3e3458b3d02669b86be410ad7400a59c5f4e4a25"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 132,
+    "meshes": 11,
+    "size": {
+      "x": 0.3,
+      "y": 1.433,
+      "z": 1.319
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a1ef281f"
+  },
+  "preview": "previews/animals.deer/1.0.0.jpg",
+  "report": "reports/animals.deer/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "weapons.maxim",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:54.139136",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 2412,
+  "vertices": 7236,
+  "slots": [
+   "maxim.belt",
+   "maxim.brass",
+   "maxim.grips",
+   "maxim.mount",
+   "maxim.shield",
+   "maxim.steel"
+  ],
+  "size": {
+   "x": 0.59,
+   "y": 0.715,
+   "z": 1.656
+  },
+  "box": {
+   "min": [
+    -0.295,
+    0,
+    -0.828
+   ],
+   "max": [
+    0.295,
+    0.715,
+    0.828
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.59,
+    "y": 0.715,
+    "z": 1.656
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "47fe0243",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.maxim/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

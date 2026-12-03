@@ -1,0 +1,62 @@
+{
+ "id": "nature.sunflower-simple",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:31.555132",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 3,
+  "triangles": 152,
+  "vertices": 258,
+  "slots": [],
+  "size": {
+   "x": 0.405,
+   "y": 2.005,
+   "z": 0.341
+  },
+  "box": {
+   "min": [
+    -0.2,
+    0,
+    -0.122
+   ],
+   "max": [
+    0.205,
+    2.005,
+    0.219
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.405,
+    "y": 2.005,
+    "z": 0.341
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a0e22f9f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.sunflower-simple/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

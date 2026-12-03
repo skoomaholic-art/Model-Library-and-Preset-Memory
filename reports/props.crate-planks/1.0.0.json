@@ -1,0 +1,66 @@
+{
+ "id": "props.crate-planks",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:07.060888",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 948,
+  "vertices": 2844,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 0.82,
+   "y": 0.812,
+   "z": 0.82
+  },
+  "box": {
+   "min": [
+    -0.41,
+    -0.406,
+    -0.41
+   ],
+   "max": [
+    0.41,
+    0.406,
+    0.41
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.82,
+    "y": 0.812,
+    "z": 0.82
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "48e69084",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.crate-planks/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.406)"
+ ],
+ "warnings": []
+}

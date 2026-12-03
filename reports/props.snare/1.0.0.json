@@ -1,0 +1,62 @@
+{
+ "id": "props.snare",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:44.720855",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 12,
+  "materials": 5,
+  "triangles": 220,
+  "vertices": 329,
+  "slots": [],
+  "size": {
+   "x": 0.798,
+   "y": 0.4,
+   "z": 0.739
+  },
+  "box": {
+   "min": [
+    -0.606,
+    -0.0,
+    -0.032
+   ],
+   "max": [
+    0.192,
+    0.4,
+    0.707
+   ]
+  },
+  "drawCallsEstimate": 12
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.798,
+    "y": 0.4,
+    "z": 0.739
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "7fccd94b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.snare/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,73 @@
+{
+ "id": "people.fantasy-half-elf",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:29.751397",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 10,
+  "triangles": 3030,
+  "vertices": 9090,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.half_elf.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.478,
+   "y": 1.721,
+   "z": 0.275
+  },
+  "box": {
+   "min": [
+    -0.239,
+    0.003,
+    -0.123
+   ],
+   "max": [
+    0.239,
+    1.724,
+    0.152
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.478,
+    "y": 1.721,
+    "z": 0.275
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "ccd96724",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-half-elf/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,68 @@
+{
+ "id": "props.fantasy-door",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:26.284867",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 3,
+  "triangles": 84,
+  "vertices": 168,
+  "slots": [
+   "dnd.door.planks",
+   "dnd.hoop.iron",
+   "dnd.wall.beam"
+  ],
+  "size": {
+   "x": 0.2,
+   "y": 1.895,
+   "z": 1.532
+  },
+  "box": {
+   "min": [
+    -0.1,
+    0.025,
+    -0.766
+   ],
+   "max": [
+    0.1,
+    1.92,
+    0.766
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.2,
+    "y": 1.895,
+    "z": 1.532
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "71276693",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fantasy-door/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=0.025)"
+ ],
+ "warnings": []
+}

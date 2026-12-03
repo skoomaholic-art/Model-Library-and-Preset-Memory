@@ -1,0 +1,65 @@
+{
+ "id": "props.propaganda-leaflet",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:23.758739",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 768,
+  "vertices": 2304,
+  "slots": [
+   "propaganda-leaflet.back",
+   "propaganda-leaflet.front"
+  ],
+  "size": {
+   "x": 0.15,
+   "y": 0.024,
+   "z": 0.105
+  },
+  "box": {
+   "min": [
+    -0.075,
+    0,
+    -0.052
+   ],
+   "max": [
+    0.075,
+    0.024,
+    0.052
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.15,
+    "y": 0.024,
+    "z": 0.105
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f600980b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.propaganda-leaflet/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

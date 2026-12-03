@@ -1,0 +1,65 @@
+{
+ "id": "nature.grass-tuft",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:48.137123",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 63,
+  "vertices": 189,
+  "slots": [],
+  "size": {
+   "x": 0.212,
+   "y": 0.498,
+   "z": 0.184
+  },
+  "box": {
+   "min": [
+    -0.096,
+    -0.007,
+    -0.09
+   ],
+   "max": [
+    0.116,
+    0.492,
+    0.093
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.212,
+    "y": 0.498,
+    "z": 0.184
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b1c67378",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.grass-tuft/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_0: вырожденных граней 21 из 63",
+  "mesh_0: нет UV"
+ ]
+}

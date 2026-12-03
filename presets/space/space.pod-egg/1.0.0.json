@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "space.pod-egg",
+  "version": "1.0.0",
+  "title": "Капсула-яйцо",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.pod-egg/1.0.0.glb",
+    "sha1": "877659f147a85a5d54ee4997ec8620ed3fa07bb4"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 3868,
+    "meshes": 6,
+    "size": {
+      "x": 1.01,
+      "y": 1.725,
+      "z": 1.01
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "pod.bubble"
+    },
+    {
+      "slot": "pod.fitting"
+    },
+    {
+      "slot": "pod.glass"
+    },
+    {
+      "slot": "pod.glow"
+    },
+    {
+      "slot": "pod.sleeper"
+    },
+    {
+      "slot": "pod.tube"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "cf34c011"
+  },
+  "preview": "previews/space.pod-egg/1.0.0.jpg",
+  "report": "reports/space.pod-egg/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

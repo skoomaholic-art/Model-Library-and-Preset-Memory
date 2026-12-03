@@ -1,0 +1,66 @@
+{
+ "id": "props.tt-pistol",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:19.089882",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1190,
+  "vertices": 3570,
+  "slots": [
+   "tt-pistol.dark",
+   "tt-pistol.grips",
+   "tt-pistol.steel"
+  ],
+  "size": {
+   "x": 0.031,
+   "y": 0.129,
+   "z": 0.221
+  },
+  "box": {
+   "min": [
+    -0.015,
+    0,
+    -0.111
+   ],
+   "max": [
+    0.015,
+    0.129,
+    0.111
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.031,
+    "y": 0.129,
+    "z": 0.221
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "1b1452db",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.tt-pistol/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

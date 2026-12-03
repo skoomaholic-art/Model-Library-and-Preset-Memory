@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.dugout",
+  "version": "1.0.0",
+  "title": "Блиндаж/землянка с накатом",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.dugout/1.0.0.glb",
+    "sha1": "59bcc7a58b9660f3aa2a265255a8645d64b852f1"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 2136,
+    "meshes": 7,
+    "size": {
+      "x": 4.275,
+      "y": 1.425,
+      "z": 4.553
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dugout.bags"
+    },
+    {
+      "slot": "dugout.dark"
+    },
+    {
+      "slot": "dugout.earth"
+    },
+    {
+      "slot": "dugout.grass"
+    },
+    {
+      "slot": "dugout.iron"
+    },
+    {
+      "slot": "dugout.logs"
+    },
+    {
+      "slot": "dugout.planks"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "78a26f77"
+  },
+  "preview": "previews/buildings.dugout/1.0.0.jpg",
+  "report": "reports/buildings.dugout/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

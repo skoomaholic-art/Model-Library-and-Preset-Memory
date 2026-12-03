@@ -1,0 +1,68 @@
+{
+ "id": "vehicles.bmw-sidecar",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:00.226678",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 4576,
+  "vertices": 13728,
+  "slots": [
+   "bmw-sidecar.dark",
+   "bmw-sidecar.leather",
+   "bmw-sidecar.metal",
+   "bmw-sidecar.paint",
+   "bmw-sidecar.tire"
+  ],
+  "size": {
+   "x": 1.685,
+   "y": 1.035,
+   "z": 2.274
+  },
+  "box": {
+   "min": [
+    -0.73,
+    0.005,
+    -1.104
+   ],
+   "max": [
+    0.955,
+    1.04,
+    1.17
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.685,
+    "y": 1.035,
+    "z": 2.274
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "03014e85",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.bmw-sidecar/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

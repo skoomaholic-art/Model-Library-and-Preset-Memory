@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.boxcar-simple",
+  "version": "1.0.0",
+  "title": "Товарный вагон (упрощённый)",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.boxcar-simple/1.0.0.glb",
+    "sha1": "3000ecc014f443745b4621fb5daf24c377614e94"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 656,
+    "meshes": 17,
+    "size": {
+      "x": 7.35,
+      "y": 3.89,
+      "z": 2.964
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d9656ca8"
+  },
+  "preview": "previews/vehicles.boxcar-simple/1.0.0.jpg",
+  "report": "reports/vehicles.boxcar-simple/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

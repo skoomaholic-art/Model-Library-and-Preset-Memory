@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-galleon",
+  "version": "1.0.0",
+  "title": "Парусный корабль: галеон",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-galleon/1.0.0.glb",
+    "sha1": "b7abe32b2b8b0c24fe315cce9abde16c88e720bb"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 32061,
+    "meshes": 91,
+    "size": {
+      "x": 12,
+      "y": 23.713,
+      "z": 34.226
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5645afd5"
+  },
+  "preview": "previews/vehicles.sailing-ship-galleon/1.0.0.jpg",
+  "report": "reports/vehicles.sailing-ship-galleon/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

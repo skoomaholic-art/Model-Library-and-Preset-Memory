@@ -1,0 +1,65 @@
+{
+ "id": "props.bowl-kese",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:12.020307",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 322,
+  "vertices": 966,
+  "slots": [
+   "bowl-kese.porcelain",
+   "bowl-kese.tea"
+  ],
+  "size": {
+   "x": 0.097,
+   "y": 0.056,
+   "z": 0.1
+  },
+  "box": {
+   "min": [
+    -0.049,
+    0,
+    -0.05
+   ],
+   "max": [
+    0.049,
+    0.056,
+    0.05
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.097,
+    "y": 0.056,
+    "z": 0.1
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "94265072",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.bowl-kese/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

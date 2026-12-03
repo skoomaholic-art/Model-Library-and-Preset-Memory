@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.scifi-house-center-lite",
+  "version": "1.0.0",
+  "title": "Дом футуристичный: центр (лёгкий)",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.scifi-house-center-lite/1.0.0.glb",
+    "sha1": "7508c37296d06aa948dbb041802c61c08117e3fd"
+  },
+  "style": "stylized",
+  "tags": [
+    "buildings",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 2676,
+    "meshes": 4,
+    "size": {
+      "x": 1.05,
+      "y": 1.08,
+      "z": 1.05
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house.roof"
+    },
+    {
+      "slot": "house.wall.center.lite"
+    },
+    {
+      "slot": "house.window"
+    },
+    {
+      "slot": "house.window.lit"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "168782e1"
+  },
+  "preview": "previews/buildings.scifi-house-center-lite/1.0.0.jpg",
+  "report": "reports/buildings.scifi-house-center-lite/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

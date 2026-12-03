@@ -1,0 +1,65 @@
+{
+ "id": "nature.spruce-snow",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:46.937433",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 376,
+  "vertices": 1128,
+  "slots": [],
+  "size": {
+   "x": 2.66,
+   "y": 7.11,
+   "z": 2.499
+  },
+  "box": {
+   "min": [
+    -1.422,
+    0,
+    -1.323
+   ],
+   "max": [
+    1.237,
+    7.11,
+    1.176
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.66,
+    "y": 7.11,
+    "z": 2.499
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e457a7ba",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.spruce-snow/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_0: вырожденных граней 88 из 376",
+  "mesh_0: нет UV"
+ ]
+}

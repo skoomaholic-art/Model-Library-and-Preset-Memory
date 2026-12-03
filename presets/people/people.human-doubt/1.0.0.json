@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-doubt",
+  "version": "1.0.0",
+  "title": "Человек: сомнение",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-doubt/1.0.0.glb",
+    "sha1": "18ee987eecef8c5144d731cdc95d87a6a0a71abe"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1768,
+    "meshes": 19,
+    "size": {
+      "x": 0.547,
+      "y": 1.852,
+      "z": 0.328
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.eye"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.hood"
+    },
+    {
+      "slot": "human.pants.doubt"
+    },
+    {
+      "slot": "human.shirt.doubt"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "526ddd96"
+  },
+  "preview": "previews/people.human-doubt/1.0.0.jpg",
+  "report": "reports/people.human-doubt/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

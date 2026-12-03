@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.knife-bayonet",
+  "version": "1.0.0",
+  "title": "Штык-нож S84/98 к Kar98k",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.knife-bayonet/1.0.0.glb",
+    "sha1": "b561f399be198770e252f9b29a3023fe2b6eac22"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 208,
+    "meshes": 3,
+    "size": {
+      "x": 0.036,
+      "y": 0.024,
+      "z": 0.389
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "knife-bayonet.fuller"
+    },
+    {
+      "slot": "knife-bayonet.grip"
+    },
+    {
+      "slot": "knife-bayonet.steel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "bda541d9"
+  },
+  "preview": "previews/weapons.knife-bayonet/1.0.0.jpg",
+  "report": "reports/weapons.knife-bayonet/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

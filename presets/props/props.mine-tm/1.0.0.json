@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "props.mine-tm",
+  "version": "1.0.0",
+  "title": "Противотанковая мина ТМ-41",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.mine-tm/1.0.0.glb",
+    "sha1": "c45818932cfd0525a301c79ba0dee38ab6d925c1"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 840,
+    "meshes": 2,
+    "size": {
+      "x": 0.261,
+      "y": 0.13,
+      "z": 0.256
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "mine-tm.body"
+    },
+    {
+      "slot": "mine-tm.fuze"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "03fe7415"
+  },
+  "preview": "previews/props.mine-tm/1.0.0.jpg",
+  "report": "reports/props.mine-tm/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

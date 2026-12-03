@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.helmet-ssh40",
+  "version": "1.0.0",
+  "title": "Каска СШ-40",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.helmet-ssh40/1.0.0.glb",
+    "sha1": "f0da010e2fd6ccf43c3053ad7d9268b24e239a5c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1592,
+    "meshes": 3,
+    "size": {
+      "x": 0.254,
+      "y": 0.162,
+      "z": 0.294
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "helmet-ssh40.inner"
+    },
+    {
+      "slot": "helmet-ssh40.liner"
+    },
+    {
+      "slot": "helmet-ssh40.shell"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "9fe05b91"
+  },
+  "preview": "previews/weapons.helmet-ssh40/1.0.0.jpg",
+  "report": "reports/weapons.helmet-ssh40/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

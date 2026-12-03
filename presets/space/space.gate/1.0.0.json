@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "space.gate",
+  "version": "1.0.0",
+  "title": "Ворота",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.gate/1.0.0.glb",
+    "sha1": "1bbb176418a5039b60d9cee06c963adb156f6871"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 516,
+    "meshes": 4,
+    "size": {
+      "x": 30,
+      "y": 38.5,
+      "z": 7
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "gate.band"
+    },
+    {
+      "slot": "gate.door"
+    },
+    {
+      "slot": "gate.frame"
+    },
+    {
+      "slot": "gate.lamp"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6b1b46bd"
+  },
+  "preview": "previews/space.gate/1.0.0.jpg",
+  "report": "reports/space.gate/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

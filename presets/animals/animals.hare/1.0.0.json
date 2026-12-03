@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.hare",
+  "version": "1.0.0",
+  "title": "Заяц",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.hare/1.0.0.glb",
+    "sha1": "3fca7e245017095a003b3d13bdc875dc468b50bc"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 120,
+    "meshes": 10,
+    "size": {
+      "x": 0.22,
+      "y": 0.603,
+      "z": 0.682
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "1667e981"
+  },
+  "preview": "previews/animals.hare/1.0.0.jpg",
+  "report": "reports/animals.hare/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

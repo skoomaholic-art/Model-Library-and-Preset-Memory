@@ -1,0 +1,73 @@
+{
+ "id": "people.fantasy-wood-elf",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:29.336151",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 10,
+  "triangles": 2838,
+  "vertices": 8514,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold",
+   "dnd.fig.wood_elf.skin"
+  ],
+  "size": {
+   "x": 0.455,
+   "y": 1.76,
+   "z": 0.265
+  },
+  "box": {
+   "min": [
+    -0.227,
+    0.007,
+    -0.118
+   ],
+   "max": [
+    0.227,
+    1.767,
+    0.147
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.455,
+    "y": 1.76,
+    "z": 0.265
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "fdc74787",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-wood-elf/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

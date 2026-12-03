@@ -1,0 +1,67 @@
+{
+ "id": "buildings.bridge-stone",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:41.376663",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1124,
+  "vertices": 3372,
+  "slots": [
+   "bridge-stone.cobble",
+   "bridge-stone.dressed",
+   "bridge-stone.stone",
+   "bridge-stone.wet"
+  ],
+  "size": {
+   "x": 13.333,
+   "y": 2,
+   "z": 5
+  },
+  "box": {
+   "min": [
+    -6.667,
+    -0.0,
+    -2.5
+   ],
+   "max": [
+    6.667,
+    2,
+    2.5
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 13.333,
+    "y": 2,
+    "z": 5
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "86d80c55",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.bridge-stone/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

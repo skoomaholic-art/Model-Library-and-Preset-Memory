@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "props.bucket",
+  "version": "1.0.0",
+  "title": "Ведро оцинкованное",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.bucket/1.0.0.glb",
+    "sha1": "58239fb97c9b6d9d5a565358dbef226096f2d17a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 920,
+    "meshes": 3,
+    "size": {
+      "x": 0.316,
+      "y": 0.344,
+      "z": 0.312
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "bucket.grip"
+    },
+    {
+      "slot": "bucket.wire"
+    },
+    {
+      "slot": "bucket.zinc"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "2c8a6ec9"
+  },
+  "preview": "previews/props.bucket/1.0.0.jpg",
+  "report": "reports/props.bucket/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

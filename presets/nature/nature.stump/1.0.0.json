@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.stump",
+  "version": "1.0.0",
+  "title": "Пень",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.stump/1.0.0.glb",
+    "sha1": "60b55770b783983c4b2b1f38e73d59f7141929e6"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 56,
+    "meshes": 1,
+    "size": {
+      "x": 0.507,
+      "y": 0.385,
+      "z": 0.494
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3dd44918"
+  },
+  "preview": "previews/nature.stump/1.0.0.jpg",
+  "report": "reports/nature.stump/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "vehicles.sailing-ship-sloop",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:13.377640",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 49,
+  "materials": 15,
+  "triangles": 19151,
+  "vertices": 48124,
+  "slots": [],
+  "size": {
+   "x": 6.208,
+   "y": 17.05,
+   "z": 19.529
+  },
+  "box": {
+   "min": [
+    -3.104,
+    -2.15,
+    -6.656
+   ],
+   "max": [
+    3.104,
+    14.9,
+    12.873
+   ]
+  },
+  "drawCallsEstimate": 49
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 6.208,
+    "y": 17.05,
+    "z": 19.529
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "947103c5",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-sloop/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-2.15)"
+ ],
+ "warnings": [
+  "mesh_6_instance_0: нет UV",
+  "mesh_6_instance_1: нет UV",
+  "mesh_6_instance_2: нет UV",
+  "mesh_6_instance_3: нет UV",
+  "mesh_7_instance_0: нет UV",
+  "mesh_7_instance_1: нет UV",
+  "mesh_7_instance_2: нет UV",
+  "mesh_7_instance_3: нет UV",
+  "mesh_34: нет UV",
+  "mesh_35: нет UV"
+ ]
+}

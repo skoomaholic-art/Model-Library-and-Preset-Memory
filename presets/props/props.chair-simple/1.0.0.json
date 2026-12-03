@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "props.chair-simple",
+  "version": "1.0.0",
+  "title": "Стул (упрощённый)",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.chair-simple/1.0.0.glb",
+    "sha1": "2b6fb63bfeb998b9d4b3ad7426dd0e91df47af3d"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 136,
+    "meshes": 7,
+    "size": {
+      "x": 0.323,
+      "y": 0.952,
+      "z": 0.34
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "bf836ae4"
+  },
+  "preview": "previews/props.chair-simple/1.0.0.jpg",
+  "report": "reports/props.chair-simple/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

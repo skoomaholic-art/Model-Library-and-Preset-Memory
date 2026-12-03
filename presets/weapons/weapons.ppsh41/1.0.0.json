@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.ppsh41",
+  "version": "1.0.0",
+  "title": "ППШ-41 с барабанным магазином на 71 патрон",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.ppsh41/1.0.0.glb",
+    "sha1": "c94ecbb1cd54d105f6c49099dfb1dff11e8490b1"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1320,
+    "meshes": 4,
+    "size": {
+      "x": 0.1,
+      "y": 0.244,
+      "z": 0.854
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "ppsh41.drum"
+    },
+    {
+      "slot": "ppsh41.holes"
+    },
+    {
+      "slot": "ppsh41.steel"
+    },
+    {
+      "slot": "ppsh41.stock"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "63b226b1"
+  },
+  "preview": "previews/weapons.ppsh41/1.0.0.jpg",
+  "report": "reports/weapons.ppsh41/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

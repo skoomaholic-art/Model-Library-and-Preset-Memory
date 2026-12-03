@@ -1,0 +1,64 @@
+{
+ "id": "buildings.bridge-wood-simple",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:27.877822",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 976,
+  "vertices": 2904,
+  "slots": [],
+  "size": {
+   "x": 20.312,
+   "y": 4,
+   "z": 4.02
+  },
+  "box": {
+   "min": [
+    -10.156,
+    -1.4,
+    -2.01
+   ],
+   "max": [
+    10.156,
+    2.6,
+    2.01
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 20.312,
+    "y": 4,
+    "z": 4.02
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c6c25f2a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.bridge-wood-simple/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-1.4)"
+ ],
+ "warnings": []
+}

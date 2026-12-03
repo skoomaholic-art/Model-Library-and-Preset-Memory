@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "props.hedgehog",
+  "version": "1.0.0",
+  "title": "Противотанковый ёж из трёх рельсов",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.hedgehog/1.0.0.glb",
+    "sha1": "e5a02484a9e3a73e3867c5955599f44a859d1a2b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 744,
+    "meshes": 2,
+    "size": {
+      "x": 1.573,
+      "y": 1.22,
+      "z": 1.537
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "hedgehog.plate"
+    },
+    {
+      "slot": "hedgehog.rail"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "ae349b22"
+  },
+  "preview": "previews/props.hedgehog/1.0.0.jpg",
+  "report": "reports/props.hedgehog/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

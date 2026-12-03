@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.block-green",
+  "version": "1.0.0",
+  "title": "Блок-препятствие",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.block-green/1.0.0.glb",
+    "sha1": "2701f02bce793e7239ff872e0da13011c0fb62e5"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 56,
+    "meshes": 1,
+    "size": {
+      "x": 1.006,
+      "y": 1,
+      "z": 1.006
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7f5aab24"
+  },
+  "preview": "previews/props.block-green/1.0.0.jpg",
+  "report": "reports/props.block-green/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

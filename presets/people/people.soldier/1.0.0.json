@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "people.soldier",
+  "version": "1.0.0",
+  "title": "Человек: солдат",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.soldier/1.0.0.glb",
+    "sha1": "49112fc503de9db05f3249a9c9e8cb39766f4a07"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "people"
+  ],
+  "measured": {
+    "triangles": 3142,
+    "meshes": 19,
+    "size": {
+      "x": 0.75,
+      "y": 1.809,
+      "z": 0.75
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "person.boots"
+    },
+    {
+      "slot": "person.coat-civil"
+    },
+    {
+      "slot": "person.eye"
+    },
+    {
+      "slot": "person.fur"
+    },
+    {
+      "slot": "person.hair"
+    },
+    {
+      "slot": "person.mouth"
+    },
+    {
+      "slot": "person.skin"
+    },
+    {
+      "slot": "person.trousers"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "293660ea"
+  },
+  "preview": "previews/people.soldier/1.0.0.jpg",
+  "report": "reports/people.soldier/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

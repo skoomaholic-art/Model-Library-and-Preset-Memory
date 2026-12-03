@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "props.hat-bicorne",
+  "version": "1.0.0",
+  "title": "Шляпа-двууголка",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.hat-bicorne/1.0.0.glb",
+    "sha1": "c976ded2cadff9a89dbfa1092a0c84b55fc48888"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 12,
+    "meshes": 1,
+    "size": {
+      "x": 1.15,
+      "y": 0.34,
+      "z": 0.3
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6d91e590"
+  },
+  "preview": "previews/props.hat-bicorne/1.0.0.jpg",
+  "report": "reports/props.hat-bicorne/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "machines.walker-harvester",
+  "version": "1.0.0",
+  "title": "Шагоход-сборщик",
+  "category": "machines",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/machines.walker-harvester/1.0.0.glb",
+    "sha1": "6209075f25bbd2c83627948847d87a6778757132"
+  },
+  "style": "stylized",
+  "tags": [
+    "machines",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 7304,
+    "meshes": 10,
+    "size": {
+      "x": 21.712,
+      "y": 17.613,
+      "z": 21.3
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "harvester.armor"
+    },
+    {
+      "slot": "harvester.cable"
+    },
+    {
+      "slot": "harvester.eye"
+    },
+    {
+      "slot": "harvester.joint"
+    },
+    {
+      "slot": "harvester.piston"
+    },
+    {
+      "slot": "harvester.plate"
+    },
+    {
+      "slot": "harvester.rim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "91eb340c"
+  },
+  "preview": "previews/machines.walker-harvester/1.0.0.jpg",
+  "report": "reports/machines.walker-harvester/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

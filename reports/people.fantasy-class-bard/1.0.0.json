@@ -1,0 +1,78 @@
+{
+ "id": "people.fantasy-class-bard",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:33.935638",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 31,
+  "materials": 15,
+  "triangles": 3696,
+  "vertices": 11088,
+  "slots": [
+   "dnd.fig.cloth.cap",
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.cloth.trim",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.feather",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal",
+   "dnd.fig.metal.gold",
+   "dnd.fig.wood.haft"
+  ],
+  "size": {
+   "x": 0.516,
+   "y": 1.757,
+   "z": 1.128
+  },
+  "box": {
+   "min": [
+    -0.258,
+    -0.0,
+    -0.204
+   ],
+   "max": [
+    0.258,
+    1.757,
+    0.924
+   ]
+  },
+  "drawCallsEstimate": 31
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.516,
+    "y": 1.757,
+    "z": 1.128
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a85af323",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-bard/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

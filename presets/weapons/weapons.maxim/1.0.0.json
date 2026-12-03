@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.maxim",
+  "version": "1.0.0",
+  "title": "Пулемёт Максим обр. 1910/30 на станке Соколова со щитом",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.maxim/1.0.0.glb",
+    "sha1": "3fca7d538a3ef600b8eaf530faf97047b9f3bf7b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 2412,
+    "meshes": 6,
+    "size": {
+      "x": 0.59,
+      "y": 0.715,
+      "z": 1.656
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "maxim.belt"
+    },
+    {
+      "slot": "maxim.brass"
+    },
+    {
+      "slot": "maxim.grips"
+    },
+    {
+      "slot": "maxim.mount"
+    },
+    {
+      "slot": "maxim.shield"
+    },
+    {
+      "slot": "maxim.steel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "47fe0243"
+  },
+  "preview": "previews/weapons.maxim/1.0.0.jpg",
+  "report": "reports/weapons.maxim/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

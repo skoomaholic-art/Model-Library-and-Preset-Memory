@@ -1,0 +1,68 @@
+{
+ "id": "weapons.stielhandgranate",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:52.637961",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 584,
+  "vertices": 1696,
+  "slots": [
+   "stielhandgranate.cap",
+   "stielhandgranate.handle",
+   "stielhandgranate.head"
+  ],
+  "size": {
+   "x": 0.072,
+   "y": 0.365,
+   "z": 0.075
+  },
+  "box": {
+   "min": [
+    -0.036,
+    0,
+    -0.038
+   ],
+   "max": [
+    0.036,
+    0.365,
+    0.038
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.072,
+    "y": 0.365,
+    "z": 0.075
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "6090d2a3",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.stielhandgranate/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_2: вырожденных граней 36 из 360"
+ ]
+}

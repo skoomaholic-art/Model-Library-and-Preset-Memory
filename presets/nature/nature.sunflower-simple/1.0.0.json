@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.sunflower-simple",
+  "version": "1.0.0",
+  "title": "Подсолнух (упрощённый)",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.sunflower-simple/1.0.0.glb",
+    "sha1": "cd62b35aabf2973741454e6b564f521b8951a6b7"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 152,
+    "meshes": 6,
+    "size": {
+      "x": 0.405,
+      "y": 2.005,
+      "z": 0.341
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a0e22f9f"
+  },
+  "preview": "previews/nature.sunflower-simple/1.0.0.jpg",
+  "report": "reports/nature.sunflower-simple/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

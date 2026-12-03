@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "props.war-litter",
+  "version": "1.0.0",
+  "title": "Мусор у окопа: каски, ящики, котелки",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.war-litter/1.0.0.glb",
+    "sha1": "708049d98450ce302ff03f61e592b72ced112499"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 644,
+    "meshes": 14,
+    "size": {
+      "x": 18.671,
+      "y": 0.278,
+      "z": 3.303
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "51df73e0"
+  },
+  "preview": "previews/props.war-litter/1.0.0.jpg",
+  "report": "reports/props.war-litter/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

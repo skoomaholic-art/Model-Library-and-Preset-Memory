@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.rock-b",
+  "version": "1.0.0",
+  "title": "Плита-останец гранитная",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.rock-b/1.0.0.glb",
+    "sha1": "cf9b147831ccb01809ca8793cbfb30e3182bbf83"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 180,
+    "meshes": 1,
+    "size": {
+      "x": 1.778,
+      "y": 0.334,
+      "z": 1.158
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "rock-b.stone"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e74ec5b1"
+  },
+  "preview": "previews/nature.rock-b/1.0.0.jpg",
+  "report": "reports/nature.rock-b/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "props.sack",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:08.673926",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 636,
+  "vertices": 1908,
+  "slots": [
+   "sack.burlap",
+   "sack.rope"
+  ],
+  "size": {
+   "x": 0.471,
+   "y": 0.86,
+   "z": 0.469
+  },
+  "box": {
+   "min": [
+    -0.235,
+    0,
+    -0.235
+   ],
+   "max": [
+    0.235,
+    0.86,
+    0.235
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.471,
+    "y": 0.86,
+    "z": 0.469
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "490d820b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.sack/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

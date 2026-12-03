@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.dp27",
+  "version": "1.0.0",
+  "title": "Ручной пулемёт Дегтярёва ДП-27 на сошках",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.dp27/1.0.0.glb",
+    "sha1": "c85c01fd64f6f0827aa5d2c4c7a1f67ba62ddd5d"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1556,
+    "meshes": 4,
+    "size": {
+      "x": 0.401,
+      "y": 0.242,
+      "z": 1.276
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dp27.disk"
+    },
+    {
+      "slot": "dp27.holes"
+    },
+    {
+      "slot": "dp27.steel"
+    },
+    {
+      "slot": "dp27.stock"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "cd81211f"
+  },
+  "preview": "previews/weapons.dp27/1.0.0.jpg",
+  "report": "reports/weapons.dp27/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

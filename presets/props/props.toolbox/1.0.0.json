@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "props.toolbox",
+  "version": "1.0.0",
+  "title": "Ящик с инструментами",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.toolbox/1.0.0.glb",
+    "sha1": "acc14bb24d10b969dd489255854990245c9816d7"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 24,
+    "meshes": 2,
+    "size": {
+      "x": 0.6,
+      "y": 0.355,
+      "z": 0.32
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "545c377f"
+  },
+  "preview": "previews/props.toolbox/1.0.0.jpg",
+  "report": "reports/props.toolbox/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

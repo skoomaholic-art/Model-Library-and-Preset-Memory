@@ -1,0 +1,73 @@
+{
+ "id": "people.fantasy-high-elf",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:28.936298",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 10,
+  "triangles": 2838,
+  "vertices": 8514,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.high_elf.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.463,
+   "y": 1.794,
+   "z": 0.265
+  },
+  "box": {
+   "min": [
+    -0.232,
+    0.008,
+    -0.118
+   ],
+   "max": [
+    0.232,
+    1.802,
+    0.147
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.463,
+    "y": 1.794,
+    "z": 0.265
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "60adaccf",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-high-elf/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.sapper-shovel",
+  "version": "1.0.0",
+  "title": "Малая пехотная лопата МПЛ-50",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.sapper-shovel/1.0.0.glb",
+    "sha1": "bed07eeebf6df317c024fe976fbd85246f82fe5b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 284,
+    "meshes": 2,
+    "size": {
+      "x": 0.152,
+      "y": 0.501,
+      "z": 0.044
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sapper-shovel.blade"
+    },
+    {
+      "slot": "sapper-shovel.handle"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6ee1e756"
+  },
+  "preview": "previews/weapons.sapper-shovel/1.0.0.jpg",
+  "report": "reports/weapons.sapper-shovel/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

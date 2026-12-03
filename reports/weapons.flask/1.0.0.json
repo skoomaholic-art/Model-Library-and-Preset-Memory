@@ -1,0 +1,70 @@
+{
+ "id": "weapons.flask",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:55.955107",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 652,
+  "vertices": 1127,
+  "slots": [
+   "flask.cap",
+   "flask.cover",
+   "flask.metal",
+   "flask.strap"
+  ],
+  "size": {
+   "x": 0.152,
+   "y": 0.217,
+   "z": 0.096
+  },
+  "box": {
+   "min": [
+    -0.076,
+    0,
+    -0.048
+   ],
+   "max": [
+    0.076,
+    0.217,
+    0.048
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.152,
+    "y": 0.217,
+    "z": 0.096
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e82a32b3",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.flask/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_0: вырожденных граней 36 из 288",
+  "mesh_1: вырожденных граней 20 из 60"
+ ]
+}

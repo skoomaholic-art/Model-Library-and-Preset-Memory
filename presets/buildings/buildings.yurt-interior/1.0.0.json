@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.yurt-interior",
+  "version": "1.0.0",
+  "title": "Казахская юрта изнутри",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.yurt-interior/1.0.0.glb",
+    "sha1": "c285b3eae63b250b7ce9dc8c2d948384e7ed9b20"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 9118,
+    "meshes": 8,
+    "size": {
+      "x": 5.6,
+      "y": 3.498,
+      "z": 5.6
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "yurt-interior.chest"
+    },
+    {
+      "slot": "yurt-interior.felt"
+    },
+    {
+      "slot": "yurt-interior.hearth"
+    },
+    {
+      "slot": "yurt-interior.iron"
+    },
+    {
+      "slot": "yurt-interior.korpe"
+    },
+    {
+      "slot": "yurt-interior.syrmak"
+    },
+    {
+      "slot": "yurt-interior.tekemet"
+    },
+    {
+      "slot": "yurt-interior.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b3b7190a"
+  },
+  "preview": "previews/buildings.yurt-interior/1.0.0.jpg",
+  "report": "reports/buildings.yurt-interior/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

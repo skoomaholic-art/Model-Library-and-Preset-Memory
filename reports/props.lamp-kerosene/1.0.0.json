@@ -1,0 +1,66 @@
+{
+ "id": "props.lamp-kerosene",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:06.274930",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1396,
+  "vertices": 4188,
+  "slots": [
+   "lamp-kerosene.glass",
+   "lamp-kerosene.tin",
+   "lamp-kerosene.wire"
+  ],
+  "size": {
+   "x": 0.169,
+   "y": 0.337,
+   "z": 0.156
+  },
+  "box": {
+   "min": [
+    -0.085,
+    0,
+    -0.078
+   ],
+   "max": [
+    0.085,
+    0.337,
+    0.078
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.169,
+    "y": 0.337,
+    "z": 0.156
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c75bf039",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.lamp-kerosene/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

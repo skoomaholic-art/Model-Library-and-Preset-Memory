@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.gym-mat",
+  "version": "1.0.0",
+  "title": "Мат спортивный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.gym-mat/1.0.0.glb",
+    "sha1": "115764c44e80f212afce3451d2009a58805aea33"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 80,
+    "meshes": 1,
+    "size": {
+      "x": 2.006,
+      "y": 0.102,
+      "z": 2.006
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5b834284"
+  },
+  "preview": "previews/props.gym-mat/1.0.0.jpg",
+  "report": "reports/props.gym-mat/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "props.shelf",
+  "version": "1.0.0",
+  "title": "Стеллаж",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.shelf/1.0.0.glb",
+    "sha1": "9fa186c0f88791306e77b149e858946d23abea9a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 228,
+    "meshes": 19,
+    "size": {
+      "x": 2,
+      "y": 1.7,
+      "z": 0.505
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "75e8159e"
+  },
+  "preview": "previews/props.shelf/1.0.0.jpg",
+  "report": "reports/props.shelf/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "buildings.scifi-house-center",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:00.358551",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 2940,
+  "vertices": 8820,
+  "slots": [
+   "house.trim",
+   "house.wall.center",
+   "house.window",
+   "house.window.lit"
+  ],
+  "size": {
+   "x": 19,
+   "y": 39.931,
+   "z": 17
+  },
+  "box": {
+   "min": [
+    -9.5,
+    -0.0,
+    -8.5
+   ],
+   "max": [
+    9.5,
+    39.931,
+    8.5
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 19,
+    "y": 39.931,
+    "z": 17
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "19163f55",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.scifi-house-center/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "housecenterhousewallcenter: нет UV",
+  "housecenterhousewindowlit: нет UV",
+  "housecenterhousewindow: нет UV",
+  "housecenterhousetrim: нет UV"
+ ]
+}

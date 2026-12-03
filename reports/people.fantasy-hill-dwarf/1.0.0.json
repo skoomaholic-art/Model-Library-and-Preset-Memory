@@ -1,0 +1,73 @@
+{
+ "id": "people.fantasy-hill-dwarf",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:28.171142",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 25,
+  "materials": 10,
+  "triangles": 3341,
+  "vertices": 10023,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.hill_dwarf.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.476,
+   "y": 1.275,
+   "z": 0.307
+  },
+  "box": {
+   "min": [
+    -0.238,
+    -0.015,
+    -0.138
+   ],
+   "max": [
+    0.238,
+    1.261,
+    0.168
+   ]
+  },
+  "drawCallsEstimate": 25
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.476,
+    "y": 1.275,
+    "z": 0.307
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "501aab4a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-hill-dwarf/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

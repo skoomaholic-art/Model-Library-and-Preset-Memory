@@ -1,0 +1,66 @@
+{
+ "id": "props.stretcher",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:11.305352",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 680,
+  "vertices": 2040,
+  "slots": [
+   "stretcher.canvas",
+   "stretcher.iron",
+   "stretcher.poles"
+  ],
+  "size": {
+   "x": 0.608,
+   "y": 0.204,
+   "z": 2.25
+  },
+  "box": {
+   "min": [
+    -0.304,
+    0,
+    -1.125
+   ],
+   "max": [
+    0.304,
+    0.204,
+    1.125
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.608,
+    "y": 0.204,
+    "z": 2.25
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "ccba4ed7",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.stretcher/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

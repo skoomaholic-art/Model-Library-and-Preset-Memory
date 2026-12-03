@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-carrier-rebel",
+  "version": "1.0.0",
+  "title": "Человек: носитель-повстанец",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-carrier-rebel/1.0.0.glb",
+    "sha1": "9ae841d88adfece987888f5db85ec6d00c9cf6b5"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1768,
+    "meshes": 20,
+    "size": {
+      "x": 0.617,
+      "y": 1.828,
+      "z": 0.617
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.aura"
+    },
+    {
+      "slot": "human.coat.carrierRebel"
+    },
+    {
+      "slot": "human.eye"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.pants.carrierRebel"
+    },
+    {
+      "slot": "human.shirt.carrierRebel"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b90b5ee6"
+  },
+  "preview": "previews/people.human-carrier-rebel/1.0.0.jpg",
+  "report": "reports/people.human-carrier-rebel/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

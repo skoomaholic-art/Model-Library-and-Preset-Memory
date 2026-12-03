@@ -1,0 +1,65 @@
+{
+ "id": "nature.tree-poplar",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:46.342310",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 2328,
+  "vertices": 6984,
+  "slots": [
+   "tree-poplar.bark",
+   "tree-poplar.leaves"
+  ],
+  "size": {
+   "x": 4.166,
+   "y": 19.218,
+   "z": 4.791
+  },
+  "box": {
+   "min": [
+    -2.161,
+    -0.012,
+    -2.289
+   ],
+   "max": [
+    2.005,
+    19.206,
+    2.502
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.166,
+    "y": 19.218,
+    "z": 4.791
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "dd9d4dbc",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.tree-poplar/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

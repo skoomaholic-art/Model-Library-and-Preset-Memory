@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "props.props-set",
+  "version": "1.0.0",
+  "title": "Набор мелочей",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.props-set/1.0.0.glb",
+    "sha1": "3669a3989fbe0e566011b56222e266949f014794"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 7828,
+    "meshes": 550,
+    "size": {
+      "x": 37.899,
+      "y": 4.656,
+      "z": 24.17
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e99d9232"
+  },
+  "preview": "previews/props.props-set/1.0.0.jpg",
+  "report": "reports/props.props-set/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

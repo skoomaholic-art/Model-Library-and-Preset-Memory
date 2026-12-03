@@ -1,0 +1,80 @@
+{
+ "id": "vehicles.sailing-ship-schooner",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:17.341094",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 63,
+  "materials": 16,
+  "triangles": 22437,
+  "vertices": 53847,
+  "slots": [],
+  "size": {
+   "x": 6.333,
+   "y": 17.248,
+   "z": 23.322
+  },
+  "box": {
+   "min": [
+    -3.166,
+    -2.048,
+    -8.259
+   ],
+   "max": [
+    3.166,
+    15.2,
+    15.063
+   ]
+  },
+  "drawCallsEstimate": 63
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 6.333,
+    "y": 17.248,
+    "z": 23.322
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5f64e330",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-schooner/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-2.048)"
+ ],
+ "warnings": [
+  "mesh_6_instance_0: нет UV",
+  "mesh_6_instance_1: нет UV",
+  "mesh_6_instance_2: нет UV",
+  "mesh_6_instance_3: нет UV",
+  "mesh_6_instance_4: нет UV",
+  "mesh_6_instance_5: нет UV",
+  "mesh_7_instance_0: нет UV",
+  "mesh_7_instance_1: нет UV",
+  "mesh_7_instance_2: нет UV",
+  "mesh_7_instance_3: нет UV",
+  "mesh_7_instance_4: нет UV",
+  "mesh_7_instance_5: нет UV",
+  "mesh_8: нет UV",
+  "mesh_41: нет UV",
+  "mesh_42: нет UV"
+ ]
+}

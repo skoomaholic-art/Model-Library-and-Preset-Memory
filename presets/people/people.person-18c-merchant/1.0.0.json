@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "people.person-18c-merchant",
+  "version": "1.0.0",
+  "title": "Человек: купец XVIII века",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.person-18c-merchant/1.0.0.glb",
+    "sha1": "74cdfd2044727c8ab6d8bafabdb7a7207734d127"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "people",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 4116,
+    "meshes": 2,
+    "size": {
+      "x": 0.513,
+      "y": 1.84,
+      "z": 0.912
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7fd24b4a"
+  },
+  "preview": "previews/people.person-18c-merchant/1.0.0.jpg",
+  "report": "reports/people.person-18c-merchant/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

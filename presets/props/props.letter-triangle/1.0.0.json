@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.letter-triangle",
+  "version": "1.0.0",
+  "title": "Солдатское письмо-треугольник",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.letter-triangle/1.0.0.glb",
+    "sha1": "c83f1e1391c6e6ea5d266fe7602d4ec1b1f0663b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 86,
+    "meshes": 1,
+    "size": {
+      "x": 0.122,
+      "y": 0.003,
+      "z": 0.061
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "letter-triangle.paper"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a0a6d04b"
+  },
+  "preview": "previews/props.letter-triangle/1.0.0.jpg",
+  "report": "reports/props.letter-triangle/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

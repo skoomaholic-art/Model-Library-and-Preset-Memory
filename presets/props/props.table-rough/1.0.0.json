@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "props.table-rough",
+  "version": "1.0.0",
+  "title": "Стол грубый крестьянский",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.table-rough/1.0.0.glb",
+    "sha1": "69c7d9e2b073f7b455973b67734076a6d0ba411b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 864,
+    "meshes": 2,
+    "size": {
+      "x": 1.603,
+      "y": 0.76,
+      "z": 0.792
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "table-rough.frame"
+    },
+    {
+      "slot": "table-rough.top"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "11858dc9"
+  },
+  "preview": "previews/props.table-rough/1.0.0.jpg",
+  "report": "reports/props.table-rough/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

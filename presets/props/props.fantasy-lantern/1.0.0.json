@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "props.fantasy-lantern",
+  "version": "1.0.0",
+  "title": "Фонарь на столбе (фэнтези)",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.fantasy-lantern/1.0.0.glb",
+    "sha1": "d8abb5fd66d8108f01083e93daa6d8adb28383e0"
+  },
+  "style": "stylized",
+  "tags": [
+    "props",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 48,
+    "meshes": 4,
+    "size": {
+      "x": 0.47,
+      "y": 2.2,
+      "z": 0.24
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.hoop.iron"
+    },
+    {
+      "slot": "dnd.wall.beam"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c8474eab"
+  },
+  "preview": "previews/props.fantasy-lantern/1.0.0.jpg",
+  "report": "reports/props.fantasy-lantern/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "buildings.scifi-tower-office",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:00.887706",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 5024,
+  "vertices": 15072,
+  "slots": [
+   "house.antenna",
+   "house.beacon",
+   "house.wall.office",
+   "house.window",
+   "house.window.lit"
+  ],
+  "size": {
+   "x": 16.1,
+   "y": 76.175,
+   "z": 16.1
+  },
+  "box": {
+   "min": [
+    -8.05,
+    0,
+    -8.05
+   ],
+   "max": [
+    8.05,
+    76.175,
+    8.05
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 16.1,
+    "y": 76.175,
+    "z": 16.1
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "ff972a50",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.scifi-tower-office/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "houseofficehousewalloffice: нет UV",
+  "houseofficehousewindowlit: нет UV",
+  "houseofficehousewindow: нет UV",
+  "houseofficehouseantenna: нет UV",
+  "houseofficehousebeacon: нет UV"
+ ]
+}

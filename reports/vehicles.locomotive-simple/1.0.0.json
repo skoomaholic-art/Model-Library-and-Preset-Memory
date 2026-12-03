@@ -1,0 +1,62 @@
+{
+ "id": "vehicles.locomotive-simple",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:30.072404",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 14,
+  "materials": 9,
+  "triangles": 1100,
+  "vertices": 2811,
+  "slots": [],
+  "size": {
+   "x": 10.84,
+   "y": 4,
+   "z": 3
+  },
+  "box": {
+   "min": [
+    -3.84,
+    0,
+    -1.5
+   ],
+   "max": [
+    7,
+    4,
+    1.5
+   ]
+  },
+  "drawCallsEstimate": 14
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 10.84,
+    "y": 4,
+    "z": 3
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "13f9e345",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.locomotive-simple/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

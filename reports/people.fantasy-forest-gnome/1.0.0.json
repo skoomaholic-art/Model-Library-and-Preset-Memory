@@ -1,0 +1,73 @@
+{
+ "id": "people.fantasy-forest-gnome",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:30.991966",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 10,
+  "triangles": 3152,
+  "vertices": 9456,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.forest_gnome.skin",
+   "dnd.fig.hair",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.313,
+   "y": 1.039,
+   "z": 0.311
+  },
+  "box": {
+   "min": [
+    -0.156,
+    -0.001,
+    -0.136
+   ],
+   "max": [
+    0.156,
+    1.038,
+    0.175
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.313,
+    "y": 1.039,
+    "z": 0.311
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3f9ada0d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-forest-gnome/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

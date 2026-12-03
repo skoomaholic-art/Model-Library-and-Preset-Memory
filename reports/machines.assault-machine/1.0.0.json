@@ -1,0 +1,72 @@
+{
+ "id": "machines.assault-machine",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:05.371623",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 2112,
+  "vertices": 6336,
+  "slots": [
+   "machine.body",
+   "machine.eye",
+   "machine.tentacle"
+  ],
+  "size": {
+   "x": 4.533,
+   "y": 7.156,
+   "z": 6.615
+  },
+  "box": {
+   "min": [
+    -2.405,
+    0.124,
+    -4.315
+   ],
+   "max": [
+    2.128,
+    7.28,
+    2.3
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.533,
+    "y": 7.156,
+    "z": 6.615
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "93969998",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/machines.assault-machine/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=0.124)"
+ ],
+ "warnings": [
+  "machinemachinebody: нет UV",
+  "machinemachineeye: нет UV",
+  "machinemachinetentacle: нет UV"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "nature.reeds",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:47.978807",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 2502,
+  "vertices": 7506,
+  "slots": [
+   "reeds.cattail",
+   "reeds.leaf",
+   "reeds.plume",
+   "reeds.stem"
+  ],
+  "size": {
+   "x": 2.406,
+   "y": 3.095,
+   "z": 2.318
+  },
+  "box": {
+   "min": [
+    -1.242,
+    -0.003,
+    -1.153
+   ],
+   "max": [
+    1.164,
+    3.092,
+    1.165
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.406,
+    "y": 3.095,
+    "z": 2.318
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "fa02a819",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.reeds/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

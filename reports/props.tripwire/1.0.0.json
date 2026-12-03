@@ -1,0 +1,62 @@
+{
+ "id": "props.tripwire",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:45.420809",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 148,
+  "vertices": 248,
+  "slots": [],
+  "size": {
+   "x": 3.095,
+   "y": 0.55,
+   "z": 0.12
+  },
+  "box": {
+   "min": [
+    -1.548,
+    -0.005,
+    -0.06
+   ],
+   "max": [
+    1.548,
+    0.545,
+    0.06
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 3.095,
+    "y": 0.55,
+    "z": 0.12
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b67cdf3b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.tripwire/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

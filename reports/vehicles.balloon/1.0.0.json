@@ -1,0 +1,66 @@
+{
+ "id": "vehicles.balloon",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:02.388948",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1844,
+  "vertices": 5532,
+  "slots": [
+   "balloon.basket",
+   "balloon.fabric",
+   "balloon.rope"
+  ],
+  "size": {
+   "x": 27.95,
+   "y": 12.2,
+   "z": 8.72
+  },
+  "box": {
+   "min": [
+    -14.5,
+    0,
+    -4.36
+   ],
+   "max": [
+    13.45,
+    12.2,
+    4.36
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 27.95,
+    "y": 12.2,
+    "z": 8.72
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "120c3358",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.balloon/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

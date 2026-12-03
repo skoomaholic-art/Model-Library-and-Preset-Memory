@@ -1,0 +1,65 @@
+{
+ "id": "props.table-rough",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:04.855200",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 864,
+  "vertices": 2592,
+  "slots": [
+   "table-rough.frame",
+   "table-rough.top"
+  ],
+  "size": {
+   "x": 1.603,
+   "y": 0.76,
+   "z": 0.792
+  },
+  "box": {
+   "min": [
+    -0.802,
+    0,
+    -0.396
+   ],
+   "max": [
+    0.802,
+    0.76,
+    0.396
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.603,
+    "y": 0.76,
+    "z": 0.792
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "11858dc9",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.table-rough/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

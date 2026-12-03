@@ -1,0 +1,62 @@
+{
+ "id": "people.zombie-civilian",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:37.323491",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 11,
+  "materials": 6,
+  "triangles": 357,
+  "vertices": 386,
+  "slots": [],
+  "size": {
+   "x": 2.05,
+   "y": 1.84,
+   "z": 1.534
+  },
+  "box": {
+   "min": [
+    -1.025,
+    0.004,
+    -0.631
+   ],
+   "max": [
+    1.025,
+    1.844,
+    0.903
+   ]
+  },
+  "drawCallsEstimate": 11
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.05,
+    "y": 1.84,
+    "z": 1.534
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b8ad7a01",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.zombie-civilian/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

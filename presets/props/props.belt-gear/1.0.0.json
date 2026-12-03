@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "props.belt-gear",
+  "version": "1.0.0",
+  "title": "Солдатский ремень с подсумками и МПЛ-50",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.belt-gear/1.0.0.glb",
+    "sha1": "43563d7de78fa6550d2813755a2ddce8d3060c6c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 2104,
+    "meshes": 6,
+    "size": {
+      "x": 0.386,
+      "y": 0.519,
+      "z": 0.319
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "belt-gear.belt"
+    },
+    {
+      "slot": "belt-gear.buckle"
+    },
+    {
+      "slot": "belt-gear.cover"
+    },
+    {
+      "slot": "belt-gear.handle"
+    },
+    {
+      "slot": "belt-gear.pouch"
+    },
+    {
+      "slot": "belt-gear.steel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "abf2e14b"
+  },
+  "preview": "previews/props.belt-gear/1.0.0.jpg",
+  "report": "reports/props.belt-gear/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

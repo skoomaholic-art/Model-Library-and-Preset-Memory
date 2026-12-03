@@ -1,0 +1,69 @@
+{
+ "id": "vehicles.boxcar",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:01.158370",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 5304,
+  "vertices": 15912,
+  "slots": [
+   "boxcar.iron",
+   "boxcar.roof",
+   "boxcar.wheels",
+   "boxcar.wood"
+  ],
+  "size": {
+   "x": 8.05,
+   "y": 4.495,
+   "z": 3.07
+  },
+  "box": {
+   "min": [
+    -4.025,
+    -0.035,
+    -1.535
+   ],
+   "max": [
+    4.025,
+    4.46,
+    1.535
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 8.05,
+    "y": 4.495,
+    "z": 3.07
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "31eca1ee",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.boxcar/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.035)"
+ ],
+ "warnings": []
+}

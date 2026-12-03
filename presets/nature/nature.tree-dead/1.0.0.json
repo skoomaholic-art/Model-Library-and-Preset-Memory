@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.tree-dead",
+  "version": "1.0.0",
+  "title": "Сухое дерево у дороги",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.tree-dead/1.0.0.glb",
+    "sha1": "7e86b9636bfcf518518b856961e2dbfa1f907703"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 837,
+    "meshes": 2,
+    "size": {
+      "x": 3.956,
+      "y": 7.031,
+      "z": 3.639
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree-dead.bark"
+    },
+    {
+      "slot": "tree-dead.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "081607f7"
+  },
+  "preview": "previews/nature.tree-dead/1.0.0.jpg",
+  "report": "reports/nature.tree-dead/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "weapons.mg42",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:53.738640",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1300,
+  "vertices": 3900,
+  "slots": [
+   "mg42.bakelite",
+   "mg42.brass",
+   "mg42.holes",
+   "mg42.steel"
+  ],
+  "size": {
+   "x": 0.37,
+   "y": 0.386,
+   "z": 1.227
+  },
+  "box": {
+   "min": [
+    -0.185,
+    0,
+    -0.613
+   ],
+   "max": [
+    0.185,
+    0.386,
+    0.613
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.37,
+    "y": 0.386,
+    "z": 1.227
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e9744a1b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.mg42/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

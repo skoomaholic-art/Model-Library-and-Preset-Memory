@@ -1,0 +1,62 @@
+{
+ "id": "vehicles.car-wreck",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:42.089320",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 3,
+  "triangles": 208,
+  "vertices": 352,
+  "slots": [],
+  "size": {
+   "x": 3.7,
+   "y": 1.71,
+   "z": 1.85
+  },
+  "box": {
+   "min": [
+    -1.85,
+    -0.0,
+    -0.925
+   ],
+   "max": [
+    1.85,
+    1.71,
+    0.925
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 3.7,
+    "y": 1.71,
+    "z": 1.85
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "68149a35",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.car-wreck/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

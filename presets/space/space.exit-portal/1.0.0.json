@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "space.exit-portal",
+  "version": "1.0.0",
+  "title": "Точка выхода-портал",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.exit-portal/1.0.0.glb",
+    "sha1": "a9468a6608ba56e29d2bdfc81c6805732d05407e"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 152,
+    "meshes": 6,
+    "size": {
+      "x": 1.6,
+      "y": 3.97,
+      "z": 1.6
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "exit.base"
+    },
+    {
+      "slot": "exit.body"
+    },
+    {
+      "slot": "exit.cable"
+    },
+    {
+      "slot": "exit.cap"
+    },
+    {
+      "slot": "exit.light"
+    },
+    {
+      "slot": "exit.screen"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5fb67cb9"
+  },
+  "preview": "previews/space.exit-portal/1.0.0.jpg",
+  "report": "reports/space.exit-portal/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

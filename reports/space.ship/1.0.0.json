@@ -1,0 +1,76 @@
+{
+ "id": "space.ship",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:04.537071",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 616,
+  "vertices": 1848,
+  "slots": [
+   "ship.cockpit",
+   "ship.engine",
+   "ship.flame",
+   "ship.hull",
+   "ship.keel"
+  ],
+  "size": {
+   "x": 14.4,
+   "y": 7.1,
+   "z": 28
+  },
+  "box": {
+   "min": [
+    -7.2,
+    0.8,
+    -14
+   ],
+   "max": [
+    7.2,
+    7.9,
+    14
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 14.4,
+    "y": 7.1,
+    "z": 28
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "627a58ac",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/space.ship/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=0.8)"
+ ],
+ "warnings": [
+  "shipshiphull: нет UV",
+  "shipshipkeel: нет UV",
+  "shipshipengine: нет UV",
+  "shipshipflame: нет UV",
+  "shipshipcockpit: нет UV"
+ ]
+}

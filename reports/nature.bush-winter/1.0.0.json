@@ -1,0 +1,66 @@
+{
+ "id": "nature.bush-winter",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:47.653876",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 288,
+  "vertices": 864,
+  "slots": [],
+  "size": {
+   "x": 1.134,
+   "y": 0.94,
+   "z": 1.329
+  },
+  "box": {
+   "min": [
+    -0.653,
+    -0.059,
+    -0.701
+   ],
+   "max": [
+    0.481,
+    0.882,
+    0.628
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.134,
+    "y": 0.94,
+    "z": 1.329
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "edce0691",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.bush-winter/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.059)"
+ ],
+ "warnings": [
+  "mesh_0: нет UV"
+ ]
+}

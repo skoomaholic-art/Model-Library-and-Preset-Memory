@@ -1,0 +1,62 @@
+{
+ "id": "props.wardrobe",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:40.243703",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 24,
+  "vertices": 48,
+  "slots": [],
+  "size": {
+   "x": 1.1,
+   "y": 1.9,
+   "z": 0.565
+  },
+  "box": {
+   "min": [
+    -0.55,
+    0,
+    -0.275
+   ],
+   "max": [
+    0.55,
+    1.9,
+    0.29
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.1,
+    "y": 1.9,
+    "z": 0.565
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f4bac0cf",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.wardrobe/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

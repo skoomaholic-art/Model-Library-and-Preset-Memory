@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.f1",
+  "version": "1.0.0",
+  "title": "Граната Ф-1 с запалом УЗРГ",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.f1/1.0.0.glb",
+    "sha1": "e0a0b4ed1aa470c92410f301abc3c078574e03aa"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1072,
+    "meshes": 3,
+    "size": {
+      "x": 0.055,
+      "y": 0.12,
+      "z": 0.057
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "f1.body"
+    },
+    {
+      "slot": "f1.fuze"
+    },
+    {
+      "slot": "f1.ring"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3437e34f"
+  },
+  "preview": "previews/weapons.f1/1.0.0.jpg",
+  "report": "reports/weapons.f1/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

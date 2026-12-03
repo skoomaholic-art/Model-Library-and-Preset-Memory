@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "props.wheel-wooden",
+  "version": "1.0.0",
+  "title": "Колесо деревянное",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.wheel-wooden/1.0.0.glb",
+    "sha1": "cff67a3928c16609ae13a6abb1d95dc0b1eb0828"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 344,
+    "meshes": 10,
+    "size": {
+      "x": 0.18,
+      "y": 1.172,
+      "z": 1.19
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3a545e6b"
+  },
+  "preview": "previews/props.wheel-wooden/1.0.0.jpg",
+  "report": "reports/props.wheel-wooden/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.sunflower",
+  "version": "1.0.0",
+  "title": "Подсолнух",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.sunflower/1.0.0.glb",
+    "sha1": "ab52736a239219cd2fca08c02fbdd5c2611d34d3"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 206,
+    "meshes": 2,
+    "size": {
+      "x": 0.899,
+      "y": 1.72,
+      "z": 0.803
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sunflower.cards"
+    },
+    {
+      "slot": "sunflower.stem"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "cf531a39"
+  },
+  "preview": "previews/nature.sunflower/1.0.0.jpg",
+  "report": "reports/nature.sunflower/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

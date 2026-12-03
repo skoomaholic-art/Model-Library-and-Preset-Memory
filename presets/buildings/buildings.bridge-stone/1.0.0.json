@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.bridge-stone",
+  "version": "1.0.0",
+  "title": "Каменный арочный мост",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.bridge-stone/1.0.0.glb",
+    "sha1": "6fdcdb3af91cc7668de09206c89479bc2b096a46"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 1124,
+    "meshes": 4,
+    "size": {
+      "x": 13.333,
+      "y": 2,
+      "z": 5
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "bridge-stone.cobble"
+    },
+    {
+      "slot": "bridge-stone.dressed"
+    },
+    {
+      "slot": "bridge-stone.stone"
+    },
+    {
+      "slot": "bridge-stone.wet"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "86d80c55"
+  },
+  "preview": "previews/buildings.bridge-stone/1.0.0.jpg",
+  "report": "reports/buildings.bridge-stone/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

@@ -1,0 +1,94 @@
+{
+ "id": "people.human-rebel",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:59.036689",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 20,
+  "materials": 9,
+  "triangles": 1832,
+  "vertices": 5496,
+  "slots": [
+   "human.coat.rebel",
+   "human.goggle",
+   "human.hair",
+   "human.pants.rebel",
+   "human.scarf",
+   "human.shirt.rebel",
+   "human.shoe",
+   "human.skin"
+  ],
+  "size": {
+   "x": 0.547,
+   "y": 1.828,
+   "z": 0.324
+  },
+  "box": {
+   "min": [
+    -0.273,
+    -0.024,
+    -0.16
+   ],
+   "max": [
+    0.273,
+    1.804,
+    0.164
+   ]
+  },
+  "drawCallsEstimate": 20
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.547,
+    "y": 1.828,
+    "z": 0.324
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3144eeb0",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.human-rebel/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.024)"
+ ],
+ "warnings": [
+  "mesh_0: нет UV",
+  "mesh_1: нет UV",
+  "mesh_2: нет UV",
+  "mesh_3: нет UV",
+  "mesh_7: нет UV",
+  "mesh_8: нет UV",
+  "mesh_9: нет UV",
+  "mesh_10: нет UV",
+  "mesh_11: нет UV",
+  "mesh_12: нет UV",
+  "mesh_4: нет UV",
+  "mesh_5: нет UV",
+  "mesh_6: нет UV",
+  "mesh_14: нет UV",
+  "mesh_15: нет UV",
+  "mesh_16: нет UV",
+  "mesh_17: нет UV",
+  "mesh_18: нет UV",
+  "mesh_19: нет UV",
+  "mesh_13: нет UV"
+ ]
+}

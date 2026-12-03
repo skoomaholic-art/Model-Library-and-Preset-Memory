@@ -1,0 +1,64 @@
+{
+ "id": "props.hat-bicorne",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:22.151861",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 12,
+  "vertices": 24,
+  "slots": [],
+  "size": {
+   "x": 1.15,
+   "y": 0.34,
+   "z": 0.3
+  },
+  "box": {
+   "min": [
+    -0.575,
+    0.71,
+    -0.15
+   ],
+   "max": [
+    0.575,
+    1.05,
+    0.15
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.15,
+    "y": 0.34,
+    "z": 0.3
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "6d91e590",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.hat-bicorne/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=0.71)"
+ ],
+ "warnings": []
+}

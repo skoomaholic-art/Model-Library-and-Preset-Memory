@@ -1,0 +1,62 @@
+{
+ "id": "props.crate-wooden",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:39.865307",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 48,
+  "vertices": 96,
+  "slots": [],
+  "size": {
+   "x": 0.82,
+   "y": 0.51,
+   "z": 0.53
+  },
+  "box": {
+   "min": [
+    -0.41,
+    0,
+    -0.26
+   ],
+   "max": [
+    0.41,
+    0.51,
+    0.27
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.82,
+    "y": 0.51,
+    "z": 0.53
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c5300c31",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.crate-wooden/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

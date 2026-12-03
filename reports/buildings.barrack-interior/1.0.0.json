@@ -1,0 +1,71 @@
+{
+ "id": "buildings.barrack-interior",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:15.472247",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 8424,
+  "vertices": 25272,
+  "slots": [
+   "barrack-interior.ceiling",
+   "barrack-interior.floor",
+   "barrack-interior.iron",
+   "barrack-interior.straw",
+   "barrack-interior.timber",
+   "barrack-interior.walls",
+   "barrack-interior.window",
+   "barrack-interior.wool"
+  ],
+  "size": {
+   "x": 16.07,
+   "y": 2.61,
+   "z": 6.12
+  },
+  "box": {
+   "min": [
+    -8.035,
+    -0.005,
+    -3.06
+   ],
+   "max": [
+    8.035,
+    2.605,
+    3.06
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 16.07,
+    "y": 2.61,
+    "z": 6.12
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8c413951",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.barrack-interior/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "props.trap",
+  "version": "1.0.0",
+  "title": "Ловушка",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.trap/1.0.0.glb",
+    "sha1": "5592fa0bc83b3ab13eb7ad637274d65a5137bf4e"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 200,
+    "meshes": 3,
+    "size": {
+      "x": 0.533,
+      "y": 0.484,
+      "z": 0.747
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5db85926"
+  },
+  "preview": "previews/props.trap/1.0.0.jpg",
+  "report": "reports/props.trap/1.0.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
+    }
+  ],
+  "statusReason": "утверждено владельцем"
+}

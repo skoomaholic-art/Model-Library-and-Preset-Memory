@@ -1,0 +1,67 @@
+{
+ "id": "buildings.duval",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:44.272778",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 1342,
+  "vertices": 4026,
+  "slots": [
+   "duval.clay",
+   "duval.grass"
+  ],
+  "size": {
+   "x": 4,
+   "y": 1.929,
+   "z": 0.624
+  },
+  "box": {
+   "min": [
+    -2,
+    0,
+    -0.312
+   ],
+   "max": [
+    2,
+    1.929,
+    0.312
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4,
+    "y": 1.929,
+    "z": 0.624
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "9e7e871e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.duval/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_1: вырожденных граней 48 из 144"
+ ]
+}
