@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.rgd33",
+  "version": "1.0.0",
+  "title": "Граната РГД-33 с оборонительной рубашкой",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.rgd33/1.0.0.glb",
+    "sha1": "bb38b6ab2e0b81bc50464d82fcdcdbfbfb943cff"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1028,
+    "meshes": 3,
+    "size": {
+      "x": 0.06,
+      "y": 0.195,
+      "z": 0.055
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "rgd33.body"
+    },
+    {
+      "slot": "rgd33.handle"
+    },
+    {
+      "slot": "rgd33.sleeve"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "9ad134f3"
+  },
+  "preview": "previews/weapons.rgd33/1.0.0.jpg",
+  "report": "reports/weapons.rgd33/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

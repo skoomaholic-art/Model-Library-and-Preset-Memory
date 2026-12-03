@@ -1,0 +1,66 @@
+{
+ "id": "vehicles.cart",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:01.556242",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 2856,
+  "vertices": 8568,
+  "slots": [
+   "cart.iron",
+   "cart.wheel",
+   "cart.wood"
+  ],
+  "size": {
+   "x": 1.86,
+   "y": 1.348,
+   "z": 4.806
+  },
+  "box": {
+   "min": [
+    -0.93,
+    0.007,
+    -1.45
+   ],
+   "max": [
+    0.93,
+    1.355,
+    3.356
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.86,
+    "y": 1.348,
+    "z": 4.806
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "7e86edaa",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.cart/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

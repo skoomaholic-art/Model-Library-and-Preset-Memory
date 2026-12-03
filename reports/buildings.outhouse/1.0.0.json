@@ -1,0 +1,68 @@
+{
+ "id": "buildings.outhouse",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:43.873671",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 424,
+  "vertices": 1272,
+  "slots": [
+   "outhouse.boards",
+   "outhouse.dark",
+   "outhouse.frame",
+   "outhouse.iron",
+   "outhouse.roof"
+  ],
+  "size": {
+   "x": 1.4,
+   "y": 2.258,
+   "z": 1.879
+  },
+  "box": {
+   "min": [
+    -0.7,
+    0,
+    -0.804
+   ],
+   "max": [
+    0.7,
+    2.258,
+    1.075
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.4,
+    "y": 2.258,
+    "z": 1.879
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "0b43dd03",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.outhouse/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

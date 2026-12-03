@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.fence-wood",
+  "version": "1.0.0",
+  "title": "Штакетник хутора",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.fence-wood/1.0.0.glb",
+    "sha1": "4d4f41493d805d7876b0efdcb82d0ee54092da35"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 264,
+    "meshes": 2,
+    "size": {
+      "x": 2,
+      "y": 1.1,
+      "z": 0.19
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "fence-wood.pickets"
+    },
+    {
+      "slot": "fence-wood.post"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "8355d733"
+  },
+  "preview": "previews/buildings.fence-wood/1.0.0.jpg",
+  "report": "reports/buildings.fence-wood/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

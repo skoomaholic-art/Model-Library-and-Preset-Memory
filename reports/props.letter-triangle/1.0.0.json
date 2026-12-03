@@ -1,0 +1,64 @@
+{
+ "id": "props.letter-triangle",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:24.155862",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 86,
+  "vertices": 258,
+  "slots": [
+   "letter-triangle.paper"
+  ],
+  "size": {
+   "x": 0.122,
+   "y": 0.003,
+   "z": 0.061
+  },
+  "box": {
+   "min": [
+    -0.061,
+    0,
+    -0.031
+   ],
+   "max": [
+    0.061,
+    0.003,
+    0.031
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.122,
+    "y": 0.003,
+    "z": 0.061
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a0a6d04b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.letter-triangle/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

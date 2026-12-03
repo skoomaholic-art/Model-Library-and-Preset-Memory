@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "people.fantasy-class-monk",
+  "version": "1.0.0",
+  "title": "Персонаж фэнтези: монах",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.fantasy-class-monk/1.0.0.glb",
+    "sha1": "b1d61b12f7b0f5b12997755255aa69bb5ff8306e"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 3292,
+    "meshes": 28,
+    "size": {
+      "x": 0.516,
+      "y": 2.005,
+      "z": 0.285
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.fig.cloth.pants"
+    },
+    {
+      "slot": "dnd.fig.cloth.top"
+    },
+    {
+      "slot": "dnd.fig.cloth.wrap"
+    },
+    {
+      "slot": "dnd.fig.eye"
+    },
+    {
+      "slot": "dnd.fig.eye.white"
+    },
+    {
+      "slot": "dnd.fig.hair"
+    },
+    {
+      "slot": "dnd.fig.human.skin"
+    },
+    {
+      "slot": "dnd.fig.leather.belt"
+    },
+    {
+      "slot": "dnd.fig.leather.wrap"
+    },
+    {
+      "slot": "dnd.fig.lip"
+    },
+    {
+      "slot": "dnd.fig.metal.gold"
+    },
+    {
+      "slot": "dnd.fig.wood.haft"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "ce60a083"
+  },
+  "preview": "previews/people.fantasy-class-monk/1.0.0.jpg",
+  "report": "reports/people.fantasy-class-monk/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

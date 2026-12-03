@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-guard",
+  "version": "1.0.0",
+  "title": "Человек: страж",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-guard/1.0.0.glb",
+    "sha1": "44e2673422d2464d4eec2f915c3dd736c4968eaa"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1580,
+    "meshes": 20,
+    "size": {
+      "x": 0.547,
+      "y": 1.828,
+      "z": 0.324
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.coat.guard"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.pants.guard"
+    },
+    {
+      "slot": "human.shirt.guard"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    },
+    {
+      "slot": "human.visor"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3c1c46d2"
+  },
+  "preview": "previews/people.human-guard/1.0.0.jpg",
+  "report": "reports/people.human-guard/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

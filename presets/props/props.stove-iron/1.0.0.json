@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "props.stove-iron",
+  "version": "1.0.0",
+  "title": "Печка-буржуйка",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.stove-iron/1.0.0.glb",
+    "sha1": "1b63722b44445b8a8853b8e6db0605659ae03197"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 414,
+    "meshes": 12,
+    "size": {
+      "x": 0.975,
+      "y": 4.05,
+      "z": 0.975
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "24b20f8a"
+  },
+  "preview": "previews/props.stove-iron/1.0.0.jpg",
+  "report": "reports/props.stove-iron/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

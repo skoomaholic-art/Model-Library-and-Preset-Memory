@@ -1,0 +1,64 @@
+{
+ "id": "props.hat-tricorn",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:22.503426",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 2,
+  "triangles": 185,
+  "vertices": 176,
+  "slots": [],
+  "size": {
+   "x": 1.143,
+   "y": 0.34,
+   "z": 1.125
+  },
+  "box": {
+   "min": [
+    -0.572,
+    0.73,
+    -0.66
+   ],
+   "max": [
+    0.572,
+    1.07,
+    0.465
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.143,
+    "y": 0.34,
+    "z": 1.125
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "32bbd0f0",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.hat-tricorn/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=0.73)"
+ ],
+ "warnings": []
+}

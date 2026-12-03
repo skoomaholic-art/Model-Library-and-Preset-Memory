@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.locomotive-simple",
+  "version": "1.0.0",
+  "title": "Паровоз (упрощённый)",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.locomotive-simple/1.0.0.glb",
+    "sha1": "e0fa16d735f4e52edad7edcf9a5ec0c833ad411b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 1100,
+    "meshes": 14,
+    "size": {
+      "x": 10.84,
+      "y": 4,
+      "z": 3
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "13f9e345"
+  },
+  "preview": "previews/vehicles.locomotive-simple/1.0.0.jpg",
+  "report": "reports/vehicles.locomotive-simple/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

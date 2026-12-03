@@ -1,0 +1,69 @@
+{
+ "id": "weapons.dp27",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:51.921755",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1556,
+  "vertices": 4668,
+  "slots": [
+   "dp27.disk",
+   "dp27.holes",
+   "dp27.steel",
+   "dp27.stock"
+  ],
+  "size": {
+   "x": 0.401,
+   "y": 0.242,
+   "z": 1.276
+  },
+  "box": {
+   "min": [
+    -0.2,
+    0,
+    -0.638
+   ],
+   "max": [
+    0.2,
+    0.242,
+    0.638
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.401,
+    "y": 0.242,
+    "z": 1.276
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "cd81211f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.dp27/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_3: вырожденных граней 48 из 528"
+ ]
+}

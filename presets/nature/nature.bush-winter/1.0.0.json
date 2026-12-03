@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.bush-winter",
+  "version": "1.0.0",
+  "title": "Куст зимой",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.bush-winter/1.0.0.glb",
+    "sha1": "8b1a53c0e874b030abe496ce518bcab4e57642a7"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 288,
+    "meshes": 1,
+    "size": {
+      "x": 1.134,
+      "y": 0.94,
+      "z": 1.329
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "edce0691"
+  },
+  "preview": "previews/nature.bush-winter/1.0.0.jpg",
+  "report": "reports/nature.bush-winter/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "props.wheel-wooden",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:32.341076",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 10,
+  "materials": 1,
+  "triangles": 344,
+  "vertices": 377,
+  "slots": [],
+  "size": {
+   "x": 0.18,
+   "y": 1.172,
+   "z": 1.19
+  },
+  "box": {
+   "min": [
+    -0.09,
+    -0.586,
+    -0.595
+   ],
+   "max": [
+    0.09,
+    0.586,
+    0.595
+   ]
+  },
+  "drawCallsEstimate": 10
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.18,
+    "y": 1.172,
+    "z": 1.19
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3a545e6b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.wheel-wooden/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.586)"
+ ],
+ "warnings": []
+}

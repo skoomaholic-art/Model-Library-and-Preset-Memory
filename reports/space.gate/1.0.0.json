@@ -1,0 +1,72 @@
+{
+ "id": "space.gate",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:04.954495",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 516,
+  "vertices": 1548,
+  "slots": [
+   "gate.band",
+   "gate.door",
+   "gate.frame",
+   "gate.lamp"
+  ],
+  "size": {
+   "x": 30,
+   "y": 38.5,
+   "z": 7
+  },
+  "box": {
+   "min": [
+    -15,
+    0,
+    -3
+   ],
+   "max": [
+    15,
+    38.5,
+    4
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 30,
+    "y": 38.5,
+    "z": 7
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "6b1b46bd",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/space.gate/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "gategateframe: нет UV",
+  "gategatedoor: нет UV",
+  "gategateband: нет UV",
+  "gategatelamp: нет UV"
+ ]
+}

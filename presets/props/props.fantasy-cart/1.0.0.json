@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "props.fantasy-cart",
+  "version": "1.0.0",
+  "title": "Телега (фэнтези)",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.fantasy-cart/1.0.0.glb",
+    "sha1": "b4f26743b3447387fb69b719c71eefc45bb45244"
+  },
+  "style": "stylized",
+  "tags": [
+    "props",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 992,
+    "meshes": 32,
+    "size": {
+      "x": 4.153,
+      "y": 1.08,
+      "z": 1.5
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.crate.wood"
+    },
+    {
+      "slot": "dnd.furniture.wood"
+    },
+    {
+      "slot": "dnd.hoop.iron"
+    },
+    {
+      "slot": "dnd.wall.beam"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c63ce2bf"
+  },
+  "preview": "previews/props.fantasy-cart/1.0.0.jpg",
+  "report": "reports/props.fantasy-cart/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

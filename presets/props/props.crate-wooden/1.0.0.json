@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "props.crate-wooden",
+  "version": "1.0.0",
+  "title": "Ящик деревянный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.crate-wooden/1.0.0.glb",
+    "sha1": "e506dbb0190b424d17e3bd1ac76b29a0064ef24e"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 48,
+    "meshes": 4,
+    "size": {
+      "x": 0.82,
+      "y": 0.51,
+      "z": 0.53
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c5300c31"
+  },
+  "preview": "previews/props.crate-wooden/1.0.0.jpg",
+  "report": "reports/props.crate-wooden/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.jeep",
+  "version": "1.0.0",
+  "title": "Willys MB с брезентовым верхом",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.jeep/1.0.0.glb",
+    "sha1": "d44dc18ba321f073ef5b73279bcb4219237bb641"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 4158,
+    "meshes": 6,
+    "size": {
+      "x": 1.62,
+      "y": 1.745,
+      "z": 3.442
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "jeep.body"
+    },
+    {
+      "slot": "jeep.canvas"
+    },
+    {
+      "slot": "jeep.chassis"
+    },
+    {
+      "slot": "jeep.decal"
+    },
+    {
+      "slot": "jeep.glass"
+    },
+    {
+      "slot": "jeep.tire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "07ffba9c"
+  },
+  "preview": "previews/vehicles.jeep/1.0.0.jpg",
+  "report": "reports/vehicles.jeep/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

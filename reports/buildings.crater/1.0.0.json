@@ -1,0 +1,72 @@
+{
+ "id": "buildings.crater",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:14.472240",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 2820,
+  "vertices": 8460,
+  "slots": [
+   "crater.clods",
+   "crater.earth",
+   "crater.iron",
+   "crater.scorched",
+   "crater.turf"
+  ],
+  "size": {
+   "x": 5.991,
+   "y": 1.67,
+   "z": 5.967
+  },
+  "box": {
+   "min": [
+    -2.996,
+    -1.113,
+    -2.984
+   ],
+   "max": [
+    2.996,
+    0.556,
+    2.983
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.991,
+    "y": 1.67,
+    "z": 5.967
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a9aefff0",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.crater/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-1.113)"
+ ],
+ "warnings": [
+  "mesh_3: вырожденных граней 192 из 576"
+ ]
+}

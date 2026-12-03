@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-copy",
+  "version": "1.0.0",
+  "title": "Человек: копия",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-copy/1.0.0.glb",
+    "sha1": "4c7f98c660c6abf04c507c4d507dcc6ed9b55bbd"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1660,
+    "meshes": 18,
+    "size": {
+      "x": 0.547,
+      "y": 1.828,
+      "z": 0.29
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.crack"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.pants.copy"
+    },
+    {
+      "slot": "human.shirt.copy"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "16614d5f"
+  },
+  "preview": "previews/people.human-copy/1.0.0.jpg",
+  "report": "reports/people.human-copy/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

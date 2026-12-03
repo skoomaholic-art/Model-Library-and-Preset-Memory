@@ -1,0 +1,69 @@
+{
+ "id": "vehicles.jeep",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:59.806484",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 4158,
+  "vertices": 12474,
+  "slots": [
+   "jeep.body",
+   "jeep.canvas",
+   "jeep.chassis",
+   "jeep.decal",
+   "jeep.glass",
+   "jeep.tire"
+  ],
+  "size": {
+   "x": 1.62,
+   "y": 1.745,
+   "z": 3.442
+  },
+  "box": {
+   "min": [
+    -0.81,
+    -0.0,
+    -1.77
+   ],
+   "max": [
+    0.81,
+    1.745,
+    1.672
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.62,
+    "y": 1.745,
+    "z": 3.442
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "07ffba9c",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.jeep/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

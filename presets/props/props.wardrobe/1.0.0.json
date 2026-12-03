@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "props.wardrobe",
+  "version": "1.0.0",
+  "title": "Шкаф платяной",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.wardrobe/1.0.0.glb",
+    "sha1": "d3ff596d1e56a895d97682178ae1002d0e03b6d6"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 24,
+    "meshes": 2,
+    "size": {
+      "x": 1.1,
+      "y": 1.9,
+      "z": 0.565
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "f4bac0cf"
+  },
+  "preview": "previews/props.wardrobe/1.0.0.jpg",
+  "report": "reports/props.wardrobe/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

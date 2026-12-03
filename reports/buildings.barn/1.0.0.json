@@ -1,0 +1,71 @@
+{
+ "id": "buildings.barn",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:37.126038",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 3550,
+  "vertices": 10650,
+  "slots": [
+   "barn.ao",
+   "barn.boards",
+   "barn.frame",
+   "barn.hay",
+   "barn.inner",
+   "barn.iron",
+   "barn.roof",
+   "barn.stone"
+  ],
+  "size": {
+   "x": 10.8,
+   "y": 5.53,
+   "z": 8.1
+  },
+  "box": {
+   "min": [
+    -5.4,
+    -0.0,
+    -4.05
+   ],
+   "max": [
+    5.4,
+    5.53,
+    4.05
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 10.8,
+    "y": 5.53,
+    "z": 8.1
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "56544014",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.barn/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

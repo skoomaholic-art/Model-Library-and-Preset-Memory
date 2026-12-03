@@ -1,0 +1,66 @@
+{
+ "id": "props.suitcase",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:09.441358",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1212,
+  "vertices": 3636,
+  "slots": [
+   "suitcase.body",
+   "suitcase.leather",
+   "suitcase.metal"
+  ],
+  "size": {
+   "x": 0.61,
+   "y": 0.468,
+   "z": 0.204
+  },
+  "box": {
+   "min": [
+    -0.305,
+    0,
+    -0.102
+   ],
+   "max": [
+    0.305,
+    0.468,
+    0.102
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.61,
+    "y": 0.468,
+    "z": 0.204
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "645f5901",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.suitcase/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

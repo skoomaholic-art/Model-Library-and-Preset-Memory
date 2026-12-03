@@ -1,0 +1,74 @@
+{
+ "id": "people.fantasy-dragonborn",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:31.822445",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 23,
+  "materials": 9,
+  "triangles": 2530,
+  "vertices": 7590,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.dragonborn.skin",
+   "dnd.fig.eye",
+   "dnd.fig.eye.glow",
+   "dnd.fig.horn.bone",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.747,
+   "y": 1.907,
+   "z": 0.417
+  },
+  "box": {
+   "min": [
+    -0.373,
+    -0.012,
+    -0.17
+   ],
+   "max": [
+    0.373,
+    1.895,
+    0.247
+   ]
+  },
+  "drawCallsEstimate": 23
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.747,
+    "y": 1.907,
+    "z": 0.417
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "43cd40f2",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-dragonborn/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_5: вырожденных граней 30 из 450"
+ ]
+}

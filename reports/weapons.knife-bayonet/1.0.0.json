@@ -1,0 +1,66 @@
+{
+ "id": "weapons.knife-bayonet",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:55.605873",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 208,
+  "vertices": 612,
+  "slots": [
+   "knife-bayonet.fuller",
+   "knife-bayonet.grip",
+   "knife-bayonet.steel"
+  ],
+  "size": {
+   "x": 0.036,
+   "y": 0.024,
+   "z": 0.389
+  },
+  "box": {
+   "min": [
+    -0.018,
+    0,
+    -0.195
+   ],
+   "max": [
+    0.018,
+    0.024,
+    0.195
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.036,
+    "y": 0.024,
+    "z": 0.389
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "bda541d9",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.knife-bayonet/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

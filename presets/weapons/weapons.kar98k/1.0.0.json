@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.kar98k",
+  "version": "1.0.0",
+  "title": "Карабин Mauser 98k с ремнём",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.kar98k/1.0.0.glb",
+    "sha1": "22c98019f35175b94a12f9507f2e005d644f5d43"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 960,
+    "meshes": 3,
+    "size": {
+      "x": 0.095,
+      "y": 0.199,
+      "z": 1.122
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "kar98k.sling"
+    },
+    {
+      "slot": "kar98k.steel"
+    },
+    {
+      "slot": "kar98k.stock"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "1d52f9e4"
+  },
+  "preview": "previews/weapons.kar98k/1.0.0.jpg",
+  "report": "reports/weapons.kar98k/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

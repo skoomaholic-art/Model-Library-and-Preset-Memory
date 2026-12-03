@@ -1,0 +1,64 @@
+{
+ "id": "buildings.shelter",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:43.624164",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 72,
+  "vertices": 136,
+  "slots": [],
+  "size": {
+   "x": 2.9,
+   "y": 1.503,
+   "z": 2.182
+  },
+  "box": {
+   "min": [
+    -1.45,
+    -0.043,
+    -1.091
+   ],
+   "max": [
+    1.45,
+    1.46,
+    1.091
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.9,
+    "y": 1.503,
+    "z": 2.182
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a9e0e794",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.shelter/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.043)"
+ ],
+ "warnings": []
+}

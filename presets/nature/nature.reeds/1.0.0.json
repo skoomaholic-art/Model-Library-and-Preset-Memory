@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.reeds",
+  "version": "1.0.0",
+  "title": "Камыш у реки",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.reeds/1.0.0.glb",
+    "sha1": "8fcef76714f130ad4a93a02438ed32bfadd752c9"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 2502,
+    "meshes": 4,
+    "size": {
+      "x": 2.406,
+      "y": 3.095,
+      "z": 2.318
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "reeds.cattail"
+    },
+    {
+      "slot": "reeds.leaf"
+    },
+    {
+      "slot": "reeds.plume"
+    },
+    {
+      "slot": "reeds.stem"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "fa02a819"
+  },
+  "preview": "previews/nature.reeds/1.0.0.jpg",
+  "report": "reports/nature.reeds/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

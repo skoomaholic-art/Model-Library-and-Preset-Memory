@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.tt-pistol",
+  "version": "1.0.0",
+  "title": "Пистолет ТТ обр. 1933",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.tt-pistol/1.0.0.glb",
+    "sha1": "0ed92a754d34a799886c95e3208a2c8dd5f8db29"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1190,
+    "meshes": 3,
+    "size": {
+      "x": 0.031,
+      "y": 0.129,
+      "z": 0.221
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tt-pistol.dark"
+    },
+    {
+      "slot": "tt-pistol.grips"
+    },
+    {
+      "slot": "tt-pistol.steel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "1b1452db"
+  },
+  "preview": "previews/props.tt-pistol/1.0.0.jpg",
+  "report": "reports/props.tt-pistol/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

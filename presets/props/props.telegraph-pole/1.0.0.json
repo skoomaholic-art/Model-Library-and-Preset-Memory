@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.telegraph-pole",
+  "version": "1.0.0",
+  "title": "Телеграфный столб с траверсой и изоляторами",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.telegraph-pole/1.0.0.glb",
+    "sha1": "ebbfa13332669f4184c9bf36f977c58db96e3c76"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1293,
+    "meshes": 3,
+    "size": {
+      "x": 1.3,
+      "y": 7.08,
+      "z": 0.297
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "telegraph-pole.insulator"
+    },
+    {
+      "slot": "telegraph-pole.iron"
+    },
+    {
+      "slot": "telegraph-pole.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "ece47de6"
+  },
+  "preview": "previews/props.telegraph-pole/1.0.0.jpg",
+  "report": "reports/props.telegraph-pole/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

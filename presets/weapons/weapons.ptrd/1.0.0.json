@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.ptrd",
+  "version": "1.0.0",
+  "title": "Противотанковое ружьё Дегтярёва ПТРД-41",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.ptrd/1.0.0.glb",
+    "sha1": "93697a06c97b2e2ba9ec151c5b7f919a2479c09f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 848,
+    "meshes": 4,
+    "size": {
+      "x": 0.49,
+      "y": 0.398,
+      "z": 1.999
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "ptrd.holes"
+    },
+    {
+      "slot": "ptrd.pad"
+    },
+    {
+      "slot": "ptrd.steel"
+    },
+    {
+      "slot": "ptrd.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "f0942ebb"
+  },
+  "preview": "previews/weapons.ptrd/1.0.0.jpg",
+  "report": "reports/weapons.ptrd/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

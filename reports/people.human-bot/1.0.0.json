@@ -1,0 +1,86 @@
+{
+ "id": "people.human-bot",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:58.635638",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 16,
+  "materials": 4,
+  "triangles": 1248,
+  "vertices": 3744,
+  "slots": [
+   "human.pants.bot",
+   "human.shirt.bot",
+   "human.shoe",
+   "human.skin"
+  ],
+  "size": {
+   "x": 0.547,
+   "y": 1.814,
+   "z": 0.277
+  },
+  "box": {
+   "min": [
+    -0.273,
+    -0.024,
+    -0.113
+   ],
+   "max": [
+    0.273,
+    1.79,
+    0.164
+   ]
+  },
+  "drawCallsEstimate": 16
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.547,
+    "y": 1.814,
+    "z": 0.277
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "75207357",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.human-bot/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.024)"
+ ],
+ "warnings": [
+  "mesh_0: нет UV",
+  "mesh_1: нет UV",
+  "mesh_3: нет UV",
+  "mesh_4: нет UV",
+  "mesh_5: нет UV",
+  "mesh_6: нет UV",
+  "mesh_7: нет UV",
+  "mesh_8: нет UV",
+  "mesh_2: нет UV",
+  "mesh_10: нет UV",
+  "mesh_11: нет UV",
+  "mesh_12: нет UV",
+  "mesh_13: нет UV",
+  "mesh_14: нет UV",
+  "mesh_15: нет UV",
+  "mesh_9: нет UV"
+ ]
+}

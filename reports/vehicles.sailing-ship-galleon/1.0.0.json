@@ -1,0 +1,88 @@
+{
+ "id": "vehicles.sailing-ship-galleon",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:16.071062",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 91,
+  "materials": 17,
+  "triangles": 32061,
+  "vertices": 74121,
+  "slots": [],
+  "size": {
+   "x": 12,
+   "y": 23.713,
+   "z": 34.226
+  },
+  "box": {
+   "min": [
+    -6,
+    -2.913,
+    -14.353
+   ],
+   "max": [
+    6,
+    20.8,
+    19.873
+   ]
+  },
+  "drawCallsEstimate": 91
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 12,
+    "y": 23.713,
+    "z": 34.226
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5645afd5",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-galleon/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-2.913)"
+ ],
+ "warnings": [
+  "mesh_10_instance_0: нет UV",
+  "mesh_10_instance_1: нет UV",
+  "mesh_10_instance_2: нет UV",
+  "mesh_10_instance_3: нет UV",
+  "mesh_10_instance_4: нет UV",
+  "mesh_10_instance_5: нет UV",
+  "mesh_10_instance_6: нет UV",
+  "mesh_10_instance_7: нет UV",
+  "mesh_10_instance_8: нет UV",
+  "mesh_10_instance_9: нет UV",
+  "mesh_11_instance_0: нет UV",
+  "mesh_11_instance_1: нет UV",
+  "mesh_11_instance_2: нет UV",
+  "mesh_11_instance_3: нет UV",
+  "mesh_11_instance_4: нет UV",
+  "mesh_11_instance_5: нет UV",
+  "mesh_11_instance_6: нет UV",
+  "mesh_11_instance_7: нет UV",
+  "mesh_11_instance_8: нет UV",
+  "mesh_11_instance_9: нет UV",
+  "mesh_12: нет UV",
+  "mesh_52: нет UV",
+  "mesh_53: нет UV"
+ ]
+}

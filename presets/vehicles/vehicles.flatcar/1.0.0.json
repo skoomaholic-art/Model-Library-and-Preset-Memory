@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.flatcar",
+  "version": "1.0.0",
+  "title": "Четырёхосная платформа 50 т с танком Т-34 под брезентом",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.flatcar/1.0.0.glb",
+    "sha1": "49dd4f9ad4d5fc0669a31bf2a98797936be7da03"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 14794,
+    "meshes": 6,
+    "size": {
+      "x": 14.49,
+      "y": 3.844,
+      "z": 3.34
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "flatcar.deck"
+    },
+    {
+      "slot": "flatcar.iron"
+    },
+    {
+      "slot": "flatcar.rope"
+    },
+    {
+      "slot": "flatcar.tank"
+    },
+    {
+      "slot": "flatcar.tarp"
+    },
+    {
+      "slot": "flatcar.tracks"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "65d27b16"
+  },
+  "preview": "previews/vehicles.flatcar/1.0.0.jpg",
+  "report": "reports/vehicles.flatcar/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

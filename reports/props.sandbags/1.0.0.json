@@ -1,0 +1,68 @@
+{
+ "id": "props.sandbags",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:04.106719",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 956,
+  "vertices": 2868,
+  "slots": [
+   "sandbags.burlap",
+   "sandbags.burlap2",
+   "sandbags.tie"
+  ],
+  "size": {
+   "x": 1.13,
+   "y": 0.33,
+   "z": 0.379
+  },
+  "box": {
+   "min": [
+    -0.565,
+    0,
+    -0.19
+   ],
+   "max": [
+    0.565,
+    0.33,
+    0.19
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.13,
+    "y": 0.33,
+    "z": 0.379
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "1b0b8042",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.sandbags/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_1: вырожденных граней 20 из 60"
+ ]
+}

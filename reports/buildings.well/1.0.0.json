@@ -1,0 +1,70 @@
+{
+ "id": "buildings.well",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:43.459885",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 7,
+  "triangles": 1232,
+  "vertices": 3696,
+  "slots": [
+   "well.iron",
+   "well.logs",
+   "well.rope",
+   "well.stone",
+   "well.trough",
+   "well.water",
+   "well.wood"
+  ],
+  "size": {
+   "x": 5.802,
+   "y": 3.603,
+   "z": 2.864
+  },
+  "box": {
+   "min": [
+    -3.979,
+    -0.0,
+    -1.25
+   ],
+   "max": [
+    1.823,
+    3.603,
+    1.614
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.802,
+    "y": 3.603,
+    "z": 2.864
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e89cc6af",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.well/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

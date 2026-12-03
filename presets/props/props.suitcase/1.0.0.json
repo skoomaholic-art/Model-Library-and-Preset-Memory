@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.suitcase",
+  "version": "1.0.0",
+  "title": "Фанерный чемодан",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.suitcase/1.0.0.glb",
+    "sha1": "e6891ee1bd7b6997e8d0323a85dd380d0ce75f4e"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1212,
+    "meshes": 3,
+    "size": {
+      "x": 0.61,
+      "y": 0.468,
+      "z": 0.204
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "suitcase.body"
+    },
+    {
+      "slot": "suitcase.leather"
+    },
+    {
+      "slot": "suitcase.metal"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "645f5901"
+  },
+  "preview": "previews/props.suitcase/1.0.0.jpg",
+  "report": "reports/props.suitcase/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

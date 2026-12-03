@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.balloon",
+  "version": "1.0.0",
+  "title": "Немецкий привязной аэростат наблюдения",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.balloon/1.0.0.glb",
+    "sha1": "65fa3b098bdf142086f5480666361cd1d048389a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 1844,
+    "meshes": 3,
+    "size": {
+      "x": 27.95,
+      "y": 12.2,
+      "z": 8.72
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "balloon.basket"
+    },
+    {
+      "slot": "balloon.fabric"
+    },
+    {
+      "slot": "balloon.rope"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "120c3358"
+  },
+  "preview": "previews/vehicles.balloon/1.0.0.jpg",
+  "report": "reports/vehicles.balloon/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

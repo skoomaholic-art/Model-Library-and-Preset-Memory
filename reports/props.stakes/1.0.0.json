@@ -1,0 +1,64 @@
+{
+ "id": "props.stakes",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:45.073740",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 120,
+  "vertices": 184,
+  "slots": [],
+  "size": {
+   "x": 1.856,
+   "y": 0.915,
+   "z": 1.851
+  },
+  "box": {
+   "min": [
+    -0.928,
+    -0.057,
+    -0.92
+   ],
+   "max": [
+    0.928,
+    0.857,
+    0.93
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.856,
+    "y": 0.915,
+    "z": 1.851
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e838b1b5",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.stakes/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.057)"
+ ],
+ "warnings": []
+}

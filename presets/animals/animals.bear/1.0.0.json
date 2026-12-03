@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.bear",
+  "version": "1.0.0",
+  "title": "Медведь",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.bear/1.0.0.glb",
+    "sha1": "6bcb13795b263da9ad544d053248c674cd9b84c3"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 96,
+    "meshes": 8,
+    "size": {
+      "x": 0.5,
+      "y": 1.207,
+      "z": 1.859
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "897e5021"
+  },
+  "preview": "previews/animals.bear/1.0.0.jpg",
+  "report": "reports/animals.bear/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

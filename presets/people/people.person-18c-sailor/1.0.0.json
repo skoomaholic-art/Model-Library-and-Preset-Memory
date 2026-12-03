@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "people.person-18c-sailor",
+  "version": "1.0.0",
+  "title": "Человек: матрос XVIII века",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.person-18c-sailor/1.0.0.glb",
+    "sha1": "2d965e84ada00e159b2b3b4c37e2f0af21b26863"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "people",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 4268,
+    "meshes": 2,
+    "size": {
+      "x": 0.513,
+      "y": 1.84,
+      "z": 0.912
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "83030f23"
+  },
+  "preview": "previews/people.person-18c-sailor/1.0.0.jpg",
+  "report": "reports/people.person-18c-sailor/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

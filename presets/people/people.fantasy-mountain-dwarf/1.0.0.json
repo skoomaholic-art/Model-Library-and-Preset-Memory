@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "people.fantasy-mountain-dwarf",
+  "version": "1.0.0",
+  "title": "Персонаж фэнтези: горный дварф",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.fantasy-mountain-dwarf/1.0.0.glb",
+    "sha1": "ca294063fb35cb0a59f40e3a5a5c61b8a369e4db"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 3341,
+    "meshes": 25,
+    "size": {
+      "x": 0.518,
+      "y": 1.323,
+      "z": 0.307
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.fig.cloth.pants"
+    },
+    {
+      "slot": "dnd.fig.cloth.top"
+    },
+    {
+      "slot": "dnd.fig.eye"
+    },
+    {
+      "slot": "dnd.fig.eye.white"
+    },
+    {
+      "slot": "dnd.fig.hair"
+    },
+    {
+      "slot": "dnd.fig.leather.belt"
+    },
+    {
+      "slot": "dnd.fig.leather.boot"
+    },
+    {
+      "slot": "dnd.fig.lip"
+    },
+    {
+      "slot": "dnd.fig.metal.gold"
+    },
+    {
+      "slot": "dnd.fig.mountain_dwarf.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "00fc7768"
+  },
+  "preview": "previews/people.fantasy-mountain-dwarf/1.0.0.jpg",
+  "report": "reports/people.fantasy-mountain-dwarf/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

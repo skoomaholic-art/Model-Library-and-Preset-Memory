@@ -1,0 +1,65 @@
+{
+ "id": "props.bench",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:04.460018",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 272,
+  "vertices": 816,
+  "slots": [
+   "bench.legs",
+   "bench.wood"
+  ],
+  "size": {
+   "x": 1.8,
+   "y": 0.467,
+   "z": 0.3
+  },
+  "box": {
+   "min": [
+    -0.9,
+    0,
+    -0.15
+   ],
+   "max": [
+    0.9,
+    0.467,
+    0.15
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.8,
+    "y": 0.467,
+    "z": 0.3
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "9a2de569",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.bench/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": "terrain.mountain",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:30.436383",
+ "ok": false,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 532,
+  "vertices": 347,
+  "slots": [],
+  "size": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "box": null,
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": false
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c47385ee",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/terrain.mountain/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "mesh_0: NaN/Infinity в position",
+  "mesh_0: NaN/Infinity в normal",
+  "пустая модель"
+ ],
+ "warnings": []
+}

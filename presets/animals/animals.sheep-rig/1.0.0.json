@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.sheep-rig",
+  "version": "1.0.0",
+  "title": "Овца со скелетом",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.sheep-rig/1.0.0.glb",
+    "sha1": "709b7801202738ebc55f3bbc881de8653c779f5a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals"
+  ],
+  "measured": {
+    "triangles": 2114,
+    "meshes": 19,
+    "size": {
+      "x": 1.287,
+      "y": 0.96,
+      "z": 0.557
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sheep.eye"
+    },
+    {
+      "slot": "sheep.head"
+    },
+    {
+      "slot": "sheep.hoof"
+    },
+    {
+      "slot": "sheep.wool"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "44fcd591"
+  },
+  "preview": "previews/animals.sheep-rig/1.0.0.jpg",
+  "report": "reports/animals.sheep-rig/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

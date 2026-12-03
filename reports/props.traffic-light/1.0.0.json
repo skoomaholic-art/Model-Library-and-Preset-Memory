@@ -1,0 +1,64 @@
+{
+ "id": "props.traffic-light",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:10.853618",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 604,
+  "vertices": 1812,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 0.5,
+   "y": 3.32,
+   "z": 0.475
+  },
+  "box": {
+   "min": [
+    -0.25,
+    0,
+    -0.295
+   ],
+   "max": [
+    0.25,
+    3.32,
+    0.18
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.5,
+    "y": 3.32,
+    "z": 0.475
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "4c942224",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.traffic-light/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

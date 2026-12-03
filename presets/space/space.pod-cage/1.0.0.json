@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "space.pod-cage",
+  "version": "1.0.0",
+  "title": "Клетка для капсулы",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.pod-cage/1.0.0.glb",
+    "sha1": "2dfde2fcad48907b7eeb8617948d3ff50b04688b"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1996,
+    "meshes": 3,
+    "size": {
+      "x": 2.166,
+      "y": 2.127,
+      "z": 2.071
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "cage.plug"
+    },
+    {
+      "slot": "cage.rib"
+    },
+    {
+      "slot": "cage.root"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "0ec82898"
+  },
+  "preview": "previews/space.pod-cage/1.0.0.jpg",
+  "report": "reports/space.pod-cage/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

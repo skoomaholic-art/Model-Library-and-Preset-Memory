@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.outhouse",
+  "version": "1.0.0",
+  "title": "Дощатый нужник",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.outhouse/1.0.0.glb",
+    "sha1": "eead109d6446b4a42b92414f471c633f9c68c464"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 424,
+    "meshes": 5,
+    "size": {
+      "x": 1.4,
+      "y": 2.258,
+      "z": 1.879
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "outhouse.boards"
+    },
+    {
+      "slot": "outhouse.dark"
+    },
+    {
+      "slot": "outhouse.frame"
+    },
+    {
+      "slot": "outhouse.iron"
+    },
+    {
+      "slot": "outhouse.roof"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "0b43dd03"
+  },
+  "preview": "previews/buildings.outhouse/1.0.0.jpg",
+  "report": "reports/buildings.outhouse/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

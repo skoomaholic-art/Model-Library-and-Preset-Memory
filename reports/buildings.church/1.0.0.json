@@ -1,0 +1,72 @@
+{
+ "id": "buildings.church",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:36.627585",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 7,
+  "triangles": 7310,
+  "vertices": 21930,
+  "slots": [
+   "church.copper",
+   "church.glass",
+   "church.iron",
+   "church.plaster",
+   "church.roof",
+   "church.stone",
+   "church.wood"
+  ],
+  "size": {
+   "x": 14.45,
+   "y": 11.08,
+   "z": 7.198
+  },
+  "box": {
+   "min": [
+    -6.6,
+    -0.0,
+    -3.599
+   ],
+   "max": [
+    7.85,
+    11.08,
+    3.599
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 14.45,
+    "y": 11.08,
+    "z": 7.198
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "2847bd01",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.church/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_2: вырожденных граней 12 из 60"
+ ]
+}

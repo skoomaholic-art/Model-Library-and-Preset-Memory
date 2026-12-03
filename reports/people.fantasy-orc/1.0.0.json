@@ -1,0 +1,74 @@
+{
+ "id": "people.fantasy-orc",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:32.710720",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 25,
+  "materials": 11,
+  "triangles": 2868,
+  "vertices": 8604,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold",
+   "dnd.fig.orc.skin",
+   "dnd.fig.tusk"
+  ],
+  "size": {
+   "x": 0.762,
+   "y": 1.888,
+   "z": 0.363
+  },
+  "box": {
+   "min": [
+    -0.381,
+    -0.015,
+    -0.172
+   ],
+   "max": [
+    0.381,
+    1.873,
+    0.192
+   ]
+  },
+  "drawCallsEstimate": 25
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.762,
+    "y": 1.888,
+    "z": 0.363
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "94a147ea",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-orc/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

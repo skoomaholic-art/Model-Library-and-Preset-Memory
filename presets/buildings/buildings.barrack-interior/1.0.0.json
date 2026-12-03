@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.barrack-interior",
+  "version": "1.0.0",
+  "title": "Барак шталага изнутри",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.barrack-interior/1.0.0.glb",
+    "sha1": "93f11a1a89d4bbc3266ee3d94f8adcf794fe4851"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 8424,
+    "meshes": 8,
+    "size": {
+      "x": 16.07,
+      "y": 2.61,
+      "z": 6.12
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "barrack-interior.ceiling"
+    },
+    {
+      "slot": "barrack-interior.floor"
+    },
+    {
+      "slot": "barrack-interior.iron"
+    },
+    {
+      "slot": "barrack-interior.straw"
+    },
+    {
+      "slot": "barrack-interior.timber"
+    },
+    {
+      "slot": "barrack-interior.walls"
+    },
+    {
+      "slot": "barrack-interior.window"
+    },
+    {
+      "slot": "barrack-interior.wool"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "8c413951"
+  },
+  "preview": "previews/buildings.barrack-interior/1.0.0.jpg",
+  "report": "reports/buildings.barrack-interior/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

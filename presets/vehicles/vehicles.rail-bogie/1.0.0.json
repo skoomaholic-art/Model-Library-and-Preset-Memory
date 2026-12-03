@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.rail-bogie",
+  "version": "1.0.0",
+  "title": "Тележка вагона",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.rail-bogie/1.0.0.glb",
+    "sha1": "27ee13603c8657b2f91163f34245e531fbae8ee8"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 236,
+    "meshes": 5,
+    "size": {
+      "x": 2.277,
+      "y": 0.9,
+      "z": 1.54
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "000086bc"
+  },
+  "preview": "previews/vehicles.rail-bogie/1.0.0.jpg",
+  "report": "reports/vehicles.rail-bogie/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

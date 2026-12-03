@@ -1,0 +1,69 @@
+{
+ "id": "vehicles.opel-blitz",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:59.389110",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 5388,
+  "vertices": 16164,
+  "slots": [
+   "opel-blitz.body",
+   "opel-blitz.chassis",
+   "opel-blitz.glass",
+   "opel-blitz.tarp",
+   "opel-blitz.tire",
+   "opel-blitz.wood"
+  ],
+  "size": {
+   "x": 2.305,
+   "y": 2.85,
+   "z": 5.99
+  },
+  "box": {
+   "min": [
+    -1.153,
+    -0.0,
+    -3.09
+   ],
+   "max": [
+    1.153,
+    2.85,
+    2.9
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.305,
+    "y": 2.85,
+    "z": 5.99
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8c509665",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.opel-blitz/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

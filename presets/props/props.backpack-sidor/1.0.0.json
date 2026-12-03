@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.backpack-sidor",
+  "version": "1.0.0",
+  "title": "Вещевой мешок обр. 1941",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.backpack-sidor/1.0.0.glb",
+    "sha1": "2d69d336f8c2d3e9e60ed9e02049aac50f9c158f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1230,
+    "meshes": 3,
+    "size": {
+      "x": 0.446,
+      "y": 0.503,
+      "z": 0.25
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "backpack-sidor.canvas"
+    },
+    {
+      "slot": "backpack-sidor.cord"
+    },
+    {
+      "slot": "backpack-sidor.strap"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "bbce12c7"
+  },
+  "preview": "previews/props.backpack-sidor/1.0.0.jpg",
+  "report": "reports/props.backpack-sidor/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

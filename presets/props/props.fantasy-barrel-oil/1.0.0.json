@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.fantasy-barrel-oil",
+  "version": "1.0.0",
+  "title": "Бочка с маслом (фэнтези)",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.fantasy-barrel-oil/1.0.0.glb",
+    "sha1": "98d4749a8736b0d73b0d0507a197a7b06220103d"
+  },
+  "style": "stylized",
+  "tags": [
+    "props",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 1492,
+    "meshes": 18,
+    "size": {
+      "x": 0.823,
+      "y": 1,
+      "z": 0.82
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.barrel.label"
+    },
+    {
+      "slot": "dnd.barrel.oil"
+    },
+    {
+      "slot": "dnd.hoop.iron"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c3eccabf"
+  },
+  "preview": "previews/props.fantasy-barrel-oil/1.0.0.jpg",
+  "report": "reports/props.fantasy-barrel-oil/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

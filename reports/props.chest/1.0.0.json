@@ -1,0 +1,66 @@
+{
+ "id": "props.chest",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:09.058131",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1112,
+  "vertices": 3336,
+  "slots": [
+   "chest.iron",
+   "chest.tin",
+   "chest.wood"
+  ],
+  "size": {
+   "x": 0.964,
+   "y": 0.55,
+   "z": 0.575
+  },
+  "box": {
+   "min": [
+    -0.482,
+    0,
+    -0.288
+   ],
+   "max": [
+    0.482,
+    0.55,
+    0.288
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.964,
+    "y": 0.55,
+    "z": 0.575
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "ed021c49",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.chest/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

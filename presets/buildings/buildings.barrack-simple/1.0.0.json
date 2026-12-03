@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.barrack-simple",
+  "version": "1.0.0",
+  "title": "Барак деревянный (упрощённый)",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.barrack-simple/1.0.0.glb",
+    "sha1": "d45c76d744debaa241a669b983c0975b0e88debf"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 160,
+    "meshes": 15,
+    "size": {
+      "x": 18.9,
+      "y": 3.752,
+      "z": 8.1
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "2d5e63d4"
+  },
+  "preview": "previews/buildings.barrack-simple/1.0.0.jpg",
+  "report": "reports/buildings.barrack-simple/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

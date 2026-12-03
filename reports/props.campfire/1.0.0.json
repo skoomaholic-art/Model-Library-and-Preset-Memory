@@ -1,0 +1,64 @@
+{
+ "id": "props.campfire",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:45.810100",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 126,
+  "vertices": 201,
+  "slots": [],
+  "size": {
+   "x": 0.9,
+   "y": 0.828,
+   "z": 0.873
+  },
+  "box": {
+   "min": [
+    -0.45,
+    0.022,
+    -0.436
+   ],
+   "max": [
+    0.45,
+    0.85,
+    0.436
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.9,
+    "y": 0.828,
+    "z": 0.873
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "911d1843",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.campfire/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=0.022)"
+ ],
+ "warnings": []
+}

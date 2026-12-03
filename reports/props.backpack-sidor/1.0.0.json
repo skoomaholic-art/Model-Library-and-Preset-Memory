@@ -1,0 +1,66 @@
+{
+ "id": "props.backpack-sidor",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:20.259543",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1230,
+  "vertices": 3690,
+  "slots": [
+   "backpack-sidor.canvas",
+   "backpack-sidor.cord",
+   "backpack-sidor.strap"
+  ],
+  "size": {
+   "x": 0.446,
+   "y": 0.503,
+   "z": 0.25
+  },
+  "box": {
+   "min": [
+    -0.223,
+    0,
+    -0.125
+   ],
+   "max": [
+    0.223,
+    0.503,
+    0.125
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.446,
+    "y": 0.503,
+    "z": 0.25
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "bbce12c7",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.backpack-sidor/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

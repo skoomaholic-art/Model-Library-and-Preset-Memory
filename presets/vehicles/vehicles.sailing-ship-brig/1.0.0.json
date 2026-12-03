@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-brig",
+  "version": "1.0.0",
+  "title": "Парусный корабль: бриг",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-brig/1.0.0.glb",
+    "sha1": "ddca7e490d30c42db09806985bb761d554f93355"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 24629,
+    "meshes": 78,
+    "size": {
+      "x": 9.312,
+      "y": 20.316,
+      "z": 24.836
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "81c2247f"
+  },
+  "preview": "previews/vehicles.sailing-ship-brig/1.0.0.jpg",
+  "report": "reports/vehicles.sailing-ship-brig/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

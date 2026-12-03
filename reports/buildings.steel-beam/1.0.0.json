@@ -1,0 +1,66 @@
+{
+ "id": "buildings.steel-beam",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:08.635629",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 428,
+  "vertices": 1284,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 4,
+   "y": 0.3,
+   "z": 0.318
+  },
+  "box": {
+   "min": [
+    -2,
+    -0.15,
+    -0.159
+   ],
+   "max": [
+    2,
+    0.15,
+    0.159
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4,
+    "y": 0.3,
+    "z": 0.318
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "1c51234c",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.steel-beam/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.15)"
+ ],
+ "warnings": []
+}

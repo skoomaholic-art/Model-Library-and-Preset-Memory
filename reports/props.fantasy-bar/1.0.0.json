@@ -1,0 +1,66 @@
+{
+ "id": "props.fantasy-bar",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:25.518834",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 9,
+  "materials": 3,
+  "triangles": 148,
+  "vertices": 272,
+  "slots": [
+   "dnd.bottle.glass",
+   "dnd.furniture.wood",
+   "dnd.wall.beam"
+  ],
+  "size": {
+   "x": 1.524,
+   "y": 1.33,
+   "z": 0.7
+  },
+  "box": {
+   "min": [
+    -0.762,
+    -0.0,
+    -0.35
+   ],
+   "max": [
+    0.762,
+    1.33,
+    0.35
+   ]
+  },
+  "drawCallsEstimate": 9
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.524,
+    "y": 1.33,
+    "z": 0.7
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "bc136357",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fantasy-bar/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.wall-log-2",
+  "version": "1.0.0",
+  "title": "Стена из брёвен, уровень 2",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.wall-log-2/1.0.0.glb",
+    "sha1": "6ea2b45152dbeceb1a9a305dcbf1482368a568a7"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 204,
+    "meshes": 17,
+    "size": {
+      "x": 2.73,
+      "y": 1.185,
+      "z": 0.44
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "4ca52410"
+  },
+  "preview": "previews/buildings.wall-log-2/1.0.0.jpg",
+  "report": "reports/buildings.wall-log-2/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

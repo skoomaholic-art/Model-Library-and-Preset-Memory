@@ -1,0 +1,67 @@
+{
+ "id": "weapons.ppsh41",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:52.992460",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1320,
+  "vertices": 3832,
+  "slots": [
+   "ppsh41.drum",
+   "ppsh41.holes",
+   "ppsh41.steel",
+   "ppsh41.stock"
+  ],
+  "size": {
+   "x": 0.1,
+   "y": 0.244,
+   "z": 0.854
+  },
+  "box": {
+   "min": [
+    -0.05,
+    0,
+    -0.427
+   ],
+   "max": [
+    0.05,
+    0.244,
+    0.427
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.1,
+    "y": 0.244,
+    "z": 0.854
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "63b226b1",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.ppsh41/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,71 @@
+{
+ "id": "buildings.hata-burnt",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:38.457157",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 1968,
+  "vertices": 5904,
+  "slots": [
+   "hata-burnt.ao",
+   "hata-burnt.ash",
+   "hata-burnt.bounds",
+   "hata-burnt.char",
+   "hata-burnt.clay",
+   "hata-burnt.prizba",
+   "hata-burnt.soot",
+   "hata-burnt.wall"
+  ],
+  "size": {
+   "x": 11.6,
+   "y": 4.44,
+   "z": 11.6
+  },
+  "box": {
+   "min": [
+    -5.8,
+    0,
+    -5.8
+   ],
+   "max": [
+    5.8,
+    4.44,
+    5.8
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 11.6,
+    "y": 4.44,
+    "z": 11.6
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "57f467f9",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.hata-burnt/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

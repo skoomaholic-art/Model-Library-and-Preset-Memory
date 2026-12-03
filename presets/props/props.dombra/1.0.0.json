@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "props.dombra",
+  "version": "1.0.0",
+  "title": "Домбра",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.dombra/1.0.0.glb",
+    "sha1": "0162fd3b81de731f94561d6a78a8f1d1d5cb5a33"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 2096,
+    "meshes": 5,
+    "size": {
+      "x": 1.027,
+      "y": 0.142,
+      "z": 0.205
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dombra.back"
+    },
+    {
+      "slot": "dombra.gut"
+    },
+    {
+      "slot": "dombra.neck"
+    },
+    {
+      "slot": "dombra.top"
+    },
+    {
+      "slot": "dombra.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6dc6c0fa"
+  },
+  "preview": "previews/props.dombra/1.0.0.jpg",
+  "report": "reports/props.dombra/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

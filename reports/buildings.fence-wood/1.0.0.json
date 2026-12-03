@@ -1,0 +1,67 @@
+{
+ "id": "buildings.fence-wood",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:42.642032",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 264,
+  "vertices": 792,
+  "slots": [
+   "fence-wood.pickets",
+   "fence-wood.post"
+  ],
+  "size": {
+   "x": 2,
+   "y": 1.1,
+   "z": 0.19
+  },
+  "box": {
+   "min": [
+    -1,
+    -0.0,
+    -0.051
+   ],
+   "max": [
+    1,
+    1.1,
+    0.139
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2,
+    "y": 1.1,
+    "z": 0.19
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8355d733",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.fence-wood/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_1: вырожденных граней 36 из 216"
+ ]
+}

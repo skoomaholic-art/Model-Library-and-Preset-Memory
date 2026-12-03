@@ -1,0 +1,62 @@
+{
+ "id": "props.stove-iron",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:46.570786",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 12,
+  "materials": 7,
+  "triangles": 414,
+  "vertices": 430,
+  "slots": [],
+  "size": {
+   "x": 0.975,
+   "y": 4.05,
+   "z": 0.975
+  },
+  "box": {
+   "min": [
+    -0.475,
+    0,
+    -0.475
+   ],
+   "max": [
+    0.5,
+    4.05,
+    0.5
+   ]
+  },
+  "drawCallsEstimate": 12
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.975,
+    "y": 4.05,
+    "z": 0.975
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "24b20f8a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.stove-iron/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

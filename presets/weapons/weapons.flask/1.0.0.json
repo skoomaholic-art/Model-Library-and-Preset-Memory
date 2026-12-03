@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.flask",
+  "version": "1.0.0",
+  "title": "Солдатская фляга РККА в суконном чехле",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.flask/1.0.0.glb",
+    "sha1": "a20e59027fe5314e5e387f91417fbca27d97417b"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 652,
+    "meshes": 4,
+    "size": {
+      "x": 0.152,
+      "y": 0.217,
+      "z": 0.096
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "flask.cap"
+    },
+    {
+      "slot": "flask.cover"
+    },
+    {
+      "slot": "flask.metal"
+    },
+    {
+      "slot": "flask.strap"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e82a32b3"
+  },
+  "preview": "previews/weapons.flask/1.0.0.jpg",
+  "report": "reports/weapons.flask/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

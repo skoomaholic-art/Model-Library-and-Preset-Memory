@@ -1,0 +1,76 @@
+{
+ "id": "buildings.scifi-factory",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:01.375661",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 600,
+  "vertices": 1800,
+  "slots": [
+   "house.chimney",
+   "house.door",
+   "house.roof",
+   "house.wall.industry",
+   "house.window",
+   "house.window.lit"
+  ],
+  "size": {
+   "x": 33,
+   "y": 19.743,
+   "z": 18.45
+  },
+  "box": {
+   "min": [
+    -14.25,
+    0,
+    -9.05
+   ],
+   "max": [
+    18.75,
+    19.743,
+    9.4
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 33,
+    "y": 19.743,
+    "z": 18.45
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "16d3080d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.scifi-factory/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "houseindustryhousewallindustry: нет UV",
+  "houseindustryhousewindowlit: нет UV",
+  "houseindustryhousewindow: нет UV",
+  "houseindustryhouseroof: нет UV",
+  "houseindustryhousechimney: нет UV",
+  "houseindustryhousedoor: нет UV"
+ ]
+}

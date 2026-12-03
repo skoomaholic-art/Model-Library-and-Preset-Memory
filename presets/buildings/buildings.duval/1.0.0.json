@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.duval",
+  "version": "1.0.0",
+  "title": "Дувал",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.duval/1.0.0.glb",
+    "sha1": "caf49292d2c412a554761114d982f855c91a2b70"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 1342,
+    "meshes": 2,
+    "size": {
+      "x": 4,
+      "y": 1.929,
+      "z": 0.624
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "duval.clay"
+    },
+    {
+      "slot": "duval.grass"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "9e7e871e"
+  },
+  "preview": "previews/buildings.duval/1.0.0.jpg",
+  "report": "reports/buildings.duval/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

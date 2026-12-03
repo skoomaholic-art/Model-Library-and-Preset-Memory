@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.copper-rings",
+  "version": "1.0.0",
+  "title": "Три медных кольца",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.copper-rings/1.0.0.glb",
+    "sha1": "4a10c969087a7b41523e24727843a279c8e63f75"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1776,
+    "meshes": 3,
+    "size": {
+      "x": 0.049,
+      "y": 0.017,
+      "z": 0.047
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "copper-rings.copper"
+    },
+    {
+      "slot": "copper-rings.engraved"
+    },
+    {
+      "slot": "copper-rings.wire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d4762579"
+  },
+  "preview": "previews/props.copper-rings/1.0.0.jpg",
+  "report": "reports/props.copper-rings/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

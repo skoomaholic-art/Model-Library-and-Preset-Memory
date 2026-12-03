@@ -1,0 +1,66 @@
+{
+ "id": "props.fantasy-table-small",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:25.168350",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 11,
+  "materials": 3,
+  "triangles": 160,
+  "vertices": 304,
+  "slots": [
+   "dnd.furniture.wood",
+   "dnd.mug.tin",
+   "dnd.wall.beam"
+  ],
+  "size": {
+   "x": 0.9,
+   "y": 0.9,
+   "z": 0.79
+  },
+  "box": {
+   "min": [
+    -0.45,
+    0,
+    -0.395
+   ],
+   "max": [
+    0.45,
+    0.9,
+    0.395
+   ]
+  },
+  "drawCallsEstimate": 11
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.9,
+    "y": 0.9,
+    "z": 0.79
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "01ce0fd8",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fantasy-table-small/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

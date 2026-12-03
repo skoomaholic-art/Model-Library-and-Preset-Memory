@@ -1,0 +1,64 @@
+{
+ "id": "terrain.rock-snow",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:48.857431",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 144,
+  "vertices": 432,
+  "slots": [],
+  "size": {
+   "x": 1.479,
+   "y": 1.457,
+   "z": 1.537
+  },
+  "box": {
+   "min": [
+    -0.717,
+    -0.795,
+    -0.757
+   ],
+   "max": [
+    0.762,
+    0.662,
+    0.78
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.479,
+    "y": 1.457,
+    "z": 1.537
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5b1848e2",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/terrain.rock-snow/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.795)"
+ ],
+ "warnings": []
+}

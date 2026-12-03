@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.shelter-warm",
+  "version": "1.0.0",
+  "title": "Утеплённое укрытие",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.shelter-warm/1.0.0.glb",
+    "sha1": "b2ff85893245d5ac8a191bf7aed32f1d01bed19d"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 108,
+    "meshes": 8,
+    "size": {
+      "x": 2.9,
+      "y": 1.503,
+      "z": 2.182
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b950c4c9"
+  },
+  "preview": "previews/buildings.shelter-warm/1.0.0.jpg",
+  "report": "reports/buildings.shelter-warm/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

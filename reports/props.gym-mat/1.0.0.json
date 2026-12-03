@@ -1,0 +1,66 @@
+{
+ "id": "props.gym-mat",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:08.988666",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 80,
+  "vertices": 240,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 2.006,
+   "y": 0.102,
+   "z": 2.006
+  },
+  "box": {
+   "min": [
+    -1.003,
+    -0.05,
+    -1.003
+   ],
+   "max": [
+    1.003,
+    0.052,
+    1.003
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.006,
+    "y": 0.102,
+    "z": 2.006
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5b834284",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.gym-mat/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.05)"
+ ],
+ "warnings": []
+}

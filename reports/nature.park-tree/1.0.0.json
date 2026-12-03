@@ -1,0 +1,68 @@
+{
+ "id": "nature.park-tree",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:03.340451",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 676,
+  "vertices": 2028,
+  "slots": [
+   "tree.crown",
+   "tree.trunk"
+  ],
+  "size": {
+   "x": 5.611,
+   "y": 7.472,
+   "z": 4.873
+  },
+  "box": {
+   "min": [
+    -2.935,
+    0,
+    -2.547
+   ],
+   "max": [
+    2.677,
+    7.472,
+    2.326
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.611,
+    "y": 7.472,
+    "z": 4.873
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "ad9c0b67",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.park-tree/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "treetreetrunk: нет UV",
+  "treetreecrown: нет UV"
+ ]
+}

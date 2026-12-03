@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.sandbags",
+  "version": "1.0.0",
+  "title": "Ряд мешков с песком",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.sandbags/1.0.0.glb",
+    "sha1": "5888f2b3ead29ca80b57e17308b44bb5b7859b22"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 956,
+    "meshes": 3,
+    "size": {
+      "x": 1.13,
+      "y": 0.33,
+      "z": 0.379
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sandbags.burlap"
+    },
+    {
+      "slot": "sandbags.burlap2"
+    },
+    {
+      "slot": "sandbags.tie"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "1b0b8042"
+  },
+  "preview": "previews/props.sandbags/1.0.0.jpg",
+  "report": "reports/props.sandbags/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

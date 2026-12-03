@@ -1,0 +1,62 @@
+{
+ "id": "vehicles.tractor",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:31.922586",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 16,
+  "materials": 11,
+  "triangles": 456,
+  "vertices": 760,
+  "slots": [],
+  "size": {
+   "x": 1.92,
+   "y": 2.2,
+   "z": 2.8
+  },
+  "box": {
+   "min": [
+    -0.96,
+    0,
+    -1.4
+   ],
+   "max": [
+    0.96,
+    2.2,
+    1.4
+   ]
+  },
+  "drawCallsEstimate": 16
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.92,
+    "y": 2.2,
+    "z": 2.8
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5f4c2cf5",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.tractor/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

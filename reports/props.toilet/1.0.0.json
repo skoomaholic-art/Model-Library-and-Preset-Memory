@@ -1,0 +1,64 @@
+{
+ "id": "props.toilet",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:09.774485",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 476,
+  "vertices": 1428,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 0.48,
+   "y": 0.988,
+   "z": 0.65
+  },
+  "box": {
+   "min": [
+    -0.24,
+    0,
+    -0.005
+   ],
+   "max": [
+    0.24,
+    0.988,
+    0.645
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.48,
+    "y": 0.988,
+    "z": 0.65
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c106f7cc",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.toilet/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

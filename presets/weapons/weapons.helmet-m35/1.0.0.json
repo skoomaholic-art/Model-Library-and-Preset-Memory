@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.helmet-m35",
+  "version": "1.0.0",
+  "title": "Каска М35",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.helmet-m35/1.0.0.glb",
+    "sha1": "e1700b48865e7b6f738a6761814b934e30d280df"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1888,
+    "meshes": 3,
+    "size": {
+      "x": 0.282,
+      "y": 0.192,
+      "z": 0.299
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "helmet-m35.inner"
+    },
+    {
+      "slot": "helmet-m35.liner"
+    },
+    {
+      "slot": "helmet-m35.shell"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b0457ccf"
+  },
+  "preview": "previews/weapons.helmet-m35/1.0.0.jpg",
+  "report": "reports/weapons.helmet-m35/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "props.bowl-kese",
+  "version": "1.0.0",
+  "title": "Кесе",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.bowl-kese/1.0.0.glb",
+    "sha1": "3be15e41a4b71544127164d73c97a5a52ff38b58"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 322,
+    "meshes": 2,
+    "size": {
+      "x": 0.097,
+      "y": 0.056,
+      "z": 0.1
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "bowl-kese.porcelain"
+    },
+    {
+      "slot": "bowl-kese.tea"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "94265072"
+  },
+  "preview": "previews/props.bowl-kese/1.0.0.jpg",
+  "report": "reports/props.bowl-kese/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "buildings.tier-dwelling",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:04.089235",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 272,
+  "vertices": 816,
+  "slots": [
+   "dwelling.balcony",
+   "dwelling.pipe",
+   "dwelling.rail",
+   "dwelling.rock",
+   "dwelling.window"
+  ],
+  "size": {
+   "x": 15,
+   "y": 12.164,
+   "z": 14.28
+  },
+  "box": {
+   "min": [
+    -7.5,
+    0,
+    -6
+   ],
+   "max": [
+    7.5,
+    12.164,
+    8.28
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 15,
+    "y": 12.164,
+    "z": 14.28
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "49d69e1b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.tier-dwelling/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "dwellingdwellingrock: нет UV",
+  "dwellingdwellingbalcony: нет UV",
+  "dwellingdwellingwindow: нет UV",
+  "dwellingdwellingrail: нет UV",
+  "dwellingdwellingpipe: нет UV"
+ ]
+}

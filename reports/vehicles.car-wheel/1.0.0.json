@@ -1,0 +1,66 @@
+{
+ "id": "vehicles.car-wheel",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:11.591946",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 860,
+  "vertices": 2580,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 0.2,
+   "y": 0.68,
+   "z": 0.676
+  },
+  "box": {
+   "min": [
+    -0.1,
+    -0.34,
+    -0.338
+   ],
+   "max": [
+    0.1,
+    0.34,
+    0.338
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.2,
+    "y": 0.68,
+    "z": 0.676
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "38389ead",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.car-wheel/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.34)"
+ ],
+ "warnings": []
+}

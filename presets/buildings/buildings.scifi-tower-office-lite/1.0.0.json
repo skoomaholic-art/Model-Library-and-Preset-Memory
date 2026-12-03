@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.scifi-tower-office-lite",
+  "version": "1.0.0",
+  "title": "Башня офисная (лёгкая)",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.scifi-tower-office-lite/1.0.0.glb",
+    "sha1": "469b4790dff52ba41d1d057ec5f81369d5748ea9"
+  },
+  "style": "stylized",
+  "tags": [
+    "buildings",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 4844,
+    "meshes": 4,
+    "size": {
+      "x": 1.008,
+      "y": 1.17,
+      "z": 1.008
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house.roof"
+    },
+    {
+      "slot": "house.wall.office.lite"
+    },
+    {
+      "slot": "house.window"
+    },
+    {
+      "slot": "house.window.lit"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "10a99ffa"
+  },
+  "preview": "previews/buildings.scifi-tower-office-lite/1.0.0.jpg",
+  "report": "reports/buildings.scifi-tower-office-lite/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

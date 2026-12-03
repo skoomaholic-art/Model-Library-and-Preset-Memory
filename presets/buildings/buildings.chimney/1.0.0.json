@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.chimney",
+  "version": "1.0.0",
+  "title": "Печная труба среди пепелища",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.chimney/1.0.0.glb",
+    "sha1": "d15951654199ca9d4990d9885c5e8eb9227f1998"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 2694,
+    "meshes": 6,
+    "size": {
+      "x": 4.4,
+      "y": 5.553,
+      "z": 4.4
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "chimney.ash"
+    },
+    {
+      "slot": "chimney.brick"
+    },
+    {
+      "slot": "chimney.iron"
+    },
+    {
+      "slot": "chimney.plaster"
+    },
+    {
+      "slot": "chimney.rubble"
+    },
+    {
+      "slot": "chimney.soot"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "8b6bf80d"
+  },
+  "preview": "previews/buildings.chimney/1.0.0.jpg",
+  "report": "reports/buildings.chimney/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

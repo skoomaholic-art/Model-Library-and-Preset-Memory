@@ -1,0 +1,64 @@
+{
+ "id": "people.fan-seated",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:11.206727",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 260,
+  "vertices": 780,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 0.51,
+   "y": 1.345,
+   "z": 0.695
+  },
+  "box": {
+   "min": [
+    -0.255,
+    0,
+    -0.115
+   ],
+   "max": [
+    0.255,
+    1.345,
+    0.58
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.51,
+    "y": 1.345,
+    "z": 0.695
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "6f425194",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fan-seated/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

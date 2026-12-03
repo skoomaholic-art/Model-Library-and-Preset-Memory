@@ -1,0 +1,62 @@
+{
+ "id": "props.shelf",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:41.353219",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 19,
+  "materials": 19,
+  "triangles": 228,
+  "vertices": 456,
+  "slots": [],
+  "size": {
+   "x": 2,
+   "y": 1.7,
+   "z": 0.505
+  },
+  "box": {
+   "min": [
+    -1,
+    -0.0,
+    -0.225
+   ],
+   "max": [
+    1,
+    1.7,
+    0.28
+   ]
+  },
+  "drawCallsEstimate": 19
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2,
+    "y": 1.7,
+    "z": 0.505
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "75e8159e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.shelf/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

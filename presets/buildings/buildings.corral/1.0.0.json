@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.corral",
+  "version": "1.0.0",
+  "title": "Кошара",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.corral/1.0.0.glb",
+    "sha1": "749e2fd9e162fbc0eb1ac911eb2462dbff18984f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 4006,
+    "meshes": 7,
+    "size": {
+      "x": 9.266,
+      "y": 1.543,
+      "z": 7.595
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "corral.dirt"
+    },
+    {
+      "slot": "corral.hay"
+    },
+    {
+      "slot": "corral.posts"
+    },
+    {
+      "slot": "corral.rails"
+    },
+    {
+      "slot": "corral.rope"
+    },
+    {
+      "slot": "corral.trough"
+    },
+    {
+      "slot": "corral.water"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "9482481c"
+  },
+  "preview": "previews/buildings.corral/1.0.0.jpg",
+  "report": "reports/buildings.corral/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

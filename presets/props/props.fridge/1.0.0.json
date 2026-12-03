@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "props.fridge",
+  "version": "1.0.0",
+  "title": "Холодильник",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.fridge/1.0.0.glb",
+    "sha1": "57252b50ae396c3ab90c764e6a1c4994bee6b787"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 24,
+    "meshes": 2,
+    "size": {
+      "x": 0.7,
+      "y": 1.5,
+      "z": 0.69
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3772ddcf"
+  },
+  "preview": "previews/props.fridge/1.0.0.jpg",
+  "report": "reports/props.fridge/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "weapons.mosin",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:51.209384",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1080,
+  "vertices": 3240,
+  "slots": [
+   "mosin.bands",
+   "mosin.sling",
+   "mosin.steel",
+   "mosin.stock"
+  ],
+  "size": {
+   "x": 0.112,
+   "y": 0.206,
+   "z": 1.243
+  },
+  "box": {
+   "min": [
+    -0.056,
+    0,
+    -0.621
+   ],
+   "max": [
+    0.056,
+    0.206,
+    0.621
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.112,
+    "y": 0.206,
+    "z": 1.243
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3edb002a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.mosin/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

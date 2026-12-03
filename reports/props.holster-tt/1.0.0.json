@@ -1,0 +1,67 @@
+{
+ "id": "props.holster-tt",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:19.484065",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1648,
+  "vertices": 4944,
+  "slots": [
+   "holster-tt.edge",
+   "holster-tt.flap",
+   "holster-tt.leather",
+   "holster-tt.stud"
+  ],
+  "size": {
+   "x": 0.175,
+   "y": 0.237,
+   "z": 0.052
+  },
+  "box": {
+   "min": [
+    -0.088,
+    0,
+    -0.026
+   ],
+   "max": [
+    0.088,
+    0.237,
+    0.026
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.175,
+    "y": 0.237,
+    "z": 0.052
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "949fbc34",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.holster-tt/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

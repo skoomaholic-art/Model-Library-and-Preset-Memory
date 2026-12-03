@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.tree-birch",
+  "version": "1.0.0",
+  "title": "Берёза повислая",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.tree-birch/1.0.0.glb",
+    "sha1": "de774891b2b5dd25b73ff55b3e6a129e3c0456d6"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 3094,
+    "meshes": 3,
+    "size": {
+      "x": 7.405,
+      "y": 12.931,
+      "z": 6.495
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree-birch.bark"
+    },
+    {
+      "slot": "tree-birch.clump"
+    },
+    {
+      "slot": "tree-birch.leaves"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e22501d6"
+  },
+  "preview": "previews/nature.tree-birch/1.0.0.jpg",
+  "report": "reports/nature.tree-birch/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

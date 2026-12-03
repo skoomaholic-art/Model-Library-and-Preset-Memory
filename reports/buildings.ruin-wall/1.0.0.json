@@ -1,0 +1,69 @@
+{
+ "id": "buildings.ruin-wall",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:40.959980",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 1482,
+  "vertices": 4446,
+  "slots": [
+   "ruin-wall.brick",
+   "ruin-wall.brick-dark",
+   "ruin-wall.char",
+   "ruin-wall.plaster",
+   "ruin-wall.rubble",
+   "ruin-wall.soot"
+  ],
+  "size": {
+   "x": 4.071,
+   "y": 3.157,
+   "z": 2.769
+  },
+  "box": {
+   "min": [
+    -2.035,
+    -0.0,
+    -1.38
+   ],
+   "max": [
+    2.036,
+    3.157,
+    1.388
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.071,
+    "y": 3.157,
+    "z": 2.769
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "9ee5cba4",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.ruin-wall/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

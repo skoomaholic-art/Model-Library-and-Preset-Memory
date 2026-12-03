@@ -1,0 +1,94 @@
+{
+ "id": "people.human-carrier-rebel",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:59.452194",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 20,
+  "materials": 9,
+  "triangles": 1768,
+  "vertices": 5304,
+  "slots": [
+   "human.aura",
+   "human.coat.carrierRebel",
+   "human.eye",
+   "human.hair",
+   "human.pants.carrierRebel",
+   "human.shirt.carrierRebel",
+   "human.shoe",
+   "human.skin"
+  ],
+  "size": {
+   "x": 0.617,
+   "y": 1.828,
+   "z": 0.617
+  },
+  "box": {
+   "min": [
+    -0.308,
+    -0.024,
+    -0.308
+   ],
+   "max": [
+    0.308,
+    1.804,
+    0.308
+   ]
+  },
+  "drawCallsEstimate": 20
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.617,
+    "y": 1.828,
+    "z": 0.617
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b90b5ee6",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.human-carrier-rebel/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.024)"
+ ],
+ "warnings": [
+  "mesh_0: нет UV",
+  "mesh_1: нет UV",
+  "mesh_2: нет UV",
+  "mesh_3: нет UV",
+  "mesh_7: нет UV",
+  "mesh_8: нет UV",
+  "mesh_9: нет UV",
+  "mesh_10: нет UV",
+  "mesh_11: нет UV",
+  "mesh_12: нет UV",
+  "mesh_4: нет UV",
+  "mesh_5: нет UV",
+  "mesh_6: нет UV",
+  "mesh_14: нет UV",
+  "mesh_15: нет UV",
+  "mesh_16: нет UV",
+  "mesh_17: нет UV",
+  "mesh_18: нет UV",
+  "mesh_19: нет UV",
+  "mesh_13: нет UV"
+ ]
+}

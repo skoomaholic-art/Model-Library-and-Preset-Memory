@@ -1,0 +1,67 @@
+{
+ "id": "nature.sunflower-field",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:50.357811",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 950,
+  "vertices": 2850,
+  "slots": [
+   "sunflower-field.cards",
+   "sunflower-field.stem"
+  ],
+  "size": {
+   "x": 0.831,
+   "y": 1,
+   "z": 0.875
+  },
+  "box": {
+   "min": [
+    -0.388,
+    -0.03,
+    -0.445
+   ],
+   "max": [
+    0.443,
+    0.97,
+    0.43
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.831,
+    "y": 1,
+    "z": 0.875
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "2ffc51ad",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.sunflower-field/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.03)"
+ ],
+ "warnings": []
+}

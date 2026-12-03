@@ -1,0 +1,71 @@
+{
+ "id": "animals.horse-rig",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:29.661626",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 33,
+  "materials": 8,
+  "triangles": 7498,
+  "vertices": 20220,
+  "slots": [
+   "horse.blanket",
+   "horse.coat",
+   "horse.eye",
+   "horse.hoof",
+   "horse.mane",
+   "horse.metal",
+   "horse.saddle",
+   "horse.tree"
+  ],
+  "size": {
+   "x": 1.037,
+   "y": 2.192,
+   "z": 2.828
+  },
+  "box": {
+   "min": [
+    -0.519,
+    -0.006,
+    -1.243
+   ],
+   "max": [
+    0.519,
+    2.185,
+    1.585
+   ]
+  },
+  "drawCallsEstimate": 33
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.037,
+    "y": 2.192,
+    "z": 2.828
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5e10a3b2",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.horse-rig/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

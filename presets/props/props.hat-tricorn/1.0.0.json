@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "props.hat-tricorn",
+  "version": "1.0.0",
+  "title": "Шляпа-треуголка",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.hat-tricorn/1.0.0.glb",
+    "sha1": "6dacfdcecbbc3aeee4dad23acf92781e9ef07135"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 185,
+    "meshes": 3,
+    "size": {
+      "x": 1.143,
+      "y": 0.34,
+      "z": 1.125
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "32bbd0f0"
+  },
+  "preview": "previews/props.hat-tricorn/1.0.0.jpg",
+  "report": "reports/props.hat-tricorn/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

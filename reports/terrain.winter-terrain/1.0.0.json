@@ -1,0 +1,64 @@
+{
+ "id": "terrain.winter-terrain",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:52.705931",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 169,
+  "materials": 1,
+  "triangles": 179400,
+  "vertices": 96889,
+  "slots": [],
+  "size": {
+   "x": 470,
+   "y": 1095.093,
+   "z": 470
+  },
+  "box": {
+   "min": [
+    -235,
+    -36.669,
+    -235
+   ],
+   "max": [
+    235,
+    1058.423,
+    235
+   ]
+  },
+  "drawCallsEstimate": 169
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 470,
+    "y": 1095.093,
+    "z": 470
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a7d0c681",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/terrain.winter-terrain/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-36.669)"
+ ],
+ "warnings": []
+}

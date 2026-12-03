@@ -1,0 +1,84 @@
+{
+ "id": "space.pod-in-cage",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:54.603050",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 9,
+  "materials": 9,
+  "triangles": 5864,
+  "vertices": 17592,
+  "slots": [
+   "cage.plug",
+   "cage.rib",
+   "cage.root",
+   "pod.bubble",
+   "pod.fitting",
+   "pod.glass",
+   "pod.glow",
+   "pod.sleeper",
+   "pod.tube"
+  ],
+  "size": {
+   "x": 2.166,
+   "y": 2.127,
+   "z": 2.071
+  },
+  "box": {
+   "min": [
+    -1.041,
+    -0.193,
+    -1.04
+   ],
+   "max": [
+    1.125,
+    1.934,
+    1.031
+   ]
+  },
+  "drawCallsEstimate": 9
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.166,
+    "y": 2.127,
+    "z": 2.071
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8e102aa0",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/space.pod-in-cage/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.193)"
+ ],
+ "warnings": [
+  "cagecagerib: нет UV",
+  "cagecageroot: нет UV",
+  "cagecageplug: нет UV",
+  "podpodglow: нет UV",
+  "podpodsleeper: нет UV",
+  "podpodfitting: нет UV",
+  "podpodtube: нет UV",
+  "podpodglass: нет UV",
+  "podpodbubble: нет UV"
+ ]
+}

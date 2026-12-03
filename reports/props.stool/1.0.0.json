@@ -1,0 +1,62 @@
+{
+ "id": "props.stool",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:31.206110",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 1,
+  "triangles": 100,
+  "vertices": 166,
+  "slots": [],
+  "size": {
+   "x": 0.323,
+   "y": 0.477,
+   "z": 0.34
+  },
+  "box": {
+   "min": [
+    -0.162,
+    -0.002,
+    -0.17
+   ],
+   "max": [
+    0.162,
+    0.475,
+    0.17
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.323,
+    "y": 0.477,
+    "z": 0.34
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b7797291",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.stool/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

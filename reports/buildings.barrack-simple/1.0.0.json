@@ -1,0 +1,62 @@
+{
+ "id": "buildings.barrack-simple",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:26.524481",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 15,
+  "materials": 15,
+  "triangles": 160,
+  "vertices": 346,
+  "slots": [],
+  "size": {
+   "x": 18.9,
+   "y": 3.752,
+   "z": 8.1
+  },
+  "box": {
+   "min": [
+    -9.45,
+    -0.005,
+    -4.05
+   ],
+   "max": [
+    9.45,
+    3.747,
+    4.05
+   ]
+  },
+  "drawCallsEstimate": 15
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 18.9,
+    "y": 3.752,
+    "z": 8.1
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "2d5e63d4",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.barrack-simple/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

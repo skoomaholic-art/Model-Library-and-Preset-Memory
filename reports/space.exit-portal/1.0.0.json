@@ -1,0 +1,76 @@
+{
+ "id": "space.exit-portal",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:03.705050",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 152,
+  "vertices": 456,
+  "slots": [
+   "exit.base",
+   "exit.body",
+   "exit.cable",
+   "exit.cap",
+   "exit.light",
+   "exit.screen"
+  ],
+  "size": {
+   "x": 1.6,
+   "y": 3.97,
+   "z": 1.6
+  },
+  "box": {
+   "min": [
+    -0.8,
+    -0.0,
+    -0.8
+   ],
+   "max": [
+    0.8,
+    3.97,
+    0.8
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.6,
+    "y": 3.97,
+    "z": 1.6
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5fb67cb9",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/space.exit-portal/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "exitexitbase: нет UV",
+  "exitexitbody: нет UV",
+  "exitexitscreen: нет UV",
+  "exitexitcap: нет UV",
+  "exitexitcable: нет UV",
+  "exitexitlight: нет UV"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.mg42",
+  "version": "1.0.0",
+  "title": "Единый пулемёт MG 42 на сошках с лентой",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.mg42/1.0.0.glb",
+    "sha1": "1eb7c868906488a73d36f670d26e6018e1ba98e1"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons"
+  ],
+  "measured": {
+    "triangles": 1300,
+    "meshes": 4,
+    "size": {
+      "x": 0.37,
+      "y": 0.386,
+      "z": 1.227
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "mg42.bakelite"
+    },
+    {
+      "slot": "mg42.brass"
+    },
+    {
+      "slot": "mg42.holes"
+    },
+    {
+      "slot": "mg42.steel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e9744a1b"
+  },
+  "preview": "previews/weapons.mg42/1.0.0.jpg",
+  "report": "reports/weapons.mg42/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "vehicles.sherman",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:58.107819",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 10072,
+  "vertices": 30216,
+  "slots": [
+   "sherman.dark",
+   "sherman.decal",
+   "sherman.gear",
+   "sherman.hull",
+   "sherman.rubber",
+   "sherman.tracks"
+  ],
+  "size": {
+   "x": 2.66,
+   "y": 2.705,
+   "z": 6.57
+  },
+  "box": {
+   "min": [
+    -1.33,
+    -0.015,
+    -3.13
+   ],
+   "max": [
+    1.33,
+    2.69,
+    3.44
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.66,
+    "y": 2.705,
+    "z": 6.57
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "784a473e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sherman/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

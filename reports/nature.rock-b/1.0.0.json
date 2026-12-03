@@ -1,0 +1,64 @@
+{
+ "id": "nature.rock-b",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:48.744231",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 180,
+  "vertices": 540,
+  "slots": [
+   "rock-b.stone"
+  ],
+  "size": {
+   "x": 1.778,
+   "y": 0.334,
+   "z": 1.158
+  },
+  "box": {
+   "min": [
+    -0.867,
+    -0.016,
+    -0.581
+   ],
+   "max": [
+    0.911,
+    0.317,
+    0.577
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.778,
+    "y": 0.334,
+    "z": 1.158
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e74ec5b1",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.rock-b/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

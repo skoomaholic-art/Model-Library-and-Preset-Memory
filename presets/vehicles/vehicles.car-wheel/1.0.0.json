@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.car-wheel",
+  "version": "1.0.0",
+  "title": "Колесо автомобиля",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.car-wheel/1.0.0.glb",
+    "sha1": "3d99cac811a81ba68b8e76bcfa9e628b3ad3cf48"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 860,
+    "meshes": 1,
+    "size": {
+      "x": 0.2,
+      "y": 0.68,
+      "z": 0.676
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "38389ead"
+  },
+  "preview": "previews/vehicles.car-wheel/1.0.0.jpg",
+  "report": "reports/vehicles.car-wheel/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

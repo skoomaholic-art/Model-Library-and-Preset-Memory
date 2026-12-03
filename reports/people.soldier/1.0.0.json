@@ -1,0 +1,85 @@
+{
+ "id": "people.soldier",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:34.374092",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 19,
+  "materials": 9,
+  "triangles": 3142,
+  "vertices": 2397,
+  "slots": [
+   "person.boots",
+   "person.coat-civil",
+   "person.eye",
+   "person.fur",
+   "person.hair",
+   "person.mouth",
+   "person.skin",
+   "person.trousers"
+  ],
+  "size": {
+   "x": 0.75,
+   "y": 1.809,
+   "z": 0.75
+  },
+  "box": {
+   "min": [
+    -0.375,
+    0,
+    -0.375
+   ],
+   "max": [
+    0.375,
+    1.809,
+    0.375
+   ]
+  },
+  "drawCallsEstimate": 19
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.75,
+    "y": 1.809,
+    "z": 0.75
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "293660ea",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.soldier/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_1: вырожденных граней 22 из 208",
+  "mesh_0: вырожденных граней 14 из 84",
+  "mesh_3: вырожденных граней 22 из 208",
+  "mesh_2: вырожденных граней 14 из 84",
+  "mesh_8: вырожденных граней 12 из 96",
+  "mesh_7: вырожденных граней 16 из 84",
+  "mesh_6: вырожденных граней 14 из 98",
+  "mesh_5: вырожденных граней 14 из 84",
+  "mesh_12: вырожденных граней 12 из 96",
+  "mesh_11: вырожденных граней 16 из 84",
+  "mesh_10: вырожденных граней 14 из 98",
+  "mesh_9: вырожденных граней 14 из 84",
+  "mesh_14: вырожденных граней 16 из 288"
+ ]
+}

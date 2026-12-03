@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.birch-winter",
+  "version": "1.0.0",
+  "title": "Берёза зимой",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.birch-winter/1.0.0.glb",
+    "sha1": "9079524f27c34a021ae472feae100e0de73ec786"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 276,
+    "meshes": 1,
+    "size": {
+      "x": 1.709,
+      "y": 4.585,
+      "z": 1.091
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "2e996894"
+  },
+  "preview": "previews/nature.birch-winter/1.0.0.jpg",
+  "report": "reports/nature.birch-winter/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.station",
+  "version": "1.0.0",
+  "title": "Полустанок-разъезд в степи",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.station/1.0.0.glb",
+    "sha1": "3837c73d0a6109f9be1fb6ac1ae855663a1a0522"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 2766,
+    "meshes": 9,
+    "size": {
+      "x": 5.4,
+      "y": 3.635,
+      "z": 4.05
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "station.ao"
+    },
+    {
+      "slot": "station.brick"
+    },
+    {
+      "slot": "station.glass"
+    },
+    {
+      "slot": "station.iron"
+    },
+    {
+      "slot": "station.joinery"
+    },
+    {
+      "slot": "station.roof"
+    },
+    {
+      "slot": "station.sign"
+    },
+    {
+      "slot": "station.trim"
+    },
+    {
+      "slot": "station.wall"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "43bfa5d0"
+  },
+  "preview": "previews/buildings.station/1.0.0.jpg",
+  "report": "reports/buildings.station/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

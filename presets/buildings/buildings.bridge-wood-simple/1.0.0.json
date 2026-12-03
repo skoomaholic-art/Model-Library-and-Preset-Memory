@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.bridge-wood-simple",
+  "version": "1.0.0",
+  "title": "Мост деревянный (упрощённый)",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.bridge-wood-simple/1.0.0.glb",
+    "sha1": "89bc5835880c28b4e6903fd44ec513bd1c22e081"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 976,
+    "meshes": 4,
+    "size": {
+      "x": 20.312,
+      "y": 4,
+      "z": 4.02
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c6c25f2a"
+  },
+  "preview": "previews/buildings.bridge-wood-simple/1.0.0.jpg",
+  "report": "reports/buildings.bridge-wood-simple/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

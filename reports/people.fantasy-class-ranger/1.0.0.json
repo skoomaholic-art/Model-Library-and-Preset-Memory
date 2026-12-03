@@ -1,0 +1,77 @@
+{
+ "id": "people.fantasy-class-ranger",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:36.339208",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 30,
+  "materials": 14,
+  "triangles": 3300,
+  "vertices": 9900,
+  "slots": [
+   "dnd.fig.cloth.cloak",
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.feather",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold",
+   "dnd.fig.string",
+   "dnd.fig.wood.haft"
+  ],
+  "size": {
+   "x": 0.693,
+   "y": 1.761,
+   "z": 0.477
+  },
+  "box": {
+   "min": [
+    -0.296,
+    -0.0,
+    -0.32
+   ],
+   "max": [
+    0.397,
+    1.761,
+    0.157
+   ]
+  },
+  "drawCallsEstimate": 30
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.693,
+    "y": 1.761,
+    "z": 0.477
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8563ab91",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-ranger/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

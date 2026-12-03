@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.barrack-wood",
+  "version": "1.0.0",
+  "title": "Дощатый барак шталага",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.barrack-wood/1.0.0.glb",
+    "sha1": "de162d890f27f0f1421aae7a536ea1c703027b1c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 2654,
+    "meshes": 7,
+    "size": {
+      "x": 18.9,
+      "y": 3.75,
+      "z": 8.1
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "barrack-wood.ao"
+    },
+    {
+      "slot": "barrack-wood.battens"
+    },
+    {
+      "slot": "barrack-wood.boards"
+    },
+    {
+      "slot": "barrack-wood.brick"
+    },
+    {
+      "slot": "barrack-wood.concrete"
+    },
+    {
+      "slot": "barrack-wood.glass"
+    },
+    {
+      "slot": "barrack-wood.roof"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "175a8fa8"
+  },
+  "preview": "previews/buildings.barrack-wood/1.0.0.jpg",
+  "report": "reports/buildings.barrack-wood/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

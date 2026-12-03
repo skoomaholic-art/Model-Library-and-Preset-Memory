@@ -1,0 +1,62 @@
+{
+ "id": "buildings.fence-wood-simple",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:33.538220",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 168,
+  "vertices": 504,
+  "slots": [],
+  "size": {
+   "x": 6.177,
+   "y": 1.204,
+   "z": 0.18
+  },
+  "box": {
+   "min": [
+    -3.078,
+    -0.002,
+    -0.09
+   ],
+   "max": [
+    3.099,
+    1.202,
+    0.09
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 6.177,
+    "y": 1.204,
+    "z": 0.18
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "29d7f31f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.fence-wood-simple/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

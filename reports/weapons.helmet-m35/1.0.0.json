@@ -1,0 +1,66 @@
+{
+ "id": "weapons.helmet-m35",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:56.722318",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1888,
+  "vertices": 3685,
+  "slots": [
+   "helmet-m35.inner",
+   "helmet-m35.liner",
+   "helmet-m35.shell"
+  ],
+  "size": {
+   "x": 0.282,
+   "y": 0.192,
+   "z": 0.299
+  },
+  "box": {
+   "min": [
+    -0.141,
+    0,
+    -0.149
+   ],
+   "max": [
+    0.141,
+    0.192,
+    0.149
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.282,
+    "y": 0.192,
+    "z": 0.299
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b0457ccf",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.helmet-m35/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

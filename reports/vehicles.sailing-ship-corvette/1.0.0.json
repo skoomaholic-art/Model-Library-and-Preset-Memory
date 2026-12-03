@@ -1,0 +1,88 @@
+{
+ "id": "vehicles.sailing-ship-corvette",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:18.637460",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 95,
+  "materials": 16,
+  "triangles": 30161,
+  "vertices": 67003,
+  "slots": [],
+  "size": {
+   "x": 9.611,
+   "y": 20.483,
+   "z": 31.458
+  },
+  "box": {
+   "min": [
+    -4.805,
+    -2.483,
+    -12.685
+   ],
+   "max": [
+    4.805,
+    18,
+    18.773
+   ]
+  },
+  "drawCallsEstimate": 95
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 9.611,
+    "y": 20.483,
+    "z": 31.458
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "11765630",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-corvette/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-2.483)"
+ ],
+ "warnings": [
+  "mesh_8_instance_0: нет UV",
+  "mesh_8_instance_1: нет UV",
+  "mesh_8_instance_2: нет UV",
+  "mesh_8_instance_3: нет UV",
+  "mesh_8_instance_4: нет UV",
+  "mesh_8_instance_5: нет UV",
+  "mesh_8_instance_6: нет UV",
+  "mesh_8_instance_7: нет UV",
+  "mesh_8_instance_8: нет UV",
+  "mesh_8_instance_9: нет UV",
+  "mesh_9_instance_0: нет UV",
+  "mesh_9_instance_1: нет UV",
+  "mesh_9_instance_2: нет UV",
+  "mesh_9_instance_3: нет UV",
+  "mesh_9_instance_4: нет UV",
+  "mesh_9_instance_5: нет UV",
+  "mesh_9_instance_6: нет UV",
+  "mesh_9_instance_7: нет UV",
+  "mesh_9_instance_8: нет UV",
+  "mesh_9_instance_9: нет UV",
+  "mesh_10: нет UV",
+  "mesh_57: нет UV",
+  "mesh_58: нет UV"
+ ]
+}

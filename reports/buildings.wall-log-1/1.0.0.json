@@ -1,0 +1,62 @@
+{
+ "id": "buildings.wall-log-1",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:42.453916",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 144,
+  "vertices": 242,
+  "slots": [],
+  "size": {
+   "x": 2.708,
+   "y": 1.25,
+   "z": 0.323
+  },
+  "box": {
+   "min": [
+    -1.354,
+    -0.005,
+    -0.153
+   ],
+   "max": [
+    1.354,
+    1.245,
+    0.17
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.708,
+    "y": 1.25,
+    "z": 0.323
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "db362c7b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.wall-log-1/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

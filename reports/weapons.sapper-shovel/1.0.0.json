@@ -1,0 +1,67 @@
+{
+ "id": "weapons.sapper-shovel",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:55.255048",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 284,
+  "vertices": 852,
+  "slots": [
+   "sapper-shovel.blade",
+   "sapper-shovel.handle"
+  ],
+  "size": {
+   "x": 0.152,
+   "y": 0.501,
+   "z": 0.044
+  },
+  "box": {
+   "min": [
+    -0.076,
+    0,
+    -0.022
+   ],
+   "max": [
+    0.076,
+    0.501,
+    0.022
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.152,
+    "y": 0.501,
+    "z": 0.044
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "6ee1e756",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.sapper-shovel/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_1: вырожденных граней 20 из 120"
+ ]
+}

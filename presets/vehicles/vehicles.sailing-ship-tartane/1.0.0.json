@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-tartane",
+  "version": "1.0.0",
+  "title": "Парусный корабль: тартана",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-tartane/1.0.0.glb",
+    "sha1": "987cf99180ee3a72e6f020e2e11df1968c95ebb5"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 14031,
+    "meshes": 38,
+    "size": {
+      "x": 4.27,
+      "y": 16.326,
+      "z": 16.207
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6cb6aaf6"
+  },
+  "preview": "previews/vehicles.sailing-ship-tartane/1.0.0.jpg",
+  "report": "reports/vehicles.sailing-ship-tartane/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

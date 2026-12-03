@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "props.telephone-field",
+  "version": "1.0.0",
+  "title": "Полевой телефон УНА в деревянном футляре",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.telephone-field/1.0.0.glb",
+    "sha1": "7abc0da42440477d3aaa94d05333636f583c359e"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 876,
+    "meshes": 4,
+    "size": {
+      "x": 0.362,
+      "y": 0.325,
+      "z": 0.145
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "telephone-field.bakelite"
+    },
+    {
+      "slot": "telephone-field.case"
+    },
+    {
+      "slot": "telephone-field.metal"
+    },
+    {
+      "slot": "telephone-field.strap"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "635beda8"
+  },
+  "preview": "previews/props.telephone-field/1.0.0.jpg",
+  "report": "reports/props.telephone-field/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

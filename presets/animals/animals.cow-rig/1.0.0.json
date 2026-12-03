@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.cow-rig",
+  "version": "1.0.0",
+  "title": "Корова со скелетом",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.cow-rig/1.0.0.glb",
+    "sha1": "ac9d27d0d4481e65865625c8046e92c14efb0dff"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals"
+  ],
+  "measured": {
+    "triangles": 2650,
+    "meshes": 19,
+    "size": {
+      "x": 2.013,
+      "y": 1.31,
+      "z": 0.66
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "cow.coat"
+    },
+    {
+      "slot": "cow.dark"
+    },
+    {
+      "slot": "cow.horn"
+    },
+    {
+      "slot": "cow.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "13918c66"
+  },
+  "preview": "previews/animals.cow-rig/1.0.0.jpg",
+  "report": "reports/animals.cow-rig/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

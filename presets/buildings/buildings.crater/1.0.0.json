@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.crater",
+  "version": "1.0.0",
+  "title": "Воронка от снаряда ø4 м",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.crater/1.0.0.glb",
+    "sha1": "f53a6a51940eb22d00cfd7daf3a633684674b000"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 2820,
+    "meshes": 5,
+    "size": {
+      "x": 5.991,
+      "y": 1.67,
+      "z": 5.967
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "crater.clods"
+    },
+    {
+      "slot": "crater.earth"
+    },
+    {
+      "slot": "crater.iron"
+    },
+    {
+      "slot": "crater.scorched"
+    },
+    {
+      "slot": "crater.turf"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a9aefff0"
+  },
+  "preview": "previews/buildings.crater/1.0.0.jpg",
+  "report": "reports/buildings.crater/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

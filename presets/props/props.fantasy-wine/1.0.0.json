@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "props.fantasy-wine",
+  "version": "1.0.0",
+  "title": "Ящик вина (фэнтези)",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.fantasy-wine/1.0.0.glb",
+    "sha1": "dc184342ec2f1339b7605d2ca26844913c6140d3"
+  },
+  "style": "stylized",
+  "tags": [
+    "props",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 696,
+    "meshes": 35,
+    "size": {
+      "x": 0.92,
+      "y": 1.01,
+      "z": 0.966
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.bottle.glass"
+    },
+    {
+      "slot": "dnd.crate.wood"
+    },
+    {
+      "slot": "dnd.furniture.wood"
+    },
+    {
+      "slot": "dnd.seal.wax"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "4ef69085"
+  },
+  "preview": "previews/props.fantasy-wine/1.0.0.jpg",
+  "report": "reports/props.fantasy-wine/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

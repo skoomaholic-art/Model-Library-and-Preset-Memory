@@ -1,0 +1,67 @@
+{
+ "id": "nature.tree-dead",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:46.724545",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 837,
+  "vertices": 2511,
+  "slots": [
+   "tree-dead.bark",
+   "tree-dead.wood"
+  ],
+  "size": {
+   "x": 3.956,
+   "y": 7.031,
+   "z": 3.639
+  },
+  "box": {
+   "min": [
+    -1.223,
+    -0.076,
+    -1.065
+   ],
+   "max": [
+    2.733,
+    6.955,
+    2.574
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 3.956,
+    "y": 7.031,
+    "z": 3.639
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "081607f7",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.tree-dead/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.076)"
+ ],
+ "warnings": []
+}

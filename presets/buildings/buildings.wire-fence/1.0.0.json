@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.wire-fence",
+  "version": "1.0.0",
+  "title": "Лагерная колючая проволока на столбах",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.wire-fence/1.0.0.glb",
+    "sha1": "07970bb4e76d9d96b4f52677d74f8f4bdd8c7fb7"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 1064,
+    "meshes": 2,
+    "size": {
+      "x": 3.088,
+      "y": 1.903,
+      "z": 0.157
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "wire-fence.post"
+    },
+    {
+      "slot": "wire-fence.wire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3a4241f8"
+  },
+  "preview": "previews/buildings.wire-fence/1.0.0.jpg",
+  "report": "reports/buildings.wire-fence/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.watchtower",
+  "version": "1.0.0",
+  "title": "Сторожевая вышка лагеря",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.watchtower/1.0.0.glb",
+    "sha1": "0d8460f96d071df34adb36a818e3a3b799b14a60"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 1440,
+    "meshes": 7,
+    "size": {
+      "x": 5.1,
+      "y": 7.675,
+      "z": 5.1
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "watchtower.boards"
+    },
+    {
+      "slot": "watchtower.bounds"
+    },
+    {
+      "slot": "watchtower.footing"
+    },
+    {
+      "slot": "watchtower.iron"
+    },
+    {
+      "slot": "watchtower.lens"
+    },
+    {
+      "slot": "watchtower.roof"
+    },
+    {
+      "slot": "watchtower.timber"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "84530a10"
+  },
+  "preview": "previews/buildings.watchtower/1.0.0.jpg",
+  "report": "reports/buildings.watchtower/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

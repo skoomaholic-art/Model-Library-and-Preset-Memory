@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.platform",
+  "version": "1.0.0",
+  "title": "Платформа",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.platform/1.0.0.glb",
+    "sha1": "29d16d6145a420a5bbf693610e6e7a4a68092420"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 112,
+    "meshes": 1,
+    "size": {
+      "x": 3.008,
+      "y": 0.403,
+      "z": 3.008
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6fdecf4c"
+  },
+  "preview": "previews/buildings.platform/1.0.0.jpg",
+  "report": "reports/buildings.platform/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

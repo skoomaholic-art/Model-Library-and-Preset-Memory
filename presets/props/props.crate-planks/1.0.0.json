@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.crate-planks",
+  "version": "1.0.0",
+  "title": "Ящик дощатый",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.crate-planks/1.0.0.glb",
+    "sha1": "218ba7c10bde2e6f62d26e747d5d4877805d9742"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 948,
+    "meshes": 1,
+    "size": {
+      "x": 0.82,
+      "y": 0.812,
+      "z": 0.82
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "car.trim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "48e69084"
+  },
+  "preview": "previews/props.crate-planks/1.0.0.jpg",
+  "report": "reports/props.crate-planks/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

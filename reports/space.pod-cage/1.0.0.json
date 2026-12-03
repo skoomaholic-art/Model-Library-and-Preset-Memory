@@ -1,0 +1,72 @@
+{
+ "id": "space.pod-cage",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:54.170300",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1996,
+  "vertices": 5988,
+  "slots": [
+   "cage.plug",
+   "cage.rib",
+   "cage.root"
+  ],
+  "size": {
+   "x": 2.166,
+   "y": 2.127,
+   "z": 2.071
+  },
+  "box": {
+   "min": [
+    -1.041,
+    -0.193,
+    -1.04
+   ],
+   "max": [
+    1.125,
+    1.934,
+    1.031
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.166,
+    "y": 2.127,
+    "z": 2.071
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "0ec82898",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/space.pod-cage/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.193)"
+ ],
+ "warnings": [
+  "cagecagerib: нет UV",
+  "cagecageroot: нет UV",
+  "cagecageplug: нет UV"
+ ]
+}

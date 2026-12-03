@@ -1,0 +1,65 @@
+{
+ "id": "props.fantasy-hatch",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:27.034171",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 2,
+  "triangles": 192,
+  "vertices": 187,
+  "slots": [
+   "dnd.furniture.wood",
+   "dnd.hoop.iron"
+  ],
+  "size": {
+   "x": 0.94,
+   "y": 0.063,
+   "z": 0.95
+  },
+  "box": {
+   "min": [
+    -0.47,
+    0.01,
+    -0.475
+   ],
+   "max": [
+    0.47,
+    0.073,
+    0.475
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.94,
+    "y": 0.063,
+    "z": 0.95
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "65513514",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fantasy-hatch/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

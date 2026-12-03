@@ -1,0 +1,68 @@
+{
+ "id": "nature.tree-birch",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:44.774027",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 3094,
+  "vertices": 9282,
+  "slots": [
+   "tree-birch.bark",
+   "tree-birch.clump",
+   "tree-birch.leaves"
+  ],
+  "size": {
+   "x": 7.405,
+   "y": 12.931,
+   "z": 6.495
+  },
+  "box": {
+   "min": [
+    -3.03,
+    -0.026,
+    -3.131
+   ],
+   "max": [
+    4.374,
+    12.905,
+    3.364
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 7.405,
+    "y": 12.931,
+    "z": 6.495
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e22501d6",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.tree-birch/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.026)"
+ ],
+ "warnings": []
+}

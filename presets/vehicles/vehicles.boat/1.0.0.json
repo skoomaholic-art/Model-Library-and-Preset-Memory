@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.boat",
+  "version": "1.0.0",
+  "title": "Деревянная плоскодонка с вёслами",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.boat/1.0.0.glb",
+    "sha1": "b243b6ae225665e135688c311dc3da1925cba172"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 2308,
+    "meshes": 6,
+    "size": {
+      "x": 2.884,
+      "y": 0.916,
+      "z": 4.649
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "boat.frames"
+    },
+    {
+      "slot": "boat.hull"
+    },
+    {
+      "slot": "boat.iron"
+    },
+    {
+      "slot": "boat.oars"
+    },
+    {
+      "slot": "boat.rope"
+    },
+    {
+      "slot": "boat.tar"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "aea404de"
+  },
+  "preview": "previews/vehicles.boat/1.0.0.jpg",
+  "report": "reports/vehicles.boat/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-indiaman",
+  "version": "1.0.0",
+  "title": "Парусный корабль: ост-индский корабль",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-indiaman/1.0.0.glb",
+    "sha1": "cd86a026a66277c3582869b5770c9ec62e6cb82a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 43261,
+    "meshes": 123,
+    "size": {
+      "x": 13.613,
+      "y": 26.976,
+      "z": 38.945
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3930b412"
+  },
+  "preview": "previews/vehicles.sailing-ship-indiaman/1.0.0.jpg",
+  "report": "reports/vehicles.sailing-ship-indiaman/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

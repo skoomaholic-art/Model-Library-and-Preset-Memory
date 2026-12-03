@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "props.propaganda-leaflet",
+  "version": "1.0.0",
+  "title": "Немецкая листовка-пропуск",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.propaganda-leaflet/1.0.0.glb",
+    "sha1": "30eebbf66b5d3f6e9e465bb632ff2a2327d8adad"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 768,
+    "meshes": 2,
+    "size": {
+      "x": 0.15,
+      "y": 0.024,
+      "z": 0.105
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "propaganda-leaflet.back"
+    },
+    {
+      "slot": "propaganda-leaflet.front"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "f600980b"
+  },
+  "preview": "previews/props.propaganda-leaflet/1.0.0.jpg",
+  "report": "reports/props.propaganda-leaflet/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

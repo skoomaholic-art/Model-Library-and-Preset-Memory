@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.adobe-house",
+  "version": "1.0.0",
+  "title": "Саманный дом",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.adobe-house/1.0.0.glb",
+    "sha1": "2428fc1d74daf85131a788b89d3cac74d906d2ae"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 4026,
+    "meshes": 8,
+    "size": {
+      "x": 8.1,
+      "y": 3.414,
+      "z": 5.94
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "adobe-house.ao"
+    },
+    {
+      "slot": "adobe-house.door"
+    },
+    {
+      "slot": "adobe-house.glass"
+    },
+    {
+      "slot": "adobe-house.plinth"
+    },
+    {
+      "slot": "adobe-house.reed"
+    },
+    {
+      "slot": "adobe-house.roof"
+    },
+    {
+      "slot": "adobe-house.wall"
+    },
+    {
+      "slot": "adobe-house.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "75f1a1c8"
+  },
+  "preview": "previews/buildings.adobe-house/1.0.0.jpg",
+  "report": "reports/buildings.adobe-house/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

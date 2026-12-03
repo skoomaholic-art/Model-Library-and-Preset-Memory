@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "props.pantry",
+  "version": "1.0.0",
+  "title": "Кладовка-шкаф",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.pantry/1.0.0.glb",
+    "sha1": "7576c1501a69ba2dbe05845b0b15636c9d3f8a78"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 156,
+    "meshes": 13,
+    "size": {
+      "x": 1.3,
+      "y": 1.7,
+      "z": 0.505
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "4f443ea4"
+  },
+  "preview": "previews/props.pantry/1.0.0.jpg",
+  "report": "reports/props.pantry/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

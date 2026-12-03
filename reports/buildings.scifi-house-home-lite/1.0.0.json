@@ -1,0 +1,72 @@
+{
+ "id": "buildings.scifi-house-home-lite",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:01.769235",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 1188,
+  "vertices": 3564,
+  "slots": [
+   "house.roof",
+   "house.wall.home.lite",
+   "house.window",
+   "house.window.lit"
+  ],
+  "size": {
+   "x": 1.04,
+   "y": 1.035,
+   "z": 1.04
+  },
+  "box": {
+   "min": [
+    -0.52,
+    0,
+    -0.52
+   ],
+   "max": [
+    0.52,
+    1.035,
+    0.52
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.04,
+    "y": 1.035,
+    "z": 1.04
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "1996902b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.scifi-house-home-lite/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "househomelitehousewallhomelite: нет UV",
+  "househomelitehousewindowlit: нет UV",
+  "househomelitehousewindow: нет UV",
+  "househomelitehouseroof: нет UV"
+ ]
+}

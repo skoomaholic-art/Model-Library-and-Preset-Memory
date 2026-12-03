@@ -1,0 +1,62 @@
+{
+ "id": "animals.hare",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:38.410795",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 10,
+  "materials": 3,
+  "triangles": 120,
+  "vertices": 240,
+  "slots": [],
+  "size": {
+   "x": 0.22,
+   "y": 0.603,
+   "z": 0.682
+  },
+  "box": {
+   "min": [
+    -0.11,
+    0,
+    -0.225
+   ],
+   "max": [
+    0.11,
+    0.603,
+    0.457
+   ]
+  },
+  "drawCallsEstimate": 10
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.22,
+    "y": 0.603,
+    "z": 0.682
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "1667e981",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.hare/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

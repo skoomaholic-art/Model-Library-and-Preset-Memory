@@ -1,0 +1,65 @@
+{
+ "id": "props.fantasy-crate",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:23.624144",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 33,
+  "materials": 2,
+  "triangles": 396,
+  "vertices": 792,
+  "slots": [
+   "dnd.crate.wood",
+   "dnd.furniture.wood"
+  ],
+  "size": {
+   "x": 0.92,
+   "y": 0.9,
+   "z": 0.92
+  },
+  "box": {
+   "min": [
+    -0.46,
+    -0.0,
+    -0.46
+   ],
+   "max": [
+    0.46,
+    0.9,
+    0.46
+   ]
+  },
+  "drawCallsEstimate": 33
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.92,
+    "y": 0.9,
+    "z": 0.92
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "bd6e2f16",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fantasy-crate/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

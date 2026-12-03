@@ -1,0 +1,65 @@
+{
+ "id": "props.mine-tm",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:10.921941",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 840,
+  "vertices": 2520,
+  "slots": [
+   "mine-tm.body",
+   "mine-tm.fuze"
+  ],
+  "size": {
+   "x": 0.261,
+   "y": 0.13,
+   "z": 0.256
+  },
+  "box": {
+   "min": [
+    -0.131,
+    0,
+    -0.128
+   ],
+   "max": [
+    0.131,
+    0.13,
+    0.128
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.261,
+    "y": 0.13,
+    "z": 0.256
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "03fe7415",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.mine-tm/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

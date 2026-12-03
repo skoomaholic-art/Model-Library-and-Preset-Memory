@@ -1,0 +1,62 @@
+{
+ "id": "props.fridge",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:40.604048",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 24,
+  "vertices": 48,
+  "slots": [],
+  "size": {
+   "x": 0.7,
+   "y": 1.5,
+   "z": 0.69
+  },
+  "box": {
+   "min": [
+    -0.35,
+    0,
+    -0.325
+   ],
+   "max": [
+    0.35,
+    1.5,
+    0.365
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.7,
+    "y": 1.5,
+    "z": 0.69
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3772ddcf",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.fridge/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

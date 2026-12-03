@@ -1,0 +1,66 @@
+{
+ "id": "weapons.f1",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:54.871167",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1072,
+  "vertices": 3216,
+  "slots": [
+   "f1.body",
+   "f1.fuze",
+   "f1.ring"
+  ],
+  "size": {
+   "x": 0.055,
+   "y": 0.12,
+   "z": 0.057
+  },
+  "box": {
+   "min": [
+    -0.027,
+    0,
+    -0.029
+   ],
+   "max": [
+    0.027,
+    0.12,
+    0.029
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.055,
+    "y": 0.12,
+    "z": 0.057
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3437e34f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.f1/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

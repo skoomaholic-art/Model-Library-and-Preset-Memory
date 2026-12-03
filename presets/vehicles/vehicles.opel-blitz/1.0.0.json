@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.opel-blitz",
+  "version": "1.0.0",
+  "title": "Opel Blitz 3",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.opel-blitz/1.0.0.glb",
+    "sha1": "0d221f01a0e5fb0635f68994c82a932eedb90717"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 5388,
+    "meshes": 6,
+    "size": {
+      "x": 2.305,
+      "y": 2.85,
+      "z": 5.99
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "opel-blitz.body"
+    },
+    {
+      "slot": "opel-blitz.chassis"
+    },
+    {
+      "slot": "opel-blitz.glass"
+    },
+    {
+      "slot": "opel-blitz.tarp"
+    },
+    {
+      "slot": "opel-blitz.tire"
+    },
+    {
+      "slot": "opel-blitz.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "8c509665"
+  },
+  "preview": "previews/vehicles.opel-blitz/1.0.0.jpg",
+  "report": "reports/vehicles.opel-blitz/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

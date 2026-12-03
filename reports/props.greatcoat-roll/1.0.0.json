@@ -1,0 +1,66 @@
+{
+ "id": "props.greatcoat-roll",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:20.657009",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1704,
+  "vertices": 5112,
+  "slots": [
+   "greatcoat-roll.end",
+   "greatcoat-roll.strap",
+   "greatcoat-roll.wool"
+  ],
+  "size": {
+   "x": 0.795,
+   "y": 0.104,
+   "z": 0.723
+  },
+  "box": {
+   "min": [
+    -0.397,
+    0,
+    -0.361
+   ],
+   "max": [
+    0.397,
+    0.104,
+    0.361
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.795,
+    "y": 0.104,
+    "z": 0.723
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b505c2cb",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.greatcoat-roll/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

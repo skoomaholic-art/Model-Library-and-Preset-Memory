@@ -1,0 +1,64 @@
+{
+ "id": "props.war-litter",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:33.172372",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 14,
+  "materials": 6,
+  "triangles": 644,
+  "vertices": 662,
+  "slots": [],
+  "size": {
+   "x": 18.671,
+   "y": 0.278,
+   "z": 3.303
+  },
+  "box": {
+   "min": [
+    -9.957,
+    -0.058,
+    -1.576
+   ],
+   "max": [
+    8.714,
+    0.22,
+    1.727
+   ]
+  },
+  "drawCallsEstimate": 14
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 18.671,
+    "y": 0.278,
+    "z": 3.303
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "51df73e0",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.war-litter/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.058)"
+ ],
+ "warnings": []
+}

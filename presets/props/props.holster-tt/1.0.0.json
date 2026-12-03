@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "props.holster-tt",
+  "version": "1.0.0",
+  "title": "Кобура кожаная к ТТ",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.holster-tt/1.0.0.glb",
+    "sha1": "b1f6e314b987831d9639627a06bc42af5ed9ba9c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1648,
+    "meshes": 4,
+    "size": {
+      "x": 0.175,
+      "y": 0.237,
+      "z": 0.052
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "holster-tt.edge"
+    },
+    {
+      "slot": "holster-tt.flap"
+    },
+    {
+      "slot": "holster-tt.leather"
+    },
+    {
+      "slot": "holster-tt.stud"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "949fbc34"
+  },
+  "preview": "previews/props.holster-tt/1.0.0.jpg",
+  "report": "reports/props.holster-tt/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

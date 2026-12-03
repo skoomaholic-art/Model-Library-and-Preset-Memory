@@ -1,0 +1,80 @@
+{
+ "id": "vehicles.sailing-ship-brigantine",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:14.025416",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 63,
+  "materials": 15,
+  "triangles": 21057,
+  "vertices": 49248,
+  "slots": [],
+  "size": {
+   "x": 7.424,
+   "y": 18.265,
+   "z": 22.845
+  },
+  "box": {
+   "min": [
+    -3.712,
+    -2.325,
+    -7.972
+   ],
+   "max": [
+    3.712,
+    15.94,
+    14.873
+   ]
+  },
+  "drawCallsEstimate": 63
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 7.424,
+    "y": 18.265,
+    "z": 22.845
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "9443fbe9",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-brigantine/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-2.325)"
+ ],
+ "warnings": [
+  "mesh_6_instance_0: нет UV",
+  "mesh_6_instance_1: нет UV",
+  "mesh_6_instance_2: нет UV",
+  "mesh_6_instance_3: нет UV",
+  "mesh_6_instance_4: нет UV",
+  "mesh_6_instance_5: нет UV",
+  "mesh_7_instance_0: нет UV",
+  "mesh_7_instance_1: нет UV",
+  "mesh_7_instance_2: нет UV",
+  "mesh_7_instance_3: нет UV",
+  "mesh_7_instance_4: нет UV",
+  "mesh_7_instance_5: нет UV",
+  "mesh_8: нет UV",
+  "mesh_41: нет UV",
+  "mesh_42: нет UV"
+ ]
+}

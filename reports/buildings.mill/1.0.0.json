@@ -1,0 +1,73 @@
+{
+ "id": "buildings.mill",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:14.040374",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 9272,
+  "vertices": 27816,
+  "slots": [
+   "mill.ao",
+   "mill.boards",
+   "mill.iron",
+   "mill.roof",
+   "mill.sacks",
+   "mill.stone",
+   "mill.timber",
+   "mill.water"
+  ],
+  "size": {
+   "x": 10.501,
+   "y": 9.212,
+   "z": 11.441
+  },
+  "box": {
+   "min": [
+    -5.062,
+    -0.003,
+    -7.2
+   ],
+   "max": [
+    5.438,
+    9.209,
+    4.241
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 10.501,
+    "y": 9.212,
+    "z": 11.441
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "730c702e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.mill/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_6: вырожденных граней 18 из 294"
+ ]
+}

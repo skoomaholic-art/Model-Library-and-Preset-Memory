@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.ruin-wall",
+  "version": "1.0.0",
+  "title": "Разрушенная кирпичная стена",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.ruin-wall/1.0.0.glb",
+    "sha1": "e2d9ac9d776f80d910ac5a1f53c4134a4fafb79a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 1482,
+    "meshes": 6,
+    "size": {
+      "x": 4.071,
+      "y": 3.157,
+      "z": 2.769
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "ruin-wall.brick"
+    },
+    {
+      "slot": "ruin-wall.brick-dark"
+    },
+    {
+      "slot": "ruin-wall.char"
+    },
+    {
+      "slot": "ruin-wall.plaster"
+    },
+    {
+      "slot": "ruin-wall.rubble"
+    },
+    {
+      "slot": "ruin-wall.soot"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "9ee5cba4"
+  },
+  "preview": "previews/buildings.ruin-wall/1.0.0.jpg",
+  "report": "reports/buildings.ruin-wall/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

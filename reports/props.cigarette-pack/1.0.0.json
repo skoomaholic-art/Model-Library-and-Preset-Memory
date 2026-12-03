@@ -1,0 +1,67 @@
+{
+ "id": "props.cigarette-pack",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:25.703201",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 772,
+  "vertices": 2316,
+  "slots": [
+   "cigarette-pack.label",
+   "cigarette-pack.newspaper",
+   "cigarette-pack.paper",
+   "cigarette-pack.tobacco"
+  ],
+  "size": {
+   "x": 0.128,
+   "y": 0.034,
+   "z": 0.077
+  },
+  "box": {
+   "min": [
+    -0.064,
+    0,
+    -0.039
+   ],
+   "max": [
+    0.064,
+    0.034,
+    0.039
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.128,
+    "y": 0.034,
+    "z": 0.077
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "60b8a6ae",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.cigarette-pack/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

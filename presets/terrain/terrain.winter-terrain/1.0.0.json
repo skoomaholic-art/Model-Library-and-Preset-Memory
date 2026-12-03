@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "terrain.winter-terrain",
+  "version": "1.0.0",
+  "title": "Зимний рельеф",
+  "category": "terrain",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/terrain.winter-terrain/1.0.0.glb",
+    "sha1": "99b8b1a15bee103bb5a4fbd3346f53ddfd7c96d9"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "terrain",
+    "winter"
+  ],
+  "measured": {
+    "triangles": 179400,
+    "meshes": 169,
+    "size": {
+      "x": 470,
+      "y": 1095.093,
+      "z": 470
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a7d0c681"
+  },
+  "preview": "previews/terrain.winter-terrain/1.0.0.jpg",
+  "report": "reports/terrain.winter-terrain/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

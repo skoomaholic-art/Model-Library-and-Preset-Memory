@@ -1,0 +1,66 @@
+{
+ "id": "props.crane-hook",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:10.135472",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 640,
+  "vertices": 1920,
+  "slots": [
+   "car.trim"
+  ],
+  "size": {
+   "x": 0.165,
+   "y": 0.451,
+   "z": 0.09
+  },
+  "box": {
+   "min": [
+    -0.058,
+    -0.022,
+    -0.045
+   ],
+   "max": [
+    0.107,
+    0.43,
+    0.045
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.165,
+    "y": 0.451,
+    "z": 0.09
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "0f31497a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.crane-hook/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.022)"
+ ],
+ "warnings": []
+}

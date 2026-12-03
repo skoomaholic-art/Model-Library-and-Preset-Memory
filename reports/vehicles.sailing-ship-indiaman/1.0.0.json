@@ -1,0 +1,100 @@
+{
+ "id": "vehicles.sailing-ship-indiaman",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:25:19.336158",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 123,
+  "materials": 17,
+  "triangles": 43261,
+  "vertices": 95131,
+  "slots": [],
+  "size": {
+   "x": 13.613,
+   "y": 26.976,
+   "z": 38.945
+  },
+  "box": {
+   "min": [
+    -6.807,
+    -3.066,
+    -17.572
+   ],
+   "max": [
+    6.807,
+    23.91,
+    21.373
+   ]
+  },
+  "drawCallsEstimate": 123
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 13.613,
+    "y": 26.976,
+    "z": 38.945
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3930b412",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-indiaman/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-3.066)"
+ ],
+ "warnings": [
+  "mesh_10_instance_0: нет UV",
+  "mesh_10_instance_1: нет UV",
+  "mesh_10_instance_2: нет UV",
+  "mesh_10_instance_3: нет UV",
+  "mesh_10_instance_4: нет UV",
+  "mesh_10_instance_5: нет UV",
+  "mesh_10_instance_6: нет UV",
+  "mesh_10_instance_7: нет UV",
+  "mesh_10_instance_8: нет UV",
+  "mesh_10_instance_9: нет UV",
+  "mesh_10_instance_10: нет UV",
+  "mesh_10_instance_11: нет UV",
+  "mesh_10_instance_12: нет UV",
+  "mesh_10_instance_13: нет UV",
+  "mesh_10_instance_14: нет UV",
+  "mesh_10_instance_15: нет UV",
+  "mesh_11_instance_0: нет UV",
+  "mesh_11_instance_1: нет UV",
+  "mesh_11_instance_2: нет UV",
+  "mesh_11_instance_3: нет UV",
+  "mesh_11_instance_4: нет UV",
+  "mesh_11_instance_5: нет UV",
+  "mesh_11_instance_6: нет UV",
+  "mesh_11_instance_7: нет UV",
+  "mesh_11_instance_8: нет UV",
+  "mesh_11_instance_9: нет UV",
+  "mesh_11_instance_10: нет UV",
+  "mesh_11_instance_11: нет UV",
+  "mesh_11_instance_12: нет UV",
+  "mesh_11_instance_13: нет UV",
+  "mesh_11_instance_14: нет UV",
+  "mesh_11_instance_15: нет UV",
+  "mesh_12: нет UV",
+  "mesh_60: нет UV",
+  "mesh_61: нет UV"
+ ]
+}

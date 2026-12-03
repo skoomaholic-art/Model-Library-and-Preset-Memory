@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.lamp-kerosene",
+  "version": "1.0.0",
+  "title": "Керосиновый фонарь «Летучая мышь»",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.lamp-kerosene/1.0.0.glb",
+    "sha1": "57b3f2178814cf26efdeedc62e1ae5e1b53a9f66"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1396,
+    "meshes": 3,
+    "size": {
+      "x": 0.169,
+      "y": 0.337,
+      "z": 0.156
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "lamp-kerosene.glass"
+    },
+    {
+      "slot": "lamp-kerosene.tin"
+    },
+    {
+      "slot": "lamp-kerosene.wire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c75bf039"
+  },
+  "preview": "previews/props.lamp-kerosene/1.0.0.jpg",
+  "report": "reports/props.lamp-kerosene/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

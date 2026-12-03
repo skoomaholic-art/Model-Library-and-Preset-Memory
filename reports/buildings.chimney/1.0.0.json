@@ -1,0 +1,71 @@
+{
+ "id": "buildings.chimney",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:40.544425",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 2694,
+  "vertices": 8082,
+  "slots": [
+   "chimney.ash",
+   "chimney.brick",
+   "chimney.iron",
+   "chimney.plaster",
+   "chimney.rubble",
+   "chimney.soot"
+  ],
+  "size": {
+   "x": 4.4,
+   "y": 5.553,
+   "z": 4.4
+  },
+  "box": {
+   "min": [
+    -2.2,
+    -0.073,
+    -2.2
+   ],
+   "max": [
+    2.2,
+    5.479,
+    2.2
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.4,
+    "y": 5.553,
+    "z": 4.4
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8b6bf80d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.chimney/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.073)"
+ ],
+ "warnings": []
+}

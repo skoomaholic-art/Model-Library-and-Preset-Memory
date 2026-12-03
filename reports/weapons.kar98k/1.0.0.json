@@ -1,0 +1,66 @@
+{
+ "id": "weapons.kar98k",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:53.355033",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 960,
+  "vertices": 2880,
+  "slots": [
+   "kar98k.sling",
+   "kar98k.steel",
+   "kar98k.stock"
+  ],
+  "size": {
+   "x": 0.095,
+   "y": 0.199,
+   "z": 1.122
+  },
+  "box": {
+   "min": [
+    -0.047,
+    0,
+    -0.561
+   ],
+   "max": [
+    0.047,
+    0.199,
+    0.561
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.095,
+    "y": 0.199,
+    "z": 1.122
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "1d52f9e4",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.kar98k/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

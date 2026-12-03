@@ -1,0 +1,69 @@
+{
+ "id": "props.radio",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:09.840724",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 1260,
+  "vertices": 3780,
+  "slots": [
+   "radio.bakelite",
+   "radio.case",
+   "radio.dial",
+   "radio.metal",
+   "radio.panel",
+   "radio.strap"
+  ],
+  "size": {
+   "x": 0.444,
+   "y": 1.2,
+   "z": 0.49
+  },
+  "box": {
+   "min": [
+    -0.222,
+    0,
+    -0.245
+   ],
+   "max": [
+    0.222,
+    1.2,
+    0.245
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.444,
+    "y": 1.2,
+    "z": 0.49
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "ad483b65",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.radio/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

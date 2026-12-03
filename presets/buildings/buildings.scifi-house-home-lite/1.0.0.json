@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.scifi-house-home-lite",
+  "version": "1.0.0",
+  "title": "Дом футуристичный: жилой (лёгкий)",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.scifi-house-home-lite/1.0.0.glb",
+    "sha1": "6472297868170fc7720ca56455ac4bbe7ae0a23c"
+  },
+  "style": "stylized",
+  "tags": [
+    "buildings",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1188,
+    "meshes": 4,
+    "size": {
+      "x": 1.04,
+      "y": 1.035,
+      "z": 1.04
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house.roof"
+    },
+    {
+      "slot": "house.wall.home.lite"
+    },
+    {
+      "slot": "house.window"
+    },
+    {
+      "slot": "house.window.lit"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "1996902b"
+  },
+  "preview": "previews/buildings.scifi-house-home-lite/1.0.0.jpg",
+  "report": "reports/buildings.scifi-house-home-lite/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

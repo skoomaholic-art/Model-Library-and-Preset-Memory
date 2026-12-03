@@ -1,0 +1,67 @@
+{
+ "id": "weapons.ptrd",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:23:54.494256",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 848,
+  "vertices": 2532,
+  "slots": [
+   "ptrd.holes",
+   "ptrd.pad",
+   "ptrd.steel",
+   "ptrd.wood"
+  ],
+  "size": {
+   "x": 0.49,
+   "y": 0.398,
+   "z": 1.999
+  },
+  "box": {
+   "min": [
+    -0.245,
+    0,
+    -1
+   ],
+   "max": [
+    0.245,
+    0.398,
+    1
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.49,
+    "y": 0.398,
+    "z": 1.999
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f0942ebb",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.ptrd/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

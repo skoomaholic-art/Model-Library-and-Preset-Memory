@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.boxcar-interior",
+  "version": "1.0.0",
+  "title": "Теплушка изнутри",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.boxcar-interior/1.0.0.glb",
+    "sha1": "fb2b3dfeeb51b23c6cddcc36417cd0642e52aa1f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 10680,
+    "meshes": 8,
+    "size": {
+      "x": 8.05,
+      "y": 4.222,
+      "z": 3.094
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "boxcar-interior.bunks"
+    },
+    {
+      "slot": "boxcar-interior.ceiling"
+    },
+    {
+      "slot": "boxcar-interior.cloth"
+    },
+    {
+      "slot": "boxcar-interior.floor"
+    },
+    {
+      "slot": "boxcar-interior.iron"
+    },
+    {
+      "slot": "boxcar-interior.roof"
+    },
+    {
+      "slot": "boxcar-interior.straw"
+    },
+    {
+      "slot": "boxcar-interior.walls"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "13fc601c"
+  },
+  "preview": "previews/vehicles.boxcar-interior/1.0.0.jpg",
+  "report": "reports/vehicles.boxcar-interior/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

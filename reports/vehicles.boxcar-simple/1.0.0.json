@@ -1,0 +1,62 @@
+{
+ "id": "vehicles.boxcar-simple",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:27.364645",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 17,
+  "materials": 9,
+  "triangles": 656,
+  "vertices": 1174,
+  "slots": [],
+  "size": {
+   "x": 7.35,
+   "y": 3.89,
+   "z": 2.964
+  },
+  "box": {
+   "min": [
+    -3.675,
+    0,
+    -1.454
+   ],
+   "max": [
+    3.675,
+    3.89,
+    1.51
+   ]
+  },
+  "drawCallsEstimate": 17
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 7.35,
+    "y": 3.89,
+    "z": 2.964
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "d9656ca8",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.boxcar-simple/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

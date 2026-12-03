@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.trench-section",
+  "version": "1.0.0",
+  "title": "Участок окопа: бруствер с плетнём",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.trench-section/1.0.0.glb",
+    "sha1": "1dfafb12f9c9337017b10cc5dec39e6aa71c02e6"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 1672,
+    "meshes": 4,
+    "size": {
+      "x": 3.004,
+      "y": 0.616,
+      "z": 1.458
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "trench-section.earth"
+    },
+    {
+      "slot": "trench-section.earth-dark"
+    },
+    {
+      "slot": "trench-section.grass"
+    },
+    {
+      "slot": "trench-section.wattle"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "30578d10"
+  },
+  "preview": "previews/buildings.trench-section/1.0.0.jpg",
+  "report": "reports/buildings.trench-section/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

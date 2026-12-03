@@ -1,0 +1,62 @@
+{
+ "id": "animals.bear",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:39.437175",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 3,
+  "triangles": 96,
+  "vertices": 192,
+  "slots": [],
+  "size": {
+   "x": 0.5,
+   "y": 1.207,
+   "z": 1.859
+  },
+  "box": {
+   "min": [
+    -0.25,
+    0,
+    -0.625
+   ],
+   "max": [
+    0.25,
+    1.207,
+    1.234
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.5,
+    "y": 1.207,
+    "z": 1.859
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "897e5021",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.bear/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

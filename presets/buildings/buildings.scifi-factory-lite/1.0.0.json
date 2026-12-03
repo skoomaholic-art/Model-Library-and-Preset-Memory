@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.scifi-factory-lite",
+  "version": "1.0.0",
+  "title": "Цех промышленный (лёгкий)",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.scifi-factory-lite/1.0.0.glb",
+    "sha1": "00454cde14dbcbd4d1b04b7ed1c41553683f1b74"
+  },
+  "style": "stylized",
+  "tags": [
+    "buildings",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 572,
+    "meshes": 4,
+    "size": {
+      "x": 1.5,
+      "y": 1.543,
+      "z": 1.008
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "house.roof"
+    },
+    {
+      "slot": "house.wall.industry.lite"
+    },
+    {
+      "slot": "house.window"
+    },
+    {
+      "slot": "house.window.lit"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "812bb5d4"
+  },
+  "preview": "previews/buildings.scifi-factory-lite/1.0.0.jpg",
+  "report": "reports/buildings.scifi-factory-lite/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

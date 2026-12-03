@@ -1,0 +1,62 @@
+{
+ "id": "props.toolbox",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:41.714957",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 24,
+  "vertices": 48,
+  "slots": [],
+  "size": {
+   "x": 0.6,
+   "y": 0.355,
+   "z": 0.32
+  },
+  "box": {
+   "min": [
+    -0.3,
+    -0.0,
+    -0.16
+   ],
+   "max": [
+    0.3,
+    0.355,
+    0.16
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.6,
+    "y": 0.355,
+    "z": 0.32
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "545c377f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.toolbox/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

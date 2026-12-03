@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "machines.assault-machine",
+  "version": "1.0.0",
+  "title": "Боевая машина",
+  "category": "machines",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/machines.assault-machine/1.0.0.glb",
+    "sha1": "3bdf8dfc0d0dff1ae27fbacd6bac0696f16bdbcf"
+  },
+  "style": "stylized",
+  "tags": [
+    "machines",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 2112,
+    "meshes": 3,
+    "size": {
+      "x": 4.533,
+      "y": 7.156,
+      "z": 6.615
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "machine.body"
+    },
+    {
+      "slot": "machine.eye"
+    },
+    {
+      "slot": "machine.tentacle"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "93969998"
+  },
+  "preview": "previews/machines.assault-machine/1.0.0.jpg",
+  "report": "reports/machines.assault-machine/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

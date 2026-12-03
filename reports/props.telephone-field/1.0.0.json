@@ -1,0 +1,67 @@
+{
+ "id": "props.telephone-field",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:10.206128",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 876,
+  "vertices": 2628,
+  "slots": [
+   "telephone-field.bakelite",
+   "telephone-field.case",
+   "telephone-field.metal",
+   "telephone-field.strap"
+  ],
+  "size": {
+   "x": 0.362,
+   "y": 0.325,
+   "z": 0.145
+  },
+  "box": {
+   "min": [
+    -0.181,
+    0,
+    -0.073
+   ],
+   "max": [
+    0.181,
+    0.325,
+    0.073
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.362,
+    "y": 0.325,
+    "z": 0.145
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "635beda8",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.telephone-field/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

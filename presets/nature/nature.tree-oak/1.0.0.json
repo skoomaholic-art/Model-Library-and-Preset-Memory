@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.tree-oak",
+  "version": "1.0.0",
+  "title": "Дуб черешчатый",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.tree-oak/1.0.0.glb",
+    "sha1": "59a5550af79ded5945538f714f218d263232f3a1"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 2904,
+    "meshes": 2,
+    "size": {
+      "x": 13.832,
+      "y": 14.037,
+      "z": 17.069
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree-oak.bark"
+    },
+    {
+      "slot": "tree-oak.leaves"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "aa43dc33"
+  },
+  "preview": "previews/nature.tree-oak/1.0.0.jpg",
+  "report": "reports/nature.tree-oak/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "vehicles.t34-wreck",
+ "version": "1.0.0",
+ "date": "2026-12-03T09:24:16.405722",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 10280,
+  "vertices": 30840,
+  "slots": [
+   "t34-wreck.burnt",
+   "t34-wreck.dark",
+   "t34-wreck.gear",
+   "t34-wreck.hole",
+   "t34-wreck.hull",
+   "t34-wreck.rubber",
+   "t34-wreck.soot",
+   "t34-wreck.tracks"
+  ],
+  "size": {
+   "x": 5.598,
+   "y": 3.114,
+   "z": 8.251
+  },
+  "box": {
+   "min": [
+    -1.987,
+    0,
+    -4.073
+   ],
+   "max": [
+    3.611,
+    3.114,
+    4.178
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.598,
+    "y": 3.114,
+    "z": 8.251
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "253a09a5",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.t34-wreck/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}
