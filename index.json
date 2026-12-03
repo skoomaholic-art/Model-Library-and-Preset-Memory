@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-03",
-  "engineMin": "2.0.0",
+  "engineMin": "2.1.0",
   "models": [
     {
       "id": "birch.tree.base",
@@ -538,7 +538,7 @@
       ],
       "style": "stylized",
       "generator": "dnd.table@1.0.0",
-      "triangles": 160,
+      "triangles": 496,
       "preview": "previews/dnd.table/1.0.0.png"
     },
     {
@@ -556,7 +556,7 @@
       ],
       "style": "stylized",
       "generator": "dnd.table@1.0.0",
-      "triangles": 160,
+      "triangles": 328,
       "preview": "previews/dnd.table.small/1.0.0.png"
     },
     {

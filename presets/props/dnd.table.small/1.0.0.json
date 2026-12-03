@@ -29,9 +29,9 @@
   "history": [
     {
       "date": "2026-12-03",
-      "action": "create-draft",
+      "action": "update-draft",
       "by": "claude",
-      "note": "выгружено из D&D-стола"
+      "note": "табуреты вокруг стола"
     },
     {
       "date": "2026-12-03",
@@ -41,12 +41,12 @@
     }
   ],
   "measured": {
-    "triangles": 160,
+    "triangles": 328,
     "meshes": 3,
     "size": {
       "x": 0.902,
-      "y": 0.9,
-      "z": 0.796
+      "y": 0.907,
+      "z": 1.719
     },
     "date": "2026-12-03"
   },
@@ -65,10 +65,10 @@
     }
   ],
   "engine": {
-    "studio": "2.0.0",
+    "studio": "2.1.0",
     "three": "r128",
     "generator": "dnd.table@1.0.0",
-    "geometryHash": "4d840885"
+    "geometryHash": "4172bdda"
   },
   "validation": {
     "geometry": "pass",

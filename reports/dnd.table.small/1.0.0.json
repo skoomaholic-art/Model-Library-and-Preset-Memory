@@ -1,22 +1,22 @@
 {
   "id": "dnd.table.small",
   "version": "1.0.0",
-  "date": "2026-12-03T03:36:31.976Z",
+  "date": "2026-12-03T04:10:59.450Z",
   "ok": true,
   "engine": {
-    "studio": "2.0.0",
+    "studio": "2.1.0",
     "three": "r128",
     "generator": "dnd.table@1.0.0"
   },
   "chain": [
     "dnd.table.small@1.0.0"
   ],
-  "genMs": 15,
+  "genMs": 19,
   "metrics": {
     "meshes": 3,
     "materials": 3,
-    "triangles": 160,
-    "vertices": 480,
+    "triangles": 328,
+    "vertices": 984,
     "slots": [
       "dnd_tavern.beam",
       "dnd_tavern.mug_tin",
@@ -24,19 +24,19 @@
     ],
     "size": {
       "x": 0.902,
-      "y": 0.9,
-      "z": 0.796
+      "y": 0.907,
+      "z": 1.719
     },
     "box": {
       "min": [
         -0.451,
         0,
-        -0.398
+        -0.859
       ],
       "max": [
         0.451,
-        0.9,
-        0.398
+        0.907,
+        0.859
       ]
     },
     "drawCallsEstimate": 3
@@ -49,17 +49,17 @@
       "ok": true,
       "size": {
         "x": 0.902,
-        "y": 0.9,
-        "z": 0.796
+        "y": 0.907,
+        "z": 1.719
       }
     },
     "determinism": {
       "ok": true,
-      "hash": "4d840885"
+      "hash": "4172bdda"
     },
     "budget": {
       "ok": true,
-      "triangles": 160,
+      "triangles": 328,
       "budget": 6000
     },
     "slots": {

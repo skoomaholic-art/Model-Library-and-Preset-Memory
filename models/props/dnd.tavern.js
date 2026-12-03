@@ -62,6 +62,11 @@
       for (const [x, z] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) P.push({ geo: place(box(0.06, h, 0.06), x * (w / 2 - 0.08), h / 2, z * (d / 2 - 0.08)), mat: M.beam });
       for (const z of [-1, 1]) P.push({ geo: place(box(w - 0.2, 0.08, 0.03), 0, h - 0.08, z * (d / 2 - 0.08)), mat: M.beam });
       if (r() > 0.4) { const mug = new THREE.CylinderGeometry(0.045, 0.04, 0.12, 10); P.push({ geo: place(mug, (r() - 0.5) * w * 0.6, h + 0.08, (r() - 0.5) * 0.3), mat: mat('mug.tin', 0x9a9a8c) }); }
+      // табуреты вокруг: круглое сиденье на трёх ножках
+      const nS = small ? 2 : 3 + (r() > 0.5 ? 1 : 0), spots = [[0, d / 2 + 0.28], [0, -d / 2 - 0.28], [w / 2 + 0.26, 0], [-w / 2 - 0.26, 0]];
+      for (let i = 0; i < nS; i++) { const [sx, sz] = spots[i], ox = sx + (r() - 0.5) * 0.12, oz = sz + (r() - 0.5) * 0.12;
+        P.push({ geo: place(new THREE.CylinderGeometry(0.17, 0.16, 0.05, 12), ox, 0.46, oz), mat: M.woodDark });
+        for (let k = 0; k < 3; k++) { const a = k / 3 * Math.PI * 2 + r(); P.push({ geo: place(box(0.04, 0.45, 0.04), ox + Math.cos(a) * 0.1, 0.22, oz + Math.sin(a) * 0.1, Math.sin(a) * 0.12, 0, -Math.cos(a) * 0.12), mat: M.beam }); } }
       return P;
     },
     bar(r) { // стойка трактира: передние доски и столешница
