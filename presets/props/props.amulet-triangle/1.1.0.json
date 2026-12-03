@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/props.amulet-triangle/1.1.0.glb",
-    "sha1": "205231294643e5b852c0ebc934817989e655633d"
+    "sha1": "bf466dd73265e72b652f280c8ff3bfcbe343f3a6"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -26,22 +26,22 @@
   },
   "slots": [
     {
-      "slot": "tumar.carnelian"
+      "slot": "amulet-triangle.carnelian"
     },
     {
-      "slot": "tumar.cord"
+      "slot": "amulet-triangle.cord"
     },
     {
-      "slot": "tumar.leather"
+      "slot": "amulet-triangle.leather"
     },
     {
-      "slot": "tumar.plate"
+      "slot": "amulet-triangle.plate"
     },
     {
-      "slot": "tumar.silver"
+      "slot": "amulet-triangle.silver"
     },
     {
-      "slot": "tumar.tassel"
+      "slot": "amulet-triangle.tassel"
     }
   ],
   "engine": {

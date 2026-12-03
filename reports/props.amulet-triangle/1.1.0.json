@@ -14,12 +14,12 @@
   "triangles": 2584,
   "vertices": 7752,
   "slots": [
-   "tumar.carnelian",
-   "tumar.cord",
-   "tumar.leather",
-   "tumar.plate",
-   "tumar.silver",
-   "tumar.tassel"
+   "amulet-triangle.carnelian",
+   "amulet-triangle.cord",
+   "amulet-triangle.leather",
+   "amulet-triangle.plate",
+   "amulet-triangle.silver",
+   "amulet-triangle.tassel"
   ],
   "size": {
    "x": 0.08,
