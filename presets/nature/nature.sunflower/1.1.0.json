@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.sunflower",
+  "version": "1.1.0",
+  "title": "Подсолнух",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.sunflower/1.1.0.glb",
+    "sha1": "8231da1972da59ca3d8e14e91a57d67d78d92bdb"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 206,
+    "meshes": 2,
+    "size": {
+      "x": 0.899,
+      "y": 1.72,
+      "z": 0.803
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sunflower.cards"
+    },
+    {
+      "slot": "sunflower.stem"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "cf531a39"
+  },
+  "preview": "previews/nature.sunflower/1.1.0.jpg",
+  "report": "reports/nature.sunflower/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

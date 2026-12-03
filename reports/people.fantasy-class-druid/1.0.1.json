@@ -1,0 +1,77 @@
+{
+ "id": "people.fantasy-class-druid",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:16.428374",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 28,
+  "materials": 14,
+  "triangles": 3476,
+  "vertices": 2815,
+  "slots": [
+   "dnd.fig.cloth.cloak",
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.robe",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leaf",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold",
+   "dnd.fig.wood.haft"
+  ],
+  "size": {
+   "x": 0.6,
+   "y": 2.095,
+   "z": 0.55
+  },
+  "box": {
+   "min": [
+    -0.304,
+    -0.0,
+    -0.32
+   ],
+   "max": [
+    0.296,
+    2.095,
+    0.23
+   ]
+  },
+  "drawCallsEstimate": 28
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.6,
+    "y": 2.095,
+    "z": 0.55
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "500639e2",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-druid/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

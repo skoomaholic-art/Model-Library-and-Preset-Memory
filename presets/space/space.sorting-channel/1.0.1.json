@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "space.sorting-channel",
+  "version": "1.0.1",
+  "title": "Канал-сортировка",
+  "category": "space",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/space.sorting-channel/1.0.1.glb",
+    "sha1": "78a619a2c406578ff5097aab57be4ae23e7e40b4"
+  },
+  "style": "stylized",
+  "tags": [
+    "space",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 4048,
+    "meshes": 3,
+    "size": {
+      "x": 11.2,
+      "y": 68.124,
+      "z": 11.2
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "channel.code"
+    },
+    {
+      "slot": "channel.core"
+    },
+    {
+      "slot": "channel.ring"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "34b4f2c7"
+  },
+  "preview": "previews/space.sorting-channel/1.0.1.jpg",
+  "report": "reports/space.sorting-channel/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.29 → 0.08 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

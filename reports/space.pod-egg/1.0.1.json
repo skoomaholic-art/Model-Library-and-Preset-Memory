@@ -1,0 +1,76 @@
+{
+ "id": "space.pod-egg",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:33.361299",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 3868,
+  "vertices": 2403,
+  "slots": [
+   "pod.bubble",
+   "pod.fitting",
+   "pod.glass",
+   "pod.glow",
+   "pod.sleeper",
+   "pod.tube"
+  ],
+  "size": {
+   "x": 1.01,
+   "y": 1.725,
+   "z": 1.01
+  },
+  "box": {
+   "min": [
+    -0.505,
+    -0.0,
+    -0.505
+   ],
+   "max": [
+    0.505,
+    1.725,
+    0.505
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.01,
+    "y": 1.725,
+    "z": 1.01
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "d333385e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/space.pod-egg/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "podpodglow: нет UV",
+  "podpodsleeper: нет UV",
+  "podpodfitting: нет UV",
+  "podpodtube: нет UV",
+  "podpodglass: нет UV",
+  "podpodbubble: нет UV"
+ ]
+}

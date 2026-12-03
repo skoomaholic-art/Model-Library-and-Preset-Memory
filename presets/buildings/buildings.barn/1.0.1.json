@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.barn",
+  "version": "1.0.1",
+  "title": "Амбар-сеновал хутора",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.barn/1.0.1.glb",
+    "sha1": "98e120af93da025d1401d0da11e1899fb4aa43ec"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 3550,
+    "meshes": 8,
+    "size": {
+      "x": 10.8,
+      "y": 5.53,
+      "z": 8.1
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "barn.ao"
+    },
+    {
+      "slot": "barn.boards"
+    },
+    {
+      "slot": "barn.frame"
+    },
+    {
+      "slot": "barn.hay"
+    },
+    {
+      "slot": "barn.inner"
+    },
+    {
+      "slot": "barn.iron"
+    },
+    {
+      "slot": "barn.roof"
+    },
+    {
+      "slot": "barn.stone"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c2637a23"
+  },
+  "preview": "previews/buildings.barn/1.0.1.jpg",
+  "report": "reports/buildings.barn/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.35 → 0.19 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

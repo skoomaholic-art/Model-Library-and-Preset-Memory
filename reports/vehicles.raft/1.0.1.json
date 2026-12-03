@@ -1,0 +1,67 @@
+{
+ "id": "vehicles.raft",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:39.409033",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 4,
+  "materials": 4,
+  "triangles": 3390,
+  "vertices": 3622,
+  "slots": [
+   "raft.cut",
+   "raft.logs",
+   "raft.pole",
+   "raft.rope"
+  ],
+  "size": {
+   "x": 4.569,
+   "y": 0.526,
+   "z": 2.258
+  },
+  "box": {
+   "min": [
+    -2.307,
+    0,
+    -1.128
+   ],
+   "max": [
+    2.262,
+    0.526,
+    1.13
+   ]
+  },
+  "drawCallsEstimate": 4
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.569,
+    "y": 0.526,
+    "z": 2.258
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "47c989c4",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.raft/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

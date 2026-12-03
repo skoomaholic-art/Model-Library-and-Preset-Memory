@@ -1,0 +1,66 @@
+{
+ "id": "props.bread-loaf",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:50.747247",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 540,
+  "vertices": 1620,
+  "slots": [
+   "bread-loaf.crumb",
+   "bread-loaf.crust",
+   "bread-loaf.sides"
+  ],
+  "size": {
+   "x": 0.193,
+   "y": 0.098,
+   "z": 0.109
+  },
+  "box": {
+   "min": [
+    -0.096,
+    0,
+    -0.055
+   ],
+   "max": [
+    0.096,
+    0.098,
+    0.055
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.193,
+    "y": 0.098,
+    "z": 0.109
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f14d4a96",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.bread-loaf/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

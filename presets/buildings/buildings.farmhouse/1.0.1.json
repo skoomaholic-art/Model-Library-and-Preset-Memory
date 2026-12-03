@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.farmhouse",
+  "version": "1.0.1",
+  "title": "Крестьянский дом австрийского/немецкого хутора",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.farmhouse/1.0.1.glb",
+    "sha1": "9a29401d018131b0bf9c11df2111d70deb9059e0"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 6326,
+    "meshes": 9,
+    "size": {
+      "x": 12.15,
+      "y": 7.385,
+      "z": 8.775
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "farmhouse.ao"
+    },
+    {
+      "slot": "farmhouse.glass"
+    },
+    {
+      "slot": "farmhouse.iron"
+    },
+    {
+      "slot": "farmhouse.logs"
+    },
+    {
+      "slot": "farmhouse.plaster"
+    },
+    {
+      "slot": "farmhouse.roof"
+    },
+    {
+      "slot": "farmhouse.shutters"
+    },
+    {
+      "slot": "farmhouse.stone"
+    },
+    {
+      "slot": "farmhouse.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "978658e9"
+  },
+  "preview": "previews/buildings.farmhouse/1.0.1.jpg",
+  "report": "reports/buildings.farmhouse/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.62 → 0.41 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

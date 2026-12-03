@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.tree-spruce",
+  "version": "1.1.0",
+  "title": "Ель обыкновенная",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.tree-spruce/1.1.0.glb",
+    "sha1": "7e3e8f51a8b51fca36b5fdd44250c37658cf72d2"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 2610,
+    "meshes": 3,
+    "size": {
+      "x": 7.121,
+      "y": 16.435,
+      "z": 7.074
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "tree-spruce.bark"
+    },
+    {
+      "slot": "tree-spruce.core"
+    },
+    {
+      "slot": "tree-spruce.needles"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "bd037960"
+  },
+  "preview": "previews/nature.tree-spruce/1.1.0.jpg",
+  "report": "reports/nature.tree-spruce/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); исправлены NaN в цветах вершин; файл уменьшен без изменения вида: 0.35 → 0.23 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

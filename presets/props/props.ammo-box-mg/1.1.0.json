@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "props.ammo-box-mg",
+  "version": "1.1.0",
+  "title": "Коробка для ленты «Максима» на 250 патронов",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.ammo-box-mg/1.1.0.glb",
+    "sha1": "0be45ea439a8db244ebc6b87bdac082ea001677d"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 618,
+    "meshes": 4,
+    "size": {
+      "x": 0.338,
+      "y": 0.255,
+      "z": 0.168
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "ammo-box-mg.belt"
+    },
+    {
+      "slot": "ammo-box-mg.brass"
+    },
+    {
+      "slot": "ammo-box-mg.steel"
+    },
+    {
+      "slot": "ammo-box-mg.stencil"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "30458db2"
+  },
+  "preview": "previews/props.ammo-box-mg/1.1.0.jpg",
+  "report": "reports/props.ammo-box-mg/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

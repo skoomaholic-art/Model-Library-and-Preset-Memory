@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.bmw-sidecar",
+  "version": "1.0.1",
+  "title": "Мотоцикл BMW R 75 с коляской",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.bmw-sidecar/1.0.1.glb",
+    "sha1": "c6ebbb96d547f92068e97377ea21eea87c886d13"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 4576,
+    "meshes": 5,
+    "size": {
+      "x": 1.685,
+      "y": 1.035,
+      "z": 2.274
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "bmw-sidecar.dark"
+    },
+    {
+      "slot": "bmw-sidecar.leather"
+    },
+    {
+      "slot": "bmw-sidecar.metal"
+    },
+    {
+      "slot": "bmw-sidecar.paint"
+    },
+    {
+      "slot": "bmw-sidecar.tire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3b9dc0f6"
+  },
+  "preview": "previews/vehicles.bmw-sidecar/1.0.1.jpg",
+  "report": "reports/vehicles.bmw-sidecar/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.44 → 0.22 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

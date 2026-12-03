@@ -1,0 +1,72 @@
+{
+ "id": "space.sorting-channel",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:34.209032",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 4048,
+  "vertices": 2131,
+  "slots": [
+   "channel.code",
+   "channel.core",
+   "channel.ring"
+  ],
+  "size": {
+   "x": 11.2,
+   "y": 68.124,
+   "z": 11.2
+  },
+  "box": {
+   "min": [
+    -5.6,
+    -0.06,
+    -5.6
+   ],
+   "max": [
+    5.6,
+    68.063,
+    5.6
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 11.2,
+    "y": 68.124,
+    "z": 11.2
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "34b4f2c7",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/space.sorting-channel/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.06)"
+ ],
+ "warnings": [
+  "channelchannelcode: нет UV",
+  "channelchannelcore: нет UV",
+  "channelchannelring: нет UV"
+ ]
+}

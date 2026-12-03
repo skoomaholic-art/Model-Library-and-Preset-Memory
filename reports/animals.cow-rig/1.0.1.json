@@ -1,0 +1,67 @@
+{
+ "id": "animals.cow-rig",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:04.413486",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 19,
+  "materials": 4,
+  "triangles": 2650,
+  "vertices": 2011,
+  "slots": [
+   "cow.coat",
+   "cow.dark",
+   "cow.horn",
+   "cow.skin"
+  ],
+  "size": {
+   "x": 2.013,
+   "y": 1.31,
+   "z": 0.66
+  },
+  "box": {
+   "min": [
+    -0.879,
+    -0.0,
+    -0.33
+   ],
+   "max": [
+    1.134,
+    1.31,
+    0.33
+   ]
+  },
+  "drawCallsEstimate": 19
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.013,
+    "y": 1.31,
+    "z": 0.66
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "11b39276",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.cow-rig/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

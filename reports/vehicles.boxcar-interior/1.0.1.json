@@ -1,0 +1,73 @@
+{
+ "id": "vehicles.boxcar-interior",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:36.333048",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 10680,
+  "vertices": 16444,
+  "slots": [
+   "boxcar-interior.bunks",
+   "boxcar-interior.ceiling",
+   "boxcar-interior.cloth",
+   "boxcar-interior.floor",
+   "boxcar-interior.iron",
+   "boxcar-interior.roof",
+   "boxcar-interior.straw",
+   "boxcar-interior.walls"
+  ],
+  "size": {
+   "x": 8.05,
+   "y": 4.222,
+   "z": 3.094
+  },
+  "box": {
+   "min": [
+    -4.025,
+    -0.032,
+    -1.534
+   ],
+   "max": [
+    4.025,
+    4.191,
+    1.56
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 8.05,
+    "y": 4.222,
+    "z": 3.094
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f643a0f0",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.boxcar-interior/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.032)"
+ ],
+ "warnings": []
+}

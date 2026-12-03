@@ -1,0 +1,66 @@
+{
+ "id": "buildings.platform",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:55.468269",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 112,
+  "vertices": 336,
+  "slots": [
+   "box.plat"
+  ],
+  "size": {
+   "x": 3.008,
+   "y": 0.403,
+   "z": 3.008
+  },
+  "box": {
+   "min": [
+    -1.504,
+    -0.2,
+    -1.504
+   ],
+   "max": [
+    1.504,
+    0.203,
+    1.504
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 3.008,
+    "y": 0.403,
+    "z": 3.008
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "aca96fe0",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.platform/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.2)"
+ ],
+ "warnings": []
+}

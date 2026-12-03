@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-tartane",
+  "version": "1.0.1",
+  "title": "Парусный корабль: тартана",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-tartane/1.0.1.glb",
+    "sha1": "c2d0878b071da74d04607b9c0757537f5903d884"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 14031,
+    "meshes": 38,
+    "size": {
+      "x": 4.27,
+      "y": 16.326,
+      "z": 16.207
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e59020fe"
+  },
+  "preview": "previews/vehicles.sailing-ship-tartane/1.0.1.jpg",
+  "report": "reports/vehicles.sailing-ship-tartane/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 1.12 → 0.63 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

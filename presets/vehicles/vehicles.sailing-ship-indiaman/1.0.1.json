@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sailing-ship-indiaman",
+  "version": "1.0.1",
+  "title": "Парусный корабль: ост-индский корабль",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sailing-ship-indiaman/1.0.1.glb",
+    "sha1": "ed1ab38ffc6ad579dfade9891068fdfaad9a0f6f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 43261,
+    "meshes": 123,
+    "size": {
+      "x": 13.613,
+      "y": 26.976,
+      "z": 38.945
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3868d978"
+  },
+  "preview": "previews/vehicles.sailing-ship-indiaman/1.0.1.jpg",
+  "report": "reports/vehicles.sailing-ship-indiaman/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 2.49 → 1.26 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

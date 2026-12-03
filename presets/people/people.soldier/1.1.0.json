@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "people.soldier",
+  "version": "1.1.0",
+  "title": "Человек: солдат",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.soldier/1.1.0.glb",
+    "sha1": "dbe5e396cb25e4c1087d7945d058c3b2793664db"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "people"
+  ],
+  "measured": {
+    "triangles": 3140,
+    "meshes": 18,
+    "size": {
+      "x": 0.579,
+      "y": 1.809,
+      "z": 0.333
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "person.boots"
+    },
+    {
+      "slot": "person.coat-civil"
+    },
+    {
+      "slot": "person.eye"
+    },
+    {
+      "slot": "person.fur"
+    },
+    {
+      "slot": "person.hair"
+    },
+    {
+      "slot": "person.mouth"
+    },
+    {
+      "slot": "person.skin"
+    },
+    {
+      "slot": "person.trousers"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "8a3a7648"
+  },
+  "preview": "previews/people.soldier/1.1.0.jpg",
+  "report": "reports/people.soldier/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); тень-пятно под ногами снова полупрозрачная; файл уменьшен без изменения вида: 2.34 → 0.12 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

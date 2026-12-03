@@ -1,0 +1,71 @@
+{
+ "id": "buildings.office-nkvd",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:11.202109",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 3019,
+  "vertices": 5342,
+  "slots": [
+   "office-nkvd.baize",
+   "office-nkvd.floor",
+   "office-nkvd.iron",
+   "office-nkvd.panel",
+   "office-nkvd.paper",
+   "office-nkvd.wall",
+   "office-nkvd.window",
+   "office-nkvd.wood"
+  ],
+  "size": {
+   "x": 5.001,
+   "y": 3.002,
+   "z": 4.09
+  },
+  "box": {
+   "min": [
+    -2.5,
+    -0.002,
+    -2.06
+   ],
+   "max": [
+    2.5,
+    3,
+    2.03
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.001,
+    "y": 3.002,
+    "z": 4.09
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "1e10638f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.office-nkvd/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

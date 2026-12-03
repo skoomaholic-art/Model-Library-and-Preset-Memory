@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.platform",
+  "version": "1.1.0",
+  "title": "Платформа",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.platform/1.1.0.glb",
+    "sha1": "5183d2cc05ec6e176f8ce8f96d88cda2053aa811"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 112,
+    "meshes": 1,
+    "size": {
+      "x": 3.008,
+      "y": 0.403,
+      "z": 3.008
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "box.plat"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "aca96fe0"
+  },
+  "preview": "previews/buildings.platform/1.1.0.jpg",
+  "report": "reports/buildings.platform/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

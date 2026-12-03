@@ -1,0 +1,68 @@
+{
+ "id": "props.bunks",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:30.793162",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 1932,
+  "vertices": 2184,
+  "slots": [
+   "bunks.blanket",
+   "bunks.mattress",
+   "bunks.planks",
+   "bunks.straw",
+   "bunks.wood"
+  ],
+  "size": {
+   "x": 2.109,
+   "y": 2.2,
+   "z": 1.7
+  },
+  "box": {
+   "min": [
+    -1.054,
+    0,
+    -0.85
+   ],
+   "max": [
+    1.054,
+    2.2,
+    0.85
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.109,
+    "y": 2.2,
+    "z": 1.7
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c380fbea",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.bunks/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

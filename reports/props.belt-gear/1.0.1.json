@@ -1,0 +1,69 @@
+{
+ "id": "props.belt-gear",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:30.375161",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 2104,
+  "vertices": 2629,
+  "slots": [
+   "belt-gear.belt",
+   "belt-gear.buckle",
+   "belt-gear.cover",
+   "belt-gear.handle",
+   "belt-gear.pouch",
+   "belt-gear.steel"
+  ],
+  "size": {
+   "x": 0.386,
+   "y": 0.519,
+   "z": 0.319
+  },
+  "box": {
+   "min": [
+    -0.193,
+    0,
+    -0.159
+   ],
+   "max": [
+    0.193,
+    0.519,
+    0.159
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.386,
+    "y": 0.519,
+    "z": 0.319
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f208cd03",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.belt-gear/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

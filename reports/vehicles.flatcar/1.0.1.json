@@ -1,0 +1,71 @@
+{
+ "id": "vehicles.flatcar",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:37.700104",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 14794,
+  "vertices": 21022,
+  "slots": [
+   "flatcar.deck",
+   "flatcar.iron",
+   "flatcar.rope",
+   "flatcar.tank",
+   "flatcar.tarp",
+   "flatcar.tracks"
+  ],
+  "size": {
+   "x": 14.49,
+   "y": 3.844,
+   "z": 3.34
+  },
+  "box": {
+   "min": [
+    -7.245,
+    -0.035,
+    -1.67
+   ],
+   "max": [
+    7.245,
+    3.809,
+    1.67
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 14.49,
+    "y": 3.844,
+    "z": 3.34
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "27c3de4e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.flatcar/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.035)"
+ ],
+ "warnings": []
+}

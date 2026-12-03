@@ -1,0 +1,66 @@
+{
+ "id": "buildings.wall-panel",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:55.083604",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 188,
+  "vertices": 564,
+  "slots": [
+   "box.wall"
+  ],
+  "size": {
+   "x": 4.03,
+   "y": 3,
+   "z": 0.33
+  },
+  "box": {
+   "min": [
+    -2.015,
+    -1.5,
+    -0.165
+   ],
+   "max": [
+    2.015,
+    1.5,
+    0.165
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 4.03,
+    "y": 3,
+    "z": 0.33
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "41563a07",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.wall-panel/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-1.5)"
+ ],
+ "warnings": []
+}

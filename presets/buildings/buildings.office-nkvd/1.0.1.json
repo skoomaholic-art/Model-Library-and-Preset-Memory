@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.office-nkvd",
+  "version": "1.0.1",
+  "title": "Кабинет следователя НКВД",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.office-nkvd/1.0.1.glb",
+    "sha1": "cf9fb3ce65ce1b909e25bc99424729e3e8ecec40"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 3019,
+    "meshes": 8,
+    "size": {
+      "x": 5.001,
+      "y": 3.002,
+      "z": 4.09
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "office-nkvd.baize"
+    },
+    {
+      "slot": "office-nkvd.floor"
+    },
+    {
+      "slot": "office-nkvd.iron"
+    },
+    {
+      "slot": "office-nkvd.panel"
+    },
+    {
+      "slot": "office-nkvd.paper"
+    },
+    {
+      "slot": "office-nkvd.wall"
+    },
+    {
+      "slot": "office-nkvd.window"
+    },
+    {
+      "slot": "office-nkvd.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "1e10638f"
+  },
+  "preview": "previews/buildings.office-nkvd/1.0.1.jpg",
+  "report": "reports/buildings.office-nkvd/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.30 → 0.20 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

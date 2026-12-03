@@ -1,0 +1,73 @@
+{
+ "id": "buildings.city-house-ruin",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:08.211462",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 12792,
+  "vertices": 19802,
+  "slots": [
+   "city-house-ruin.ao",
+   "city-house-ruin.brick",
+   "city-house-ruin.brick-dark",
+   "city-house-ruin.char",
+   "city-house-ruin.concrete",
+   "city-house-ruin.iron",
+   "city-house-ruin.plaster",
+   "city-house-ruin.rubble"
+  ],
+  "size": {
+   "x": 21.6,
+   "y": 14.362,
+   "z": 17.384
+  },
+  "box": {
+   "min": [
+    -10.8,
+    -0.04,
+    -8.1
+   ],
+   "max": [
+    10.8,
+    14.322,
+    9.284
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 21.6,
+    "y": 14.362,
+    "z": 17.384
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "716b816d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.city-house-ruin/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.04)"
+ ],
+ "warnings": []
+}

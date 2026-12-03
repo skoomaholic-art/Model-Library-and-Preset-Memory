@@ -1,0 +1,69 @@
+{
+ "id": "vehicles.boat",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:35.343522",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 2308,
+  "vertices": 3198,
+  "slots": [
+   "boat.frames",
+   "boat.hull",
+   "boat.iron",
+   "boat.oars",
+   "boat.rope",
+   "boat.tar"
+  ],
+  "size": {
+   "x": 2.884,
+   "y": 0.916,
+   "z": 4.649
+  },
+  "box": {
+   "min": [
+    -0.728,
+    0,
+    -2.26
+   ],
+   "max": [
+    2.156,
+    0.916,
+    2.389
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.884,
+    "y": 0.916,
+    "z": 4.649
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "0b93b760",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.boat/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

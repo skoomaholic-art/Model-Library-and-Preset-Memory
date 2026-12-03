@@ -1,0 +1,70 @@
+{
+ "id": "animals.dog-rig",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:04.795123",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 5,
+  "triangles": 2018,
+  "vertices": 1621,
+  "slots": [
+   "dog.coat",
+   "dog.mouth",
+   "dog.nose",
+   "dog.saddle",
+   "dog.teeth"
+  ],
+  "size": {
+   "x": 0.27,
+   "y": 0.961,
+   "z": 1.422
+  },
+  "box": {
+   "min": [
+    -0.135,
+    0,
+    -0.647
+   ],
+   "max": [
+    0.135,
+    0.961,
+    0.775
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.27,
+    "y": 0.961,
+    "z": 1.422
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "dc3dc99d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.dog-rig/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_10: вырожденных граней 16 из 48"
+ ]
+}

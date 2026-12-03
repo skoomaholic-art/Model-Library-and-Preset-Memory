@@ -1,0 +1,72 @@
+{
+ "id": "buildings.corral",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:08.614034",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 7,
+  "triangles": 4006,
+  "vertices": 5178,
+  "slots": [
+   "corral.dirt",
+   "corral.hay",
+   "corral.posts",
+   "corral.rails",
+   "corral.rope",
+   "corral.trough",
+   "corral.water"
+  ],
+  "size": {
+   "x": 9.266,
+   "y": 1.543,
+   "z": 7.595
+  },
+  "box": {
+   "min": [
+    -4.645,
+    -0.147,
+    -3.634
+   ],
+   "max": [
+    4.621,
+    1.396,
+    3.961
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 9.266,
+    "y": 1.543,
+    "z": 7.595
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c69b79fd",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.corral/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.147)"
+ ],
+ "warnings": []
+}

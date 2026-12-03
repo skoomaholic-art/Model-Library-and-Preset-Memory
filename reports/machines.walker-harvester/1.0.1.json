@@ -1,0 +1,83 @@
+{
+ "id": "machines.walker-harvester",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:13.261220",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 10,
+  "materials": 7,
+  "triangles": 7304,
+  "vertices": 5093,
+  "slots": [
+   "harvester.armor",
+   "harvester.cable",
+   "harvester.eye",
+   "harvester.joint",
+   "harvester.piston",
+   "harvester.plate",
+   "harvester.rim"
+  ],
+  "size": {
+   "x": 21.712,
+   "y": 17.613,
+   "z": 21.3
+  },
+  "box": {
+   "min": [
+    -10.856,
+    -0.063,
+    -9.9
+   ],
+   "max": [
+    10.856,
+    17.55,
+    11.4
+   ]
+  },
+  "drawCallsEstimate": 10
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 21.712,
+    "y": 17.613,
+    "z": 21.3
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "6fc8af5c",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/machines.walker-harvester/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.063)"
+ ],
+ "warnings": [
+  "harvesterbodyharvesterarmor: нет UV",
+  "harvesterbodyharvesterplate: нет UV",
+  "harvesterbodyharvestereye: нет UV",
+  "harvesterbodyharvesterrim: нет UV",
+  "harvesterbodyharvestercable: нет UV",
+  "harvesterlimbsharvesterarmor: нет UV",
+  "harvesterlimbsharvesterpiston: нет UV",
+  "harvesterlimbsharvesterjoint: нет UV",
+  "harvesterlimbsharvesterplate: нет UV",
+  "harvesterlimbsharvestercable: нет UV"
+ ]
+}

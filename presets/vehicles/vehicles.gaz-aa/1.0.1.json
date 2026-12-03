@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.gaz-aa",
+  "version": "1.0.1",
+  "title": "Грузовик ГАЗ-АА «полуторка»",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.gaz-aa/1.0.1.glb",
+    "sha1": "ddceda9a41fc55f30bce93493c6eff4b829f18fa"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 4420,
+    "meshes": 6,
+    "size": {
+      "x": 2.08,
+      "y": 1.99,
+      "z": 5.41
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "gaz-aa.body"
+    },
+    {
+      "slot": "gaz-aa.chassis"
+    },
+    {
+      "slot": "gaz-aa.chrome"
+    },
+    {
+      "slot": "gaz-aa.glass"
+    },
+    {
+      "slot": "gaz-aa.tire"
+    },
+    {
+      "slot": "gaz-aa.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c64f6f0e"
+  },
+  "preview": "previews/vehicles.gaz-aa/1.0.1.jpg",
+  "report": "reports/vehicles.gaz-aa/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.43 → 0.23 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

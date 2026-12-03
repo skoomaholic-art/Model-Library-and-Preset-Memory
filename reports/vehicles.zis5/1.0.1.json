@@ -1,0 +1,70 @@
+{
+ "id": "vehicles.zis5",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:47.729518",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 7,
+  "triangles": 4612,
+  "vertices": 6060,
+  "slots": [
+   "zis5.body",
+   "zis5.cab",
+   "zis5.chassis",
+   "zis5.chrome",
+   "zis5.glass",
+   "zis5.tire",
+   "zis5.wood"
+  ],
+  "size": {
+   "x": 2.275,
+   "y": 2.185,
+   "z": 6.1
+  },
+  "box": {
+   "min": [
+    -1.138,
+    0,
+    -3.12
+   ],
+   "max": [
+    1.138,
+    2.185,
+    2.98
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.275,
+    "y": 2.185,
+    "z": 6.1
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e100e633",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.zis5/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

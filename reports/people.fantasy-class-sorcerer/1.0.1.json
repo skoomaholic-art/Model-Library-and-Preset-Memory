@@ -1,0 +1,76 @@
+{
+ "id": "people.fantasy-class-sorcerer",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:18.608290",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 28,
+  "materials": 13,
+  "triangles": 3616,
+  "vertices": 2865,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.robe",
+   "dnd.fig.cloth.top",
+   "dnd.fig.cloth.trim",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold",
+   "dnd.fig.orb"
+  ],
+  "size": {
+   "x": 0.522,
+   "y": 1.742,
+   "z": 0.492
+  },
+  "box": {
+   "min": [
+    -0.264,
+    -0.0,
+    -0.246
+   ],
+   "max": [
+    0.258,
+    1.741,
+    0.246
+   ]
+  },
+  "drawCallsEstimate": 28
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.522,
+    "y": 1.742,
+    "z": 0.492
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5953988b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-sorcerer/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": "people.fantasy-class-barbarian",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:15.295081",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 28,
+  "materials": 13,
+  "triangles": 3446,
+  "vertices": 3056,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.fur",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.leather.wrap",
+   "dnd.fig.lip",
+   "dnd.fig.metal",
+   "dnd.fig.metal.gold",
+   "dnd.fig.wood.haft"
+  ],
+  "size": {
+   "x": 0.627,
+   "y": 1.741,
+   "z": 1.132
+  },
+  "box": {
+   "min": [
+    -0.369,
+    -0.0,
+    -0.188
+   ],
+   "max": [
+    0.258,
+    1.741,
+    0.943
+   ]
+  },
+  "drawCallsEstimate": 28
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.627,
+    "y": 1.741,
+    "z": 1.132
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "75adab9d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-barbarian/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

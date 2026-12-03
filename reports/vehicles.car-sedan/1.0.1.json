@@ -1,0 +1,67 @@
+{
+ "id": "vehicles.car-sedan",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:36.741475",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 25,
+  "materials": 5,
+  "triangles": 5192,
+  "vertices": 7974,
+  "slots": [
+   "car.paint",
+   "car.trim"
+  ],
+  "size": {
+   "x": 1.87,
+   "y": 1.774,
+   "z": 3.784
+  },
+  "box": {
+   "min": [
+    -0.935,
+    -0.089,
+    -1.892
+   ],
+   "max": [
+    0.935,
+    1.685,
+    1.892
+   ]
+  },
+  "drawCallsEstimate": 25
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.87,
+    "y": 1.774,
+    "z": 3.784
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b276cd84",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.car-sedan/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.089)"
+ ],
+ "warnings": []
+}

@@ -1,0 +1,68 @@
+{
+ "id": "vehicles.il2",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:53:01.616366",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 5382,
+  "vertices": 7823,
+  "slots": [
+   "il2.dark",
+   "il2.decal",
+   "il2.glass",
+   "il2.top",
+   "il2.under"
+  ],
+  "size": {
+   "x": 14.56,
+   "y": 4.544,
+   "z": 12.535
+  },
+  "box": {
+   "min": [
+    -7.28,
+    0,
+    -6.909
+   ],
+   "max": [
+    7.28,
+    4.544,
+    5.627
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 14.56,
+    "y": 4.544,
+    "z": 12.535
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c998b7a6",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.il2/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.wall-panel",
+  "version": "1.1.0",
+  "title": "Стеновая панель",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.wall-panel/1.1.0.glb",
+    "sha1": "1f84418eaede4df74168ae521a307cb132b76718"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 188,
+    "meshes": 1,
+    "size": {
+      "x": 4.03,
+      "y": 3,
+      "z": 0.33
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "box.wall"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "41563a07"
+  },
+  "preview": "previews/buildings.wall-panel/1.1.0.jpg",
+  "report": "reports/buildings.wall-panel/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

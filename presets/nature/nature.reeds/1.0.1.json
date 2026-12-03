@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.reeds",
+  "version": "1.0.1",
+  "title": "Камыш у реки",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.reeds/1.0.1.glb",
+    "sha1": "561f02bc6fa9a5fdbecc50fa53587a9aff02890f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 2502,
+    "meshes": 4,
+    "size": {
+      "x": 2.406,
+      "y": 3.095,
+      "z": 2.318
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "reeds.cattail"
+    },
+    {
+      "slot": "reeds.leaf"
+    },
+    {
+      "slot": "reeds.plume"
+    },
+    {
+      "slot": "reeds.stem"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b925bba6"
+  },
+  "preview": "previews/nature.reeds/1.0.1.jpg",
+  "report": "reports/nature.reeds/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.34 → 0.19 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.raft",
+  "version": "1.0.1",
+  "title": "Плот из брёвен с шестом",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.raft/1.0.1.glb",
+    "sha1": "229d2d80cb9b3f95cf445955ebe902389483a608"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 3390,
+    "meshes": 4,
+    "size": {
+      "x": 4.569,
+      "y": 0.526,
+      "z": 2.258
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "raft.cut"
+    },
+    {
+      "slot": "raft.logs"
+    },
+    {
+      "slot": "raft.pole"
+    },
+    {
+      "slot": "raft.rope"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "47c989c4"
+  },
+  "preview": "previews/vehicles.raft/1.0.1.jpg",
+  "report": "reports/vehicles.raft/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.33 → 0.14 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}
