@@ -48,10 +48,10 @@
   },
   "preview": "previews/vehicles.bmw-sidecar/1.0.0.jpg",
   "report": "reports/vehicles.bmw-sidecar/1.0.0.json",
-  "status": "review",
+  "status": "approved",
   "validation": {
     "geometry": "pass",
-    "visual": "pending",
+    "visual": "pass",
     "date": "2026-12-03"
   },
   "source": {
@@ -65,6 +65,13 @@
       "action": "import",
       "by": "claude",
       "note": "модель сохранена файлом GLB"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": "утверждено владельцем"
     }
-  ]
+  ],
+  "statusReason": "утверждено владельцем"
 }

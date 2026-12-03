@@ -8,7 +8,7 @@
       "version": "1.0.0",
       "title": "Медведь",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.bear/1.0.0.json",
       "tags": [
         "animals",
@@ -24,7 +24,7 @@
       "version": "1.0.0",
       "title": "Корова со скелетом",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.cow-rig/1.0.0.json",
       "tags": [
         "animals"
@@ -39,7 +39,7 @@
       "version": "1.0.0",
       "title": "Олень",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.deer/1.0.0.json",
       "tags": [
         "animals",
@@ -55,7 +55,7 @@
       "version": "1.0.0",
       "title": "Собака-овчарка со скелетом",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.dog-rig/1.0.0.json",
       "tags": [
         "animals"
@@ -70,7 +70,7 @@
       "version": "1.0.0",
       "title": "Заяц",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.hare/1.0.0.json",
       "tags": [
         "animals",
@@ -86,7 +86,7 @@
       "version": "1.0.0",
       "title": "Лошадь со скелетом, под седлом",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.horse-rig/1.0.0.json",
       "tags": [
         "animals"
@@ -101,7 +101,7 @@
       "version": "1.0.0",
       "title": "Овца со скелетом",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.sheep-rig/1.0.0.json",
       "tags": [
         "animals"
@@ -116,7 +116,7 @@
       "version": "1.0.0",
       "title": "Волк",
       "category": "animals",
-      "status": "review",
+      "status": "approved",
       "path": "presets/animals/animals.wolf/1.0.0.json",
       "tags": [
         "animals",
@@ -149,7 +149,7 @@
       "version": "1.0.0",
       "title": "Саманный дом",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.adobe-house/1.0.0.json",
       "tags": [
         "buildings"
@@ -164,7 +164,7 @@
       "version": "1.0.0",
       "title": "Саманный дом (упрощённый)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.adobe-house-simple/1.0.0.json",
       "tags": [
         "buildings"
@@ -179,7 +179,7 @@
       "version": "1.0.0",
       "title": "Амбар-сеновал хутора",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.barn/1.0.0.json",
       "tags": [
         "buildings"
@@ -194,7 +194,7 @@
       "version": "1.0.0",
       "title": "Барак шталага изнутри",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.barrack-interior/1.0.0.json",
       "tags": [
         "buildings"
@@ -209,7 +209,7 @@
       "version": "1.0.0",
       "title": "Барак деревянный (упрощённый)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.barrack-simple/1.0.0.json",
       "tags": [
         "buildings"
@@ -224,7 +224,7 @@
       "version": "1.0.0",
       "title": "Дощатый барак шталага",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.barrack-wood/1.0.0.json",
       "tags": [
         "buildings"
@@ -239,7 +239,7 @@
       "version": "1.0.0",
       "title": "Каменный арочный мост",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.bridge-stone/1.0.0.json",
       "tags": [
         "buildings"
@@ -254,7 +254,7 @@
       "version": "1.0.0",
       "title": "Мост деревянный (упрощённый)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.bridge-wood-simple/1.0.0.json",
       "tags": [
         "buildings"
@@ -269,7 +269,7 @@
       "version": "1.0.0",
       "title": "Ворота лагеря военнопленных",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.camp-gate/1.0.0.json",
       "tags": [
         "buildings"
@@ -284,7 +284,7 @@
       "version": "1.0.0",
       "title": "Печная труба среди пепелища",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.chimney/1.0.0.json",
       "tags": [
         "buildings"
@@ -299,7 +299,7 @@
       "version": "1.0.0",
       "title": "Сельская церковь-капелла",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.church/1.0.0.json",
       "tags": [
         "buildings"
@@ -314,7 +314,7 @@
       "version": "1.0.0",
       "title": "Разбитый четырёхэтажный кирпичный жилой дом",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.city-house-ruin/1.0.0.json",
       "tags": [
         "buildings"
@@ -329,7 +329,7 @@
       "version": "1.0.0",
       "title": "Кошара",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.corral/1.0.0.json",
       "tags": [
         "buildings"
@@ -344,7 +344,7 @@
       "version": "1.0.0",
       "title": "Воронка от снаряда ø4 м",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.crater/1.0.0.json",
       "tags": [
         "buildings"
@@ -359,7 +359,7 @@
       "version": "1.0.0",
       "title": "Блиндаж/землянка с накатом",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.dugout/1.0.0.json",
       "tags": [
         "buildings"
@@ -374,7 +374,7 @@
       "version": "1.0.0",
       "title": "Дувал",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.duval/1.0.0.json",
       "tags": [
         "buildings"
@@ -389,7 +389,7 @@
       "version": "1.0.0",
       "title": "Крестьянский дом австрийского/немецкого хутора",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.farmhouse/1.0.0.json",
       "tags": [
         "buildings"
@@ -404,7 +404,7 @@
       "version": "1.0.0",
       "title": "Штакетник хутора",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.fence-wood/1.0.0.json",
       "tags": [
         "buildings"
@@ -419,7 +419,7 @@
       "version": "1.0.0",
       "title": "Забор деревянный (упрощённый)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.fence-wood-simple/1.0.0.json",
       "tags": [
         "buildings"
@@ -434,7 +434,7 @@
       "version": "1.0.0",
       "title": "Украинская хата-мазанка под соломой",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.hata/1.0.0.json",
       "tags": [
         "buildings"
@@ -449,7 +449,7 @@
       "version": "1.0.0",
       "title": "Сгоревшая хата: обвалившиеся стены",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.hata-burnt/1.0.0.json",
       "tags": [
         "buildings"
@@ -464,7 +464,7 @@
       "version": "1.0.0",
       "title": "Водяная мельница австрийского хутора: каменный низ",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.mill/1.0.0.json",
       "tags": [
         "buildings"
@@ -479,7 +479,7 @@
       "version": "1.0.0",
       "title": "Кабинет следователя НКВД",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.office-nkvd/1.0.0.json",
       "tags": [
         "buildings"
@@ -494,7 +494,7 @@
       "version": "1.0.0",
       "title": "Дощатый нужник",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.outhouse/1.0.0.json",
       "tags": [
         "buildings"
@@ -509,7 +509,7 @@
       "version": "1.0.0",
       "title": "Платформа",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.platform/1.0.0.json",
       "tags": [
         "buildings"
@@ -524,7 +524,7 @@
       "version": "1.0.0",
       "title": "Разрушенная кирпичная стена",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.ruin-wall/1.0.0.json",
       "tags": [
         "buildings"
@@ -539,7 +539,7 @@
       "version": "1.0.0",
       "title": "Цех промышленный",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-factory/1.0.0.json",
       "tags": [
         "buildings",
@@ -555,7 +555,7 @@
       "version": "1.0.0",
       "title": "Цех промышленный (лёгкий)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-factory-lite/1.0.0.json",
       "tags": [
         "buildings",
@@ -571,7 +571,7 @@
       "version": "1.0.0",
       "title": "Дом футуристичный: центр",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-house-center/1.0.0.json",
       "tags": [
         "buildings",
@@ -587,7 +587,7 @@
       "version": "1.0.0",
       "title": "Дом футуристичный: центр (лёгкий)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-house-center-lite/1.0.0.json",
       "tags": [
         "buildings",
@@ -603,7 +603,7 @@
       "version": "1.0.0",
       "title": "Дом футуристичный: жилой",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-house-home/1.0.0.json",
       "tags": [
         "buildings",
@@ -619,7 +619,7 @@
       "version": "1.0.0",
       "title": "Дом футуристичный: жилой (лёгкий)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-house-home-lite/1.0.0.json",
       "tags": [
         "buildings",
@@ -635,7 +635,7 @@
       "version": "1.0.0",
       "title": "Башня офисная",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-tower-office/1.0.0.json",
       "tags": [
         "buildings",
@@ -651,7 +651,7 @@
       "version": "1.0.0",
       "title": "Башня офисная (лёгкая)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.scifi-tower-office-lite/1.0.0.json",
       "tags": [
         "buildings",
@@ -667,7 +667,7 @@
       "version": "1.0.0",
       "title": "Укрытие-шалаш",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.shelter/1.0.0.json",
       "tags": [
         "buildings",
@@ -683,7 +683,7 @@
       "version": "1.0.0",
       "title": "Утеплённое укрытие",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.shelter-warm/1.0.0.json",
       "tags": [
         "buildings",
@@ -699,7 +699,7 @@
       "version": "1.0.0",
       "title": "Полустанок-разъезд в степи",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.station/1.0.0.json",
       "tags": [
         "buildings"
@@ -714,7 +714,7 @@
       "version": "1.0.0",
       "title": "Балка",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.steel-beam/1.0.0.json",
       "tags": [
         "buildings"
@@ -729,7 +729,7 @@
       "version": "1.0.0",
       "title": "Жилище ярусное",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.tier-dwelling/1.0.0.json",
       "tags": [
         "buildings",
@@ -745,7 +745,7 @@
       "version": "1.0.0",
       "title": "Участок окопа: бруствер с плетнём",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.trench-section/1.0.0.json",
       "tags": [
         "buildings"
@@ -760,7 +760,7 @@
       "version": "1.0.0",
       "title": "Набор деревенских домов",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.village-houses-set/1.0.0.json",
       "tags": [
         "buildings",
@@ -776,7 +776,7 @@
       "version": "1.0.0",
       "title": "Стена из брёвен, уровень 1",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.wall-log-1/1.0.0.json",
       "tags": [
         "buildings",
@@ -792,7 +792,7 @@
       "version": "1.0.0",
       "title": "Стена из брёвен, уровень 2",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.wall-log-2/1.0.0.json",
       "tags": [
         "buildings",
@@ -808,7 +808,7 @@
       "version": "1.0.0",
       "title": "Стена из брёвен, уровень 3",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.wall-log-3/1.0.0.json",
       "tags": [
         "buildings",
@@ -824,7 +824,7 @@
       "version": "1.0.0",
       "title": "Стеновая панель",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.wall-panel/1.0.0.json",
       "tags": [
         "buildings"
@@ -839,7 +839,7 @@
       "version": "1.0.0",
       "title": "Сторожевая вышка лагеря",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.watchtower/1.0.0.json",
       "tags": [
         "buildings"
@@ -854,7 +854,7 @@
       "version": "1.0.0",
       "title": "Колодец-журавль",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.well/1.0.0.json",
       "tags": [
         "buildings"
@@ -869,7 +869,7 @@
       "version": "1.0.0",
       "title": "Лагерная колючая проволока на столбах",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.wire-fence/1.0.0.json",
       "tags": [
         "buildings"
@@ -884,7 +884,7 @@
       "version": "1.0.0",
       "title": "Казахская юрта",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.yurt/1.0.0.json",
       "tags": [
         "buildings"
@@ -899,7 +899,7 @@
       "version": "1.0.0",
       "title": "Казахская юрта изнутри",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.yurt-interior/1.0.0.json",
       "tags": [
         "buildings"
@@ -914,7 +914,7 @@
       "version": "1.0.0",
       "title": "Юрта (упрощённая)",
       "category": "buildings",
-      "status": "review",
+      "status": "approved",
       "path": "presets/buildings/buildings.yurt-simple/1.0.0.json",
       "tags": [
         "buildings"
@@ -1054,7 +1054,7 @@
       "version": "1.0.0",
       "title": "Боевая машина",
       "category": "machines",
-      "status": "review",
+      "status": "approved",
       "path": "presets/machines/machines.assault-machine/1.0.0.json",
       "tags": [
         "machines",
@@ -1070,7 +1070,7 @@
       "version": "1.0.0",
       "title": "Пресс-дробилка",
       "category": "machines",
-      "status": "review",
+      "status": "approved",
       "path": "presets/machines/machines.press-crusher/1.0.0.json",
       "tags": [
         "machines"
@@ -1085,7 +1085,7 @@
       "version": "1.0.0",
       "title": "Шагоход-сборщик",
       "category": "machines",
-      "status": "review",
+      "status": "approved",
       "path": "presets/machines/machines.walker-harvester/1.0.0.json",
       "tags": [
         "machines",
@@ -1101,7 +1101,7 @@
       "version": "1.0.0",
       "title": "Шагоход-сборщик: корпус",
       "category": "machines",
-      "status": "review",
+      "status": "approved",
       "path": "presets/machines/machines.walker-harvester-body/1.0.0.json",
       "tags": [
         "machines",
@@ -1117,7 +1117,7 @@
       "version": "1.0.0",
       "title": "Берёза зимой",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.birch-winter/1.0.0.json",
       "tags": [
         "nature",
@@ -1133,7 +1133,7 @@
       "version": "1.0.0",
       "title": "Караганник",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.bush-steppe/1.0.0.json",
       "tags": [
         "nature"
@@ -1148,7 +1148,7 @@
       "version": "1.0.0",
       "title": "Куст зимой",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.bush-winter/1.0.0.json",
       "tags": [
         "nature",
@@ -1164,7 +1164,7 @@
       "version": "1.0.0",
       "title": "Пучок травы",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.grass-tuft/1.0.0.json",
       "tags": [
         "nature",
@@ -1180,7 +1180,7 @@
       "version": "1.0.0",
       "title": "Стог сена круглый со стожаром",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.haystack/1.0.0.json",
       "tags": [
         "nature"
@@ -1195,7 +1195,7 @@
       "version": "1.0.0",
       "title": "Дерево парковое",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.park-tree/1.0.0.json",
       "tags": [
         "nature",
@@ -1211,7 +1211,7 @@
       "version": "1.0.0",
       "title": "Камыш у реки",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.reeds/1.0.0.json",
       "tags": [
         "nature"
@@ -1226,7 +1226,7 @@
       "version": "1.0.0",
       "title": "Валун гранитный",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.rock-a/1.0.0.json",
       "tags": [
         "nature"
@@ -1241,7 +1241,7 @@
       "version": "1.0.0",
       "title": "Плита-останец гранитная",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.rock-b/1.0.0.json",
       "tags": [
         "nature"
@@ -1256,7 +1256,7 @@
       "version": "1.0.0",
       "title": "Россыпь степных камней: глыба",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.rock-steppe/1.0.0.json",
       "tags": [
         "nature"
@@ -1271,7 +1271,7 @@
       "version": "1.0.0",
       "title": "Ель в снегу",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.spruce-snow/1.0.0.json",
       "tags": [
         "nature",
@@ -1287,7 +1287,7 @@
       "version": "1.0.0",
       "title": "Пень",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.stump/1.0.0.json",
       "tags": [
         "nature",
@@ -1303,7 +1303,7 @@
       "version": "1.0.0",
       "title": "Подсолнух",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.sunflower/1.0.0.json",
       "tags": [
         "nature"
@@ -1318,7 +1318,7 @@
       "version": "1.0.0",
       "title": "Куст поникших подсолнухов",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.sunflower-field/1.0.0.json",
       "tags": [
         "nature"
@@ -1333,7 +1333,7 @@
       "version": "1.0.0",
       "title": "Подсолнух (упрощённый)",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.sunflower-simple/1.0.0.json",
       "tags": [
         "nature"
@@ -1348,7 +1348,7 @@
       "version": "1.0.0",
       "title": "Берёза повислая",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-birch/1.0.0.json",
       "tags": [
         "nature"
@@ -1363,7 +1363,7 @@
       "version": "1.0.0",
       "title": "Сухое дерево у дороги",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-dead/1.0.0.json",
       "tags": [
         "nature"
@@ -1378,7 +1378,7 @@
       "version": "1.0.0",
       "title": "Дуб черешчатый",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-oak/1.0.0.json",
       "tags": [
         "nature"
@@ -1393,7 +1393,7 @@
       "version": "1.0.0",
       "title": "Тополь пирамидальный",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.tree-poplar/1.0.0.json",
       "tags": [
         "nature"
@@ -1423,7 +1423,7 @@
       "version": "1.0.0",
       "title": "Поленница колотых дров",
       "category": "nature",
-      "status": "review",
+      "status": "approved",
       "path": "presets/nature/nature.woodpile/1.0.0.json",
       "tags": [
         "nature"
@@ -1488,7 +1488,7 @@
       "version": "1.0.0",
       "title": "Болельщик на трибуне",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fan-seated/1.0.0.json",
       "tags": [
         "people"
@@ -1503,7 +1503,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: разбойник",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-bandit/1.0.0.json",
       "tags": [
         "people",
@@ -1519,7 +1519,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: варвар",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-barbarian/1.0.0.json",
       "tags": [
         "people",
@@ -1535,7 +1535,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: бард",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-bard/1.0.0.json",
       "tags": [
         "people",
@@ -1551,7 +1551,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: жрец",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-cleric/1.0.0.json",
       "tags": [
         "people",
@@ -1567,7 +1567,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: друид",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-druid/1.0.0.json",
       "tags": [
         "people",
@@ -1583,7 +1583,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: воин",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-fighter/1.0.0.json",
       "tags": [
         "people",
@@ -1599,7 +1599,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: монах",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-monk/1.0.0.json",
       "tags": [
         "people",
@@ -1615,7 +1615,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: паладин",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-paladin/1.0.0.json",
       "tags": [
         "people",
@@ -1631,7 +1631,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: следопыт",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-ranger/1.0.0.json",
       "tags": [
         "people",
@@ -1647,7 +1647,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: плут",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-rogue/1.0.0.json",
       "tags": [
         "people",
@@ -1663,7 +1663,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: чародей",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-sorcerer/1.0.0.json",
       "tags": [
         "people",
@@ -1679,7 +1679,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: колдун",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-warlock/1.0.0.json",
       "tags": [
         "people",
@@ -1695,7 +1695,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: волшебник",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-class-wizard/1.0.0.json",
       "tags": [
         "people",
@@ -1711,7 +1711,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: драконорождённый",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-dragonborn/1.0.0.json",
       "tags": [
         "people",
@@ -1727,7 +1727,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: лесной гном",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-forest-gnome/1.0.0.json",
       "tags": [
         "people",
@@ -1743,7 +1743,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: полуэльф",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-half-elf/1.0.0.json",
       "tags": [
         "people",
@@ -1759,7 +1759,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: полуорк",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-half-orc/1.0.0.json",
       "tags": [
         "people",
@@ -1775,7 +1775,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: высший эльф",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-high-elf/1.0.0.json",
       "tags": [
         "people",
@@ -1791,7 +1791,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: холмовой дварф",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-hill-dwarf/1.0.0.json",
       "tags": [
         "people",
@@ -1807,7 +1807,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: человек",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-human/1.0.0.json",
       "tags": [
         "people",
@@ -1823,7 +1823,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: человек (женщина)",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-human-female/1.0.0.json",
       "tags": [
         "people",
@@ -1839,7 +1839,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: полурослик-легконогий",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-lightfoot/1.0.0.json",
       "tags": [
         "people",
@@ -1855,7 +1855,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: горный дварф",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-mountain-dwarf/1.0.0.json",
       "tags": [
         "people",
@@ -1871,7 +1871,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: орк",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-orc/1.0.0.json",
       "tags": [
         "people",
@@ -1887,7 +1887,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: скальный гном",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-rock-gnome/1.0.0.json",
       "tags": [
         "people",
@@ -1903,7 +1903,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: полурослик-коренастый",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-stout/1.0.0.json",
       "tags": [
         "people",
@@ -1919,7 +1919,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: тифлинг",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-tiefling/1.0.0.json",
       "tags": [
         "people",
@@ -1935,7 +1935,7 @@
       "version": "1.0.0",
       "title": "Персонаж фэнтези: лесной эльф",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.fantasy-wood-elf/1.0.0.json",
       "tags": [
         "people",
@@ -1951,7 +1951,7 @@
       "version": "1.0.0",
       "title": "Человек-робот",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-bot/1.0.0.json",
       "tags": [
         "people",
@@ -1967,7 +1967,7 @@
       "version": "1.0.0",
       "title": "Человек: носитель",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-carrier/1.0.0.json",
       "tags": [
         "people",
@@ -1983,7 +1983,7 @@
       "version": "1.0.0",
       "title": "Человек: носитель-повстанец",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-carrier-rebel/1.0.0.json",
       "tags": [
         "people",
@@ -1999,7 +1999,7 @@
       "version": "1.0.0",
       "title": "Человек: выбор",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-choice/1.0.0.json",
       "tags": [
         "people",
@@ -2015,7 +2015,7 @@
       "version": "1.0.0",
       "title": "Человек с подключением",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-connected/1.0.0.json",
       "tags": [
         "people",
@@ -2031,7 +2031,7 @@
       "version": "1.0.0",
       "title": "Человек: копия",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-copy/1.0.0.json",
       "tags": [
         "people",
@@ -2047,7 +2047,7 @@
       "version": "1.0.0",
       "title": "Человек: сомнение",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-doubt/1.0.0.json",
       "tags": [
         "people",
@@ -2063,7 +2063,7 @@
       "version": "1.0.0",
       "title": "Человек: страж",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-guard/1.0.0.json",
       "tags": [
         "people",
@@ -2079,7 +2079,7 @@
       "version": "1.0.0",
       "title": "Человек: связанный",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-linked/1.0.0.json",
       "tags": [
         "people",
@@ -2095,7 +2095,7 @@
       "version": "1.0.0",
       "title": "Человек: повстанец",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.human-rebel/1.0.0.json",
       "tags": [
         "people",
@@ -2111,7 +2111,7 @@
       "version": "1.0.0",
       "title": "Человек: мужчина в халате",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.man-steppe/1.0.0.json",
       "tags": [
         "people"
@@ -2126,7 +2126,7 @@
       "version": "1.0.0",
       "title": "Человек: старик",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.old-man/1.0.0.json",
       "tags": [
         "people"
@@ -2141,7 +2141,7 @@
       "version": "1.0.0",
       "title": "Человек: купец XVIII века",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.person-18c-merchant/1.0.0.json",
       "tags": [
         "people",
@@ -2157,7 +2157,7 @@
       "version": "1.0.0",
       "title": "Человек: матрос XVIII века",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.person-18c-sailor/1.0.0.json",
       "tags": [
         "people",
@@ -2173,7 +2173,7 @@
       "version": "1.0.0",
       "title": "Человек: солдат XVIII века",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.person-18c-soldier/1.0.0.json",
       "tags": [
         "people",
@@ -2189,7 +2189,7 @@
       "version": "1.0.0",
       "title": "Человек: солдат",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.soldier/1.0.0.json",
       "tags": [
         "people"
@@ -2204,7 +2204,7 @@
       "version": "1.0.0",
       "title": "Человек: солдат в каске",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.soldier-helmet/1.0.0.json",
       "tags": [
         "people"
@@ -2219,7 +2219,7 @@
       "version": "1.0.0",
       "title": "Человек: выживший в зимней одежде",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.survivor/1.0.0.json",
       "tags": [
         "people",
@@ -2235,7 +2235,7 @@
       "version": "1.0.0",
       "title": "Человек: женщина",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.woman/1.0.0.json",
       "tags": [
         "people"
@@ -2250,7 +2250,7 @@
       "version": "1.0.0",
       "title": "Зомби: местный житель",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.zombie-civilian/1.0.0.json",
       "tags": [
         "people",
@@ -2266,7 +2266,7 @@
       "version": "1.0.0",
       "title": "Зомби: солдат",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.zombie-soldier/1.0.0.json",
       "tags": [
         "people",
@@ -2282,7 +2282,7 @@
       "version": "1.0.0",
       "title": "Зомби: рабочий",
       "category": "people",
-      "status": "review",
+      "status": "approved",
       "path": "presets/people/people.zombie-worker/1.0.0.json",
       "tags": [
         "people",
@@ -2298,7 +2298,7 @@
       "version": "1.0.0",
       "title": "Коробка для ленты «Максима» на 250 патронов",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.ammo-box-mg/1.0.0.json",
       "tags": [
         "props"
@@ -2313,7 +2313,7 @@
       "version": "1.0.0",
       "title": "Амулет-оберег треугольный",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.amulet-triangle/1.0.0.json",
       "tags": [
         "props"
@@ -2328,7 +2328,7 @@
       "version": "1.0.0",
       "title": "Вещевой мешок обр. 1941",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.backpack-sidor/1.0.0.json",
       "tags": [
         "props"
@@ -2343,7 +2343,7 @@
       "version": "1.0.0",
       "title": "Бочка дубовая на ~200 л",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.barrel/1.0.0.json",
       "tags": [
         "props"
@@ -2358,7 +2358,7 @@
       "version": "1.0.0",
       "title": "Солдатский ремень с подсумками и МПЛ-50",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.belt-gear/1.0.0.json",
       "tags": [
         "props"
@@ -2373,7 +2373,7 @@
       "version": "1.0.0",
       "title": "Лавка крестьянская на ногах-щитах",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.bench/1.0.0.json",
       "tags": [
         "props"
@@ -2388,7 +2388,7 @@
       "version": "1.0.0",
       "title": "Блок-препятствие",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.block-green/1.0.0.json",
       "tags": [
         "props"
@@ -2403,7 +2403,7 @@
       "version": "1.0.0",
       "title": "Кесе",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.bowl-kese/1.0.0.json",
       "tags": [
         "props"
@@ -2418,7 +2418,7 @@
       "version": "1.0.0",
       "title": "Буханка ржаного формового хлеба",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.bread-loaf/1.0.0.json",
       "tags": [
         "props"
@@ -2433,7 +2433,7 @@
       "version": "1.0.0",
       "title": "Ведро оцинкованное",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.bucket/1.0.0.json",
       "tags": [
         "props"
@@ -2448,7 +2448,7 @@
       "version": "1.0.0",
       "title": "Лагерные нары в три яруса",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.bunks/1.0.0.json",
       "tags": [
         "props"
@@ -2463,7 +2463,7 @@
       "version": "1.0.0",
       "title": "Костёр",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.campfire/1.0.0.json",
       "tags": [
         "props",
@@ -2479,7 +2479,7 @@
       "version": "1.0.0",
       "title": "Стул (упрощённый)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.chair-simple/1.0.0.json",
       "tags": [
         "props"
@@ -2494,7 +2494,7 @@
       "version": "1.0.0",
       "title": "Сундук казахский",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.chest/1.0.0.json",
       "tags": [
         "props"
@@ -2509,7 +2509,7 @@
       "version": "1.0.0",
       "title": "Пачка махорки и самокрутка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.cigarette-pack/1.0.0.json",
       "tags": [
         "props"
@@ -2524,7 +2524,7 @@
       "version": "1.0.0",
       "title": "Три медных кольца",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.copper-rings/1.0.0.json",
       "tags": [
         "props"
@@ -2539,7 +2539,7 @@
       "version": "1.0.0",
       "title": "Крюк подвесной",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crane-hook/1.0.0.json",
       "tags": [
         "props"
@@ -2554,7 +2554,7 @@
       "version": "1.0.0",
       "title": "Ящик армейский для патронов/гранат",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crate/1.0.0.json",
       "tags": [
         "props"
@@ -2569,7 +2569,7 @@
       "version": "1.0.0",
       "title": "Ящик дощатый",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crate-planks/1.0.0.json",
       "tags": [
         "props"
@@ -2584,7 +2584,7 @@
       "version": "1.0.0",
       "title": "Ящик деревянный",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crate-wooden/1.0.0.json",
       "tags": [
         "props",
@@ -2600,7 +2600,7 @@
       "version": "1.0.0",
       "title": "Серая ворона",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.crow/1.0.0.json",
       "tags": [
         "props"
@@ -2615,7 +2615,7 @@
       "version": "1.0.0",
       "title": "Дастархан: столик-үстел под скатертью с чайником",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.dastarkhan/1.0.0.json",
       "tags": [
         "props"
@@ -2630,7 +2630,7 @@
       "version": "1.0.0",
       "title": "Домбра",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.dombra/1.0.0.json",
       "tags": [
         "props"
@@ -2645,7 +2645,7 @@
       "version": "1.0.0",
       "title": "Стойка трактира (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-bar/1.0.0.json",
       "tags": [
         "props",
@@ -2661,7 +2661,7 @@
       "version": "1.0.0",
       "title": "Бочка (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-barrel/1.0.0.json",
       "tags": [
         "props",
@@ -2677,7 +2677,7 @@
       "version": "1.0.0",
       "title": "Бочка с маслом (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-barrel-oil/1.0.0.json",
       "tags": [
         "props",
@@ -2693,7 +2693,7 @@
       "version": "1.0.0",
       "title": "Телега (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-cart/1.0.0.json",
       "tags": [
         "props",
@@ -2709,7 +2709,7 @@
       "version": "1.0.0",
       "title": "Ящик (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-crate/1.0.0.json",
       "tags": [
         "props",
@@ -2725,7 +2725,7 @@
       "version": "1.0.0",
       "title": "Дверь дощатая (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-door/1.0.0.json",
       "tags": [
         "props",
@@ -2741,7 +2741,7 @@
       "version": "1.0.0",
       "title": "Люк (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-hatch/1.0.0.json",
       "tags": [
         "props",
@@ -2757,7 +2757,7 @@
       "version": "1.0.0",
       "title": "Фонарь на столбе (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-lantern/1.0.0.json",
       "tags": [
         "props",
@@ -2773,7 +2773,7 @@
       "version": "1.0.0",
       "title": "Стол таверны (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-table/1.0.0.json",
       "tags": [
         "props",
@@ -2789,7 +2789,7 @@
       "version": "1.0.0",
       "title": "Стол малый (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-table-small/1.0.0.json",
       "tags": [
         "props",
@@ -2805,7 +2805,7 @@
       "version": "1.0.0",
       "title": "Ящик вина (фэнтези)",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fantasy-wine/1.0.0.json",
       "tags": [
         "props",
@@ -2821,7 +2821,7 @@
       "version": "1.0.0",
       "title": "Холодильник",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.fridge/1.0.0.json",
       "tags": [
         "props",
@@ -2837,7 +2837,7 @@
       "version": "1.0.0",
       "title": "Шинельная скатка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.greatcoat-roll/1.0.0.json",
       "tags": [
         "props"
@@ -2852,7 +2852,7 @@
       "version": "1.0.0",
       "title": "Мат спортивный",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.gym-mat/1.0.0.json",
       "tags": [
         "props"
@@ -2867,7 +2867,7 @@
       "version": "1.0.0",
       "title": "Шляпа-двууголка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.hat-bicorne/1.0.0.json",
       "tags": [
         "props",
@@ -2883,7 +2883,7 @@
       "version": "1.0.0",
       "title": "Шляпа-треуголка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.hat-tricorn/1.0.0.json",
       "tags": [
         "props",
@@ -2899,7 +2899,7 @@
       "version": "1.0.0",
       "title": "Очаг",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.hearth/1.0.0.json",
       "tags": [
         "props",
@@ -2915,7 +2915,7 @@
       "version": "1.0.0",
       "title": "Противотанковый ёж из трёх рельсов",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.hedgehog/1.0.0.json",
       "tags": [
         "props"
@@ -2930,7 +2930,7 @@
       "version": "1.0.0",
       "title": "Кобура кожаная к ТТ",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.holster-tt/1.0.0.json",
       "tags": [
         "props"
@@ -2945,7 +2945,7 @@
       "version": "1.0.0",
       "title": "Казан на ошаке над очагом",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.kazan/1.0.0.json",
       "tags": [
         "props"
@@ -2960,7 +2960,7 @@
       "version": "1.0.0",
       "title": "Бидон для керосина",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.kerosene-can/1.0.0.json",
       "tags": [
         "props"
@@ -2975,7 +2975,7 @@
       "version": "1.0.0",
       "title": "Керосиновый фонарь «Летучая мышь»",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.lamp-kerosene/1.0.0.json",
       "tags": [
         "props"
@@ -2990,7 +2990,7 @@
       "version": "1.0.0",
       "title": "Ручной железнодорожный сигнальный фонарь",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.lantern-signal/1.0.0.json",
       "tags": [
         "props"
@@ -3005,7 +3005,7 @@
       "version": "1.0.0",
       "title": "Солдатское письмо-треугольник",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.letter-triangle/1.0.0.json",
       "tags": [
         "props"
@@ -3020,7 +3020,7 @@
       "version": "1.0.0",
       "title": "Котелок солдатский обр. 1936",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.mess-tin/1.0.0.json",
       "tags": [
         "props"
@@ -3035,7 +3035,7 @@
       "version": "1.0.0",
       "title": "Противотанковая мина ТМ-41",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.mine-tm/1.0.0.json",
       "tags": [
         "props"
@@ -3050,7 +3050,7 @@
       "version": "1.0.0",
       "title": "Потрёпанный блокнот с карандашом",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.notebook/1.0.0.json",
       "tags": [
         "props"
@@ -3065,7 +3065,7 @@
       "version": "1.0.0",
       "title": "Кладовка-шкаф",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.pantry/1.0.0.json",
       "tags": [
         "props",
@@ -3081,7 +3081,7 @@
       "version": "1.0.0",
       "title": "Немецкая листовка-пропуск",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.propaganda-leaflet/1.0.0.json",
       "tags": [
         "props"
@@ -3096,7 +3096,7 @@
       "version": "1.0.0",
       "title": "Набор мелочей",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.props-set/1.0.0.json",
       "tags": [
         "props",
@@ -3112,7 +3112,7 @@
       "version": "1.0.0",
       "title": "Полевая радиостанция РБ с упаковкой питания",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.radio/1.0.0.json",
       "tags": [
         "props"
@@ -3127,7 +3127,7 @@
       "version": "1.0.0",
       "title": "Банка говяжьей тушёнки",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.ration-tin/1.0.0.json",
       "tags": [
         "props"
@@ -3142,7 +3142,7 @@
       "version": "1.0.0",
       "title": "Мешок с зерном/мукой",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.sack/1.0.0.json",
       "tags": [
         "props"
@@ -3157,7 +3157,7 @@
       "version": "1.0.0",
       "title": "Самовар тульский на подносе с заварным чайником",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.samovar/1.0.0.json",
       "tags": [
         "props"
@@ -3172,7 +3172,7 @@
       "version": "1.0.0",
       "title": "Ряд мешков с песком",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.sandbags/1.0.0.json",
       "tags": [
         "props"
@@ -3187,7 +3187,7 @@
       "version": "1.0.0",
       "title": "Стеллаж",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.shelf/1.0.0.json",
       "tags": [
         "props",
@@ -3203,7 +3203,7 @@
       "version": "1.0.0",
       "title": "Силок",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.snare/1.0.0.json",
       "tags": [
         "props",
@@ -3219,7 +3219,7 @@
       "version": "1.0.0",
       "title": "Колья",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.stakes/1.0.0.json",
       "tags": [
         "props",
@@ -3235,7 +3235,7 @@
       "version": "1.0.0",
       "title": "Табурет",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.stool/1.0.0.json",
       "tags": [
         "props"
@@ -3250,7 +3250,7 @@
       "version": "1.0.0",
       "title": "Печка-буржуйка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.stove-iron/1.0.0.json",
       "tags": [
         "props",
@@ -3266,7 +3266,7 @@
       "version": "1.0.0",
       "title": "Носилки санитарные",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.stretcher/1.0.0.json",
       "tags": [
         "props"
@@ -3281,7 +3281,7 @@
       "version": "1.0.0",
       "title": "Фанерный чемодан",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.suitcase/1.0.0.json",
       "tags": [
         "props"
@@ -3296,7 +3296,7 @@
       "version": "1.0.0",
       "title": "Стол грубый крестьянский",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.table-rough/1.0.0.json",
       "tags": [
         "props"
@@ -3311,7 +3311,7 @@
       "version": "1.0.0",
       "title": "Чайник заварной фаянсовый",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.teapot-kazakh/1.0.0.json",
       "tags": [
         "props"
@@ -3326,7 +3326,7 @@
       "version": "1.0.0",
       "title": "Телеграфный столб с траверсой и изоляторами",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.telegraph-pole/1.0.0.json",
       "tags": [
         "props"
@@ -3341,7 +3341,7 @@
       "version": "1.0.0",
       "title": "Полевой телефон УНА в деревянном футляре",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.telephone-field/1.0.0.json",
       "tags": [
         "props"
@@ -3356,7 +3356,7 @@
       "version": "1.0.0",
       "title": "Унитаз",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.toilet/1.0.0.json",
       "tags": [
         "props"
@@ -3371,7 +3371,7 @@
       "version": "1.0.0",
       "title": "Ящик с инструментами",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.toolbox/1.0.0.json",
       "tags": [
         "props",
@@ -3387,7 +3387,7 @@
       "version": "1.0.0",
       "title": "Светофор",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.traffic-light/1.0.0.json",
       "tags": [
         "props"
@@ -3402,7 +3402,7 @@
       "version": "1.0.0",
       "title": "Ловушка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.trap/1.0.0.json",
       "tags": [
         "props",
@@ -3418,7 +3418,7 @@
       "version": "1.0.0",
       "title": "Растяжка",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.tripwire/1.0.0.json",
       "tags": [
         "props",
@@ -3434,7 +3434,7 @@
       "version": "1.0.0",
       "title": "Тележка подвесная",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.trolley/1.0.0.json",
       "tags": [
         "props"
@@ -3449,7 +3449,7 @@
       "version": "1.0.0",
       "title": "Пистолет ТТ обр. 1933",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.tt-pistol/1.0.0.json",
       "tags": [
         "props"
@@ -3464,7 +3464,7 @@
       "version": "1.0.0",
       "title": "Мусор у окопа: каски, ящики, котелки",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.war-litter/1.0.0.json",
       "tags": [
         "props"
@@ -3479,7 +3479,7 @@
       "version": "1.0.0",
       "title": "Шкаф платяной",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.wardrobe/1.0.0.json",
       "tags": [
         "props",
@@ -3495,7 +3495,7 @@
       "version": "1.0.0",
       "title": "Колесо деревянное",
       "category": "props",
-      "status": "review",
+      "status": "approved",
       "path": "presets/props/props.wheel-wooden/1.0.0.json",
       "tags": [
         "props"
@@ -3510,7 +3510,7 @@
       "version": "1.0.0",
       "title": "Точка выхода-портал",
       "category": "space",
-      "status": "review",
+      "status": "approved",
       "path": "presets/space/space.exit-portal/1.0.0.json",
       "tags": [
         "space",
@@ -3526,7 +3526,7 @@
       "version": "1.0.0",
       "title": "Ворота",
       "category": "space",
-      "status": "review",
+      "status": "approved",
       "path": "presets/space/space.gate/1.0.0.json",
       "tags": [
         "space",
@@ -3542,7 +3542,7 @@
       "version": "1.0.0",
       "title": "Клетка для капсулы",
       "category": "space",
-      "status": "review",
+      "status": "approved",
       "path": "presets/space/space.pod-cage/1.0.0.json",
       "tags": [
         "space",
@@ -3558,7 +3558,7 @@
       "version": "1.0.0",
       "title": "Капсула-яйцо",
       "category": "space",
-      "status": "review",
+      "status": "approved",
       "path": "presets/space/space.pod-egg/1.0.0.json",
       "tags": [
         "space",
@@ -3574,7 +3574,7 @@
       "version": "1.0.0",
       "title": "Капсула в клетке",
       "category": "space",
-      "status": "review",
+      "status": "approved",
       "path": "presets/space/space.pod-in-cage/1.0.0.json",
       "tags": [
         "space",
@@ -3590,7 +3590,7 @@
       "version": "1.0.0",
       "title": "Корабль",
       "category": "space",
-      "status": "review",
+      "status": "approved",
       "path": "presets/space/space.ship/1.0.0.json",
       "tags": [
         "space",
@@ -3606,7 +3606,7 @@
       "version": "1.0.0",
       "title": "Канал-сортировка",
       "category": "space",
-      "status": "review",
+      "status": "approved",
       "path": "presets/space/space.sorting-channel/1.0.0.json",
       "tags": [
         "space",
@@ -3656,7 +3656,7 @@
       "version": "1.0.0",
       "title": "Камень в снегу",
       "category": "terrain",
-      "status": "review",
+      "status": "approved",
       "path": "presets/terrain/terrain.rock-snow/1.0.0.json",
       "tags": [
         "terrain",
@@ -3672,7 +3672,7 @@
       "version": "1.0.0",
       "title": "Зимний рельеф",
       "category": "terrain",
-      "status": "review",
+      "status": "approved",
       "path": "presets/terrain/terrain.winter-terrain/1.0.0.json",
       "tags": [
         "terrain",
@@ -3688,7 +3688,7 @@
       "version": "1.0.0",
       "title": "Немецкий привязной аэростат наблюдения",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.balloon/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3703,7 +3703,7 @@
       "version": "1.0.0",
       "title": "Мотоцикл BMW R 75 с коляской",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.bmw-sidecar/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3718,7 +3718,7 @@
       "version": "1.0.0",
       "title": "Деревянная плоскодонка с вёслами",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.boat/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3733,7 +3733,7 @@
       "version": "1.0.0",
       "title": "Двухосная теплушка",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.boxcar/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3748,7 +3748,7 @@
       "version": "1.0.0",
       "title": "Теплушка изнутри",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.boxcar-interior/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3763,7 +3763,7 @@
       "version": "1.0.0",
       "title": "Товарный вагон (упрощённый)",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.boxcar-simple/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3778,7 +3778,7 @@
       "version": "1.0.0",
       "title": "Легковой автомобиль",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.car-sedan/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3793,7 +3793,7 @@
       "version": "1.0.0",
       "title": "Колесо автомобиля",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.car-wheel/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3808,7 +3808,7 @@
       "version": "1.0.0",
       "title": "Брошенный легковой автомобиль",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.car-wreck/1.0.0.json",
       "tags": [
         "vehicles",
@@ -3824,7 +3824,7 @@
       "version": "1.0.0",
       "title": "Телега на дробинах",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.cart/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3839,7 +3839,7 @@
       "version": "1.0.0",
       "title": "Четырёхосная платформа 50 т с танком Т-34 под брезентом",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.flatcar/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3854,7 +3854,7 @@
       "version": "1.0.0",
       "title": "Грузовик ГАЗ-АА «полуторка»",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.gaz-aa/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3869,7 +3869,7 @@
       "version": "1.0.0",
       "title": "Штурмовик Ил-2",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.il2/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3884,7 +3884,7 @@
       "version": "1.0.0",
       "title": "Willys MB с брезентовым верхом",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.jeep/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3899,7 +3899,7 @@
       "version": "1.0.0",
       "title": "Паровоз серии Э",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.loco/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3914,7 +3914,7 @@
       "version": "1.0.0",
       "title": "Паровоз (упрощённый)",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.locomotive-simple/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3929,7 +3929,7 @@
       "version": "1.0.0",
       "title": "Opel Blitz 3",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.opel-blitz/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3944,7 +3944,7 @@
       "version": "1.0.0",
       "title": "Pz.Kpfw. IV Ausf. F2/G",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.pz4/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3959,7 +3959,7 @@
       "version": "1.0.0",
       "title": "Плот из брёвен с шестом",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.raft/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3974,7 +3974,7 @@
       "version": "1.0.0",
       "title": "Тележка вагона",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.rail-bogie/1.0.0.json",
       "tags": [
         "vehicles"
@@ -3989,7 +3989,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: бриг",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-brig/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4005,7 +4005,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: бригантина",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-brigantine/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4021,7 +4021,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: корвет",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-corvette/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4037,7 +4037,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: флейт",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-fluyt/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4053,7 +4053,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: фрегат",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-frigate/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4069,7 +4069,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: галеон",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-galleon/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4085,7 +4085,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: ост-индский корабль",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-indiaman/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4101,7 +4101,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: линейный корабль",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-manowar/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4117,7 +4117,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: шхуна",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-schooner/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4133,7 +4133,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: шлюп",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-sloop/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4149,7 +4149,7 @@
       "version": "1.0.0",
       "title": "Парусный корабль: тартана",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sailing-ship-tartane/1.0.0.json",
       "tags": [
         "vehicles",
@@ -4165,7 +4165,7 @@
       "version": "1.0.0",
       "title": "M4A2 «Шерман»",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.sherman/1.0.0.json",
       "tags": [
         "vehicles"
@@ -4180,7 +4180,7 @@
       "version": "1.0.0",
       "title": "Пикировщик Ju 87 D «Штука»",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.stuka/1.0.0.json",
       "tags": [
         "vehicles"
@@ -4195,7 +4195,7 @@
       "version": "1.0.0",
       "title": "Танк Т-34-76",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.t34/1.0.0.json",
       "tags": [
         "vehicles"
@@ -4210,7 +4210,7 @@
       "version": "1.0.0",
       "title": "Подбитый Т-34-76 обр. 1942",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.t34-wreck/1.0.0.json",
       "tags": [
         "vehicles"
@@ -4225,7 +4225,7 @@
       "version": "1.0.0",
       "title": "Трактор",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.tractor/1.0.0.json",
       "tags": [
         "vehicles"
@@ -4240,7 +4240,7 @@
       "version": "1.0.0",
       "title": "Гусеничный трактор СТЗ-НАТИ",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.tractor-stz/1.0.0.json",
       "tags": [
         "vehicles"
@@ -4255,7 +4255,7 @@
       "version": "1.0.0",
       "title": "Грузовик ЗИС-5В «Захар»",
       "category": "vehicles",
-      "status": "review",
+      "status": "approved",
       "path": "presets/vehicles/vehicles.zis5/1.0.0.json",
       "tags": [
         "vehicles"
@@ -4270,7 +4270,7 @@
       "version": "1.0.0",
       "title": "Ручной пулемёт Дегтярёва ДП-27 на сошках",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.dp27/1.0.0.json",
       "tags": [
         "weapons"
@@ -4285,7 +4285,7 @@
       "version": "1.0.0",
       "title": "Граната Ф-1 с запалом УЗРГ",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.f1/1.0.0.json",
       "tags": [
         "weapons"
@@ -4300,7 +4300,7 @@
       "version": "1.0.0",
       "title": "Солдатская фляга РККА в суконном чехле",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.flask/1.0.0.json",
       "tags": [
         "weapons"
@@ -4315,7 +4315,7 @@
       "version": "1.0.0",
       "title": "Каска М35",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.helmet-m35/1.0.0.json",
       "tags": [
         "weapons"
@@ -4330,7 +4330,7 @@
       "version": "1.0.0",
       "title": "Каска СШ-40",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.helmet-ssh40/1.0.0.json",
       "tags": [
         "weapons"
@@ -4345,7 +4345,7 @@
       "version": "1.0.0",
       "title": "Карабин Mauser 98k с ремнём",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.kar98k/1.0.0.json",
       "tags": [
         "weapons"
@@ -4360,7 +4360,7 @@
       "version": "1.0.0",
       "title": "Штык-нож S84/98 к Kar98k",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.knife-bayonet/1.0.0.json",
       "tags": [
         "weapons"
@@ -4375,7 +4375,7 @@
       "version": "1.0.0",
       "title": "Пулемёт Максим обр. 1910/30 на станке Соколова со щитом",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.maxim/1.0.0.json",
       "tags": [
         "weapons"
@@ -4390,7 +4390,7 @@
       "version": "1.0.0",
       "title": "Единый пулемёт MG 42 на сошках с лентой",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.mg42/1.0.0.json",
       "tags": [
         "weapons"
@@ -4405,7 +4405,7 @@
       "version": "1.0.0",
       "title": "Винтовка Мосина обр. 1891/30",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.mosin/1.0.0.json",
       "tags": [
         "weapons"
@@ -4420,7 +4420,7 @@
       "version": "1.0.0",
       "title": "Пистолет-пулемёт MP 40",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.mp40/1.0.0.json",
       "tags": [
         "weapons"
@@ -4435,7 +4435,7 @@
       "version": "1.0.0",
       "title": "ППШ-41 с барабанным магазином на 71 патрон",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.ppsh41/1.0.0.json",
       "tags": [
         "weapons"
@@ -4450,7 +4450,7 @@
       "version": "1.0.0",
       "title": "Противотанковое ружьё Дегтярёва ПТРД-41",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.ptrd/1.0.0.json",
       "tags": [
         "weapons"
@@ -4465,7 +4465,7 @@
       "version": "1.0.0",
       "title": "Граната РГД-33 с оборонительной рубашкой",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.rgd33/1.0.0.json",
       "tags": [
         "weapons"
@@ -4480,7 +4480,7 @@
       "version": "1.0.0",
       "title": "Малая пехотная лопата МПЛ-50",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.sapper-shovel/1.0.0.json",
       "tags": [
         "weapons"
@@ -4495,7 +4495,7 @@
       "version": "1.0.0",
       "title": "Граната М24 «колотушка»",
       "category": "weapons",
-      "status": "review",
+      "status": "approved",
       "path": "presets/weapons/weapons.stielhandgranate/1.0.0.json",
       "tags": [
         "weapons"
