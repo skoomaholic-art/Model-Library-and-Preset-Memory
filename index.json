@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "engineMin": "2.0.0",
   "models": [
     {
@@ -235,6 +235,21 @@
       "preview": "previews/buildings.adobe-house/1.0.1.jpg"
     },
     {
+      "id": "buildings.adobe-house",
+      "version": "1.2.0",
+      "title": "Саманный дом",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.adobe-house/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4026,
+      "preview": "previews/buildings.adobe-house/1.2.0.jpg"
+    },
+    {
       "id": "buildings.adobe-house-simple",
       "version": "1.0.0",
       "title": "Саманный дом (упрощённый)",
@@ -280,6 +295,21 @@
       "preview": "previews/buildings.barn/1.0.1.jpg"
     },
     {
+      "id": "buildings.barn",
+      "version": "1.2.0",
+      "title": "Амбар-сеновал хутора",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.barn/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 16582,
+      "preview": "previews/buildings.barn/1.2.0.jpg"
+    },
+    {
       "id": "buildings.barrack-interior",
       "version": "1.0.0",
       "title": "Барак шталага изнутри",
@@ -310,6 +340,21 @@
       "preview": "previews/buildings.barrack-interior/1.0.1.jpg"
     },
     {
+      "id": "buildings.barrack-interior",
+      "version": "1.2.0",
+      "title": "Барак шталага изнутри",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.barrack-interior/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 8424,
+      "preview": "previews/buildings.barrack-interior/1.2.0.jpg"
+    },
+    {
       "id": "buildings.barrack-simple",
       "version": "1.0.0",
       "title": "Барак деревянный (упрощённый)",
@@ -338,6 +383,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2654,
       "preview": "previews/buildings.barrack-wood/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.barrack-wood",
+      "version": "1.2.0",
+      "title": "Дощатый барак шталага",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.barrack-wood/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4406,
+      "preview": "previews/buildings.barrack-wood/1.2.0.jpg"
     },
     {
       "id": "buildings.bridge-stone",
@@ -400,6 +460,21 @@
       "preview": "previews/buildings.camp-gate/1.1.0.jpg"
     },
     {
+      "id": "buildings.camp-gate",
+      "version": "1.2.0",
+      "title": "Ворота лагеря военнопленных",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.camp-gate/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 5632,
+      "preview": "previews/buildings.camp-gate/1.2.0.jpg"
+    },
+    {
       "id": "buildings.chimney",
       "version": "1.0.0",
       "title": "Печная труба среди пепелища",
@@ -428,6 +503,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2694,
       "preview": "previews/buildings.chimney/1.0.1.jpg"
+    },
+    {
+      "id": "buildings.chimney",
+      "version": "1.2.0",
+      "title": "Печная труба среди пепелища",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.chimney/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4134,
+      "preview": "previews/buildings.chimney/1.2.0.jpg"
     },
     {
       "id": "buildings.church",
@@ -460,6 +550,21 @@
       "preview": "previews/buildings.church/1.0.1.jpg"
     },
     {
+      "id": "buildings.church",
+      "version": "1.2.0",
+      "title": "Сельская церковь-капелла",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.church/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 20666,
+      "preview": "previews/buildings.church/1.2.0.jpg"
+    },
+    {
       "id": "buildings.city-house-ruin",
       "version": "1.0.0",
       "title": "Разбитый четырёхэтажный кирпичный жилой дом",
@@ -490,6 +595,21 @@
       "preview": "previews/buildings.city-house-ruin/1.0.1.jpg"
     },
     {
+      "id": "buildings.city-house-ruin",
+      "version": "1.2.0",
+      "title": "Разбитый четырёхэтажный кирпичный жилой дом",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.city-house-ruin/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 13200,
+      "preview": "previews/buildings.city-house-ruin/1.2.0.jpg"
+    },
+    {
       "id": "buildings.corral",
       "version": "1.0.0",
       "title": "Кошара",
@@ -518,6 +638,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 4006,
       "preview": "previews/buildings.corral/1.0.1.jpg"
+    },
+    {
+      "id": "buildings.corral",
+      "version": "1.2.0",
+      "title": "Кошара",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.corral/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4006,
+      "preview": "previews/buildings.corral/1.2.0.jpg"
     },
     {
       "id": "buildings.crater",
@@ -625,6 +760,21 @@
       "preview": "previews/buildings.farmhouse/1.0.1.jpg"
     },
     {
+      "id": "buildings.farmhouse",
+      "version": "1.2.0",
+      "title": "Крестьянский дом австрийского/немецкого хутора",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.farmhouse/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 20846,
+      "preview": "previews/buildings.farmhouse/1.2.0.jpg"
+    },
+    {
       "id": "buildings.fence-wood",
       "version": "1.0.0",
       "title": "Штакетник хутора",
@@ -685,6 +835,21 @@
       "preview": "previews/buildings.hata/1.0.1.jpg"
     },
     {
+      "id": "buildings.hata",
+      "version": "1.2.0",
+      "title": "Украинская хата-мазанка под соломой",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.hata/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 4464,
+      "preview": "previews/buildings.hata/1.2.0.jpg"
+    },
+    {
       "id": "buildings.hata-burnt",
       "version": "1.0.0",
       "title": "Сгоревшая хата: обвалившиеся стены",
@@ -730,6 +895,21 @@
       "preview": "previews/buildings.mill/1.0.1.jpg"
     },
     {
+      "id": "buildings.mill",
+      "version": "1.2.0",
+      "title": "Водяная мельница австрийского хутора: каменный низ",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.mill/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 24548,
+      "preview": "previews/buildings.mill/1.2.0.jpg"
+    },
+    {
       "id": "buildings.office-nkvd",
       "version": "1.0.0",
       "title": "Кабинет следователя НКВД",
@@ -758,6 +938,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 3019,
       "preview": "previews/buildings.office-nkvd/1.0.1.jpg"
+    },
+    {
+      "id": "buildings.office-nkvd",
+      "version": "1.2.0",
+      "title": "Кабинет следователя НКВД",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.office-nkvd/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3211,
+      "preview": "previews/buildings.office-nkvd/1.2.0.jpg"
     },
     {
       "id": "buildings.outhouse",
@@ -1010,6 +1205,21 @@
       "preview": "previews/buildings.station/1.1.0.jpg"
     },
     {
+      "id": "buildings.station",
+      "version": "1.2.0",
+      "title": "Полустанок-разъезд в степи",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.station/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 6310,
+      "preview": "previews/buildings.station/1.2.0.jpg"
+    },
+    {
       "id": "buildings.steel-beam",
       "version": "1.0.0",
       "title": "Балка",
@@ -1256,6 +1466,21 @@
       "preview": "previews/buildings.yurt/1.0.1.jpg"
     },
     {
+      "id": "buildings.yurt",
+      "version": "1.2.0",
+      "title": "Казахская юрта",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.yurt/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 8150,
+      "preview": "previews/buildings.yurt/1.2.0.jpg"
+    },
+    {
       "id": "buildings.yurt-interior",
       "version": "1.0.0",
       "title": "Казахская юрта изнутри",
@@ -1286,6 +1511,21 @@
       "preview": "previews/buildings.yurt-interior/1.1.0.jpg"
     },
     {
+      "id": "buildings.yurt-interior",
+      "version": "1.2.0",
+      "title": "Казахская юрта изнутри",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.yurt-interior/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 9118,
+      "preview": "previews/buildings.yurt-interior/1.2.0.jpg"
+    },
+    {
       "id": "buildings.yurt-simple",
       "version": "1.0.0",
       "title": "Юрта (упрощённая)",
@@ -1299,6 +1539,21 @@
       "generator": "import.glb@1.0.0",
       "triangles": 918,
       "preview": "previews/buildings.yurt-simple/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.yurt-simple",
+      "version": "1.2.0",
+      "title": "Юрта (упрощённая)",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.yurt-simple/1.2.0.json",
+      "tags": [
+        "buildings"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 918,
+      "preview": "previews/buildings.yurt-simple/1.2.0.jpg"
     },
     {
       "id": "horse.base",

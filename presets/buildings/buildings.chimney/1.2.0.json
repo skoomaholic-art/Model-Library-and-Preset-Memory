@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.chimney",
+  "version": "1.2.0",
+  "title": "Печная труба среди пепелища",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.chimney/1.2.0.glb",
+    "sha1": "3138200d8380700115209c4f85c43cd0138ce573"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 4134,
+    "meshes": 6,
+    "size": {
+      "x": 4.4,
+      "y": 5.553,
+      "z": 4.4
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "chimney.ash"
+    },
+    {
+      "slot": "chimney.brick"
+    },
+    {
+      "slot": "chimney.iron"
+    },
+    {
+      "slot": "chimney.plaster"
+    },
+    {
+      "slot": "chimney.rubble"
+    },
+    {
+      "slot": "chimney.soot"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d769147b"
+  },
+  "preview": "previews/buildings.chimney/1.2.0.jpg",
+  "report": "reports/buildings.chimney/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.adobe-house",
+  "version": "1.2.0",
+  "title": "Саманный дом",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.adobe-house/1.2.0.glb",
+    "sha1": "03adfb1a0e3120b18abdb06a82536d5b8f9ff468"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 4026,
+    "meshes": 8,
+    "size": {
+      "x": 8.1,
+      "y": 3.414,
+      "z": 5.94
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "adobe-house.ao"
+    },
+    {
+      "slot": "adobe-house.door"
+    },
+    {
+      "slot": "adobe-house.glass"
+    },
+    {
+      "slot": "adobe-house.plinth"
+    },
+    {
+      "slot": "adobe-house.reed"
+    },
+    {
+      "slot": "adobe-house.roof"
+    },
+    {
+      "slot": "adobe-house.wall"
+    },
+    {
+      "slot": "adobe-house.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3f36d0c1"
+  },
+  "preview": "previews/buildings.adobe-house/1.2.0.jpg",
+  "report": "reports/buildings.adobe-house/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}

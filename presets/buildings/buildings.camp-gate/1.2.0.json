@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.camp-gate",
+  "version": "1.2.0",
+  "title": "Ворота лагеря военнопленных",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.camp-gate/1.2.0.glb",
+    "sha1": "79942650e10146d25fc40936bfccf22eb58dd4f4"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 5632,
+    "meshes": 7,
+    "size": {
+      "x": 11.34,
+      "y": 5.148,
+      "z": 4.59
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "camp-gate.ao"
+    },
+    {
+      "slot": "camp-gate.iron"
+    },
+    {
+      "slot": "camp-gate.paint"
+    },
+    {
+      "slot": "camp-gate.roof"
+    },
+    {
+      "slot": "camp-gate.sign"
+    },
+    {
+      "slot": "camp-gate.timber"
+    },
+    {
+      "slot": "camp-gate.wire"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5dbada63"
+  },
+  "preview": "previews/buildings.camp-gate/1.2.0.jpg",
+  "report": "reports/buildings.camp-gate/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.1.0"
+}

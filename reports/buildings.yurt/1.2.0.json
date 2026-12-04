@@ -1,0 +1,76 @@
+{
+ "id": "buildings.yurt",
+ "version": "1.2.0",
+ "date": "2026-12-05T01:50:25.354739",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 11,
+  "materials": 11,
+  "triangles": 8150,
+  "vertices": 10324,
+  "slots": [
+   "yurt.ao",
+   "yurt.band",
+   "yurt.bau",
+   "yurt.chiy",
+   "yurt.door",
+   "yurt.felt",
+   "yurt.felt-cover",
+   "yurt.ornament",
+   "yurt.rope",
+   "yurt.stone",
+   "yurt.wood"
+  ],
+  "size": {
+   "x": 6.48,
+   "y": 3.425,
+   "z": 6.48
+  },
+  "box": {
+   "min": [
+    -3.24,
+    -0.085,
+    -3.24
+   ],
+   "max": [
+    3.24,
+    3.339,
+    3.24
+   ]
+  },
+  "drawCallsEstimate": 11
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 6.48,
+    "y": 3.425,
+    "z": 6.48
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "15a4d0c1",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.yurt/1.2.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.085)"
+ ],
+ "warnings": []
+}

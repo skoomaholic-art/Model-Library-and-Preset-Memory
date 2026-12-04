@@ -1,0 +1,71 @@
+{
+ "id": "buildings.yurt-interior",
+ "version": "1.2.0",
+ "date": "2026-12-05T01:50:28.233962",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 9118,
+  "vertices": 11570,
+  "slots": [
+   "yurt-interior.chest",
+   "yurt-interior.felt",
+   "yurt-interior.hearth",
+   "yurt-interior.iron",
+   "yurt-interior.korpe",
+   "yurt-interior.syrmak",
+   "yurt-interior.tekemet",
+   "yurt-interior.wood"
+  ],
+  "size": {
+   "x": 5.6,
+   "y": 3.498,
+   "z": 5.6
+  },
+  "box": {
+   "min": [
+    -2.8,
+    0,
+    -2.8
+   ],
+   "max": [
+    2.8,
+    3.498,
+    2.8
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.6,
+    "y": 3.498,
+    "z": 5.6
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "adbf04e6",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.yurt-interior/1.2.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

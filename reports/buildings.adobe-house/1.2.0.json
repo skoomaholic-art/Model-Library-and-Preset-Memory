@@ -1,0 +1,73 @@
+{
+ "id": "buildings.adobe-house",
+ "version": "1.2.0",
+ "date": "2026-12-05T01:50:23.641002",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 8,
+  "materials": 8,
+  "triangles": 4026,
+  "vertices": 4128,
+  "slots": [
+   "adobe-house.ao",
+   "adobe-house.door",
+   "adobe-house.glass",
+   "adobe-house.plinth",
+   "adobe-house.reed",
+   "adobe-house.roof",
+   "adobe-house.wall",
+   "adobe-house.wood"
+  ],
+  "size": {
+   "x": 8.1,
+   "y": 3.414,
+   "z": 5.94
+  },
+  "box": {
+   "min": [
+    -4.05,
+    -0.007,
+    -2.97
+   ],
+   "max": [
+    4.05,
+    3.407,
+    2.97
+   ]
+  },
+  "drawCallsEstimate": 8
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 8.1,
+    "y": 3.414,
+    "z": 5.94
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3f36d0c1",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.adobe-house/1.2.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_6: вырожденных граней 72 из 228"
+ ]
+}

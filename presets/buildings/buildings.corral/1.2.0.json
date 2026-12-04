@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.corral",
+  "version": "1.2.0",
+  "title": "Кошара",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.corral/1.2.0.glb",
+    "sha1": "5d67583768a8367e5907607028bf877a1af31db5"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 4006,
+    "meshes": 7,
+    "size": {
+      "x": 9.266,
+      "y": 1.543,
+      "z": 7.595
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "corral.dirt"
+    },
+    {
+      "slot": "corral.hay"
+    },
+    {
+      "slot": "corral.posts"
+    },
+    {
+      "slot": "corral.rails"
+    },
+    {
+      "slot": "corral.rope"
+    },
+    {
+      "slot": "corral.trough"
+    },
+    {
+      "slot": "corral.water"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c69b79fd"
+  },
+  "preview": "previews/buildings.corral/1.2.0.jpg",
+  "report": "reports/buildings.corral/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}
