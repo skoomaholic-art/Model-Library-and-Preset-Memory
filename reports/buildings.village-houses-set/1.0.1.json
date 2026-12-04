@@ -1,0 +1,64 @@
+{
+ "id": "buildings.village-houses-set",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:12.075522",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 244,
+  "materials": 12,
+  "triangles": 2752,
+  "vertices": 5520,
+  "slots": [
+   "glass"
+  ],
+  "size": {
+   "x": 53.1,
+   "y": 4.602,
+   "z": 337.981
+  },
+  "box": {
+   "min": [
+    -24.3,
+    -0.0,
+    -177.181
+   ],
+   "max": [
+    28.8,
+    4.602,
+    160.8
+   ]
+  },
+  "drawCallsEstimate": 244
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 53.1,
+    "y": 4.602,
+    "z": 337.981
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e436386d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.village-houses-set/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

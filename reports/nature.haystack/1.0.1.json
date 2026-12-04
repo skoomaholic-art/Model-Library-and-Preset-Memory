@@ -1,0 +1,66 @@
+{
+ "id": "nature.haystack",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:14.076768",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1452,
+  "vertices": 1363,
+  "slots": [
+   "haystack.hay",
+   "haystack.poles",
+   "haystack.straw"
+  ],
+  "size": {
+   "x": 3.62,
+   "y": 2.902,
+   "z": 3.823
+  },
+  "box": {
+   "min": [
+    -1.753,
+    0,
+    -1.875
+   ],
+   "max": [
+    1.867,
+    2.902,
+    1.948
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 3.62,
+    "y": 2.902,
+    "z": 3.823
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "d78dc515",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.haystack/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

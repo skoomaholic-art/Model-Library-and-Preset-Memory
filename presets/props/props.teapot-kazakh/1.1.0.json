@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "props.teapot-kazakh",
+  "version": "1.1.0",
+  "title": "Чайник заварной фаянсовый",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.teapot-kazakh/1.1.0.glb",
+    "sha1": "37e04cfb5618ec4003044e4840132b571bae17dc"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1774,
+    "meshes": 5,
+    "size": {
+      "x": 0.148,
+      "y": 0.164,
+      "z": 0.264
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "teapot-kazakh.glaze"
+    },
+    {
+      "slot": "teapot-kazakh.lid"
+    },
+    {
+      "slot": "teapot-kazakh.porcelain"
+    },
+    {
+      "slot": "teapot-kazakh.string"
+    },
+    {
+      "slot": "teapot-kazakh.tin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d587fd1c"
+  },
+  "preview": "previews/props.teapot-kazakh/1.1.0.jpg",
+  "report": "reports/props.teapot-kazakh/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.18 → 0.05 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

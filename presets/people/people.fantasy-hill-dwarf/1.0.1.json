@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "people.fantasy-hill-dwarf",
+  "version": "1.0.1",
+  "title": "Персонаж фэнтези: холмовой дварф",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.fantasy-hill-dwarf/1.0.1.glb",
+    "sha1": "6d4f7c15a1ccfc2bfafc3ca9ad799ca0cb648f9f"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "fantasy"
+  ],
+  "measured": {
+    "triangles": 3341,
+    "meshes": 25,
+    "size": {
+      "x": 0.476,
+      "y": 1.275,
+      "z": 0.307
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dnd.fig.cloth.pants"
+    },
+    {
+      "slot": "dnd.fig.cloth.top"
+    },
+    {
+      "slot": "dnd.fig.eye"
+    },
+    {
+      "slot": "dnd.fig.eye.white"
+    },
+    {
+      "slot": "dnd.fig.hair"
+    },
+    {
+      "slot": "dnd.fig.hill_dwarf.skin"
+    },
+    {
+      "slot": "dnd.fig.leather.belt"
+    },
+    {
+      "slot": "dnd.fig.leather.boot"
+    },
+    {
+      "slot": "dnd.fig.lip"
+    },
+    {
+      "slot": "dnd.fig.metal.gold"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "f2a0d091"
+  },
+  "preview": "previews/people.fantasy-hill-dwarf/1.0.1.jpg",
+  "report": "reports/people.fantasy-hill-dwarf/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.34 → 0.11 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

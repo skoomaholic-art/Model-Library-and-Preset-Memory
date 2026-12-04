@@ -1,0 +1,108 @@
+{
+ "id": "vehicles.sailing-ship-manowar",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:44.377800",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 139,
+  "materials": 17,
+  "triangles": 50657,
+  "vertices": 55426,
+  "slots": [],
+  "size": {
+   "x": 15.488,
+   "y": 31.024,
+   "z": 44.16
+  },
+  "box": {
+   "min": [
+    -7.744,
+    -3.284,
+    -20.787
+   ],
+   "max": [
+    7.744,
+    27.74,
+    23.373
+   ]
+  },
+  "drawCallsEstimate": 139
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 15.488,
+    "y": 31.024,
+    "z": 44.16
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8549c8fb",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.sailing-ship-manowar/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-3.284)"
+ ],
+ "warnings": [
+  "mesh_10_instance_0: нет UV",
+  "mesh_10_instance_1: нет UV",
+  "mesh_10_instance_2: нет UV",
+  "mesh_10_instance_3: нет UV",
+  "mesh_10_instance_4: нет UV",
+  "mesh_10_instance_5: нет UV",
+  "mesh_10_instance_6: нет UV",
+  "mesh_10_instance_7: нет UV",
+  "mesh_10_instance_8: нет UV",
+  "mesh_10_instance_9: нет UV",
+  "mesh_10_instance_10: нет UV",
+  "mesh_10_instance_11: нет UV",
+  "mesh_10_instance_12: нет UV",
+  "mesh_10_instance_13: нет UV",
+  "mesh_10_instance_14: нет UV",
+  "mesh_10_instance_15: нет UV",
+  "mesh_10_instance_16: нет UV",
+  "mesh_10_instance_17: нет UV",
+  "mesh_10_instance_18: нет UV",
+  "mesh_10_instance_19: нет UV",
+  "mesh_11_instance_0: нет UV",
+  "mesh_11_instance_1: нет UV",
+  "mesh_11_instance_2: нет UV",
+  "mesh_11_instance_3: нет UV",
+  "mesh_11_instance_4: нет UV",
+  "mesh_11_instance_5: нет UV",
+  "mesh_11_instance_6: нет UV",
+  "mesh_11_instance_7: нет UV",
+  "mesh_11_instance_8: нет UV",
+  "mesh_11_instance_9: нет UV",
+  "mesh_11_instance_10: нет UV",
+  "mesh_11_instance_11: нет UV",
+  "mesh_11_instance_12: нет UV",
+  "mesh_11_instance_13: нет UV",
+  "mesh_11_instance_14: нет UV",
+  "mesh_11_instance_15: нет UV",
+  "mesh_11_instance_16: нет UV",
+  "mesh_11_instance_17: нет UV",
+  "mesh_11_instance_18: нет UV",
+  "mesh_11_instance_19: нет UV",
+  "extrasboat: нет UV",
+  "mesh_57: нет UV",
+  "mesh_58: нет UV"
+ ]
+}

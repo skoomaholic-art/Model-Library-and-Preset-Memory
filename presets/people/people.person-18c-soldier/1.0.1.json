@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "people.person-18c-soldier",
+  "version": "1.0.1",
+  "title": "Человек: солдат XVIII века",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.person-18c-soldier/1.0.1.glb",
+    "sha1": "e46ad8f0b65675a05d6f9b3cc46e3e69a529611a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "people",
+    "18th-century"
+  ],
+  "measured": {
+    "triangles": 4760,
+    "meshes": 2,
+    "size": {
+      "x": 0.531,
+      "y": 1.883,
+      "z": 1.014
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "cb4e5dc2"
+  },
+  "preview": "previews/people.person-18c-soldier/1.0.1.jpg",
+  "report": "reports/people.person-18c-soldier/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.84 → 0.27 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

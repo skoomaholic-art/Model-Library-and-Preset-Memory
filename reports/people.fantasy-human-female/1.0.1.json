@@ -1,0 +1,73 @@
+{
+ "id": "people.fantasy-human-female",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:22.291967",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 10,
+  "triangles": 3108,
+  "vertices": 2512,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.423,
+   "y": 1.653,
+   "z": 0.274
+  },
+  "box": {
+   "min": [
+    -0.212,
+    0.004,
+    -0.122
+   ],
+   "max": [
+    0.212,
+    1.657,
+    0.151
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.423,
+    "y": 1.653,
+    "z": 0.274
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "2761663c",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-human-female/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.loco",
+  "version": "1.1.0",
+  "title": "Паровоз серии Э",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.loco/1.1.0.glb",
+    "sha1": "31e8825403820488b9fb6af91edc3fc9f56846f4"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 13250,
+    "meshes": 7,
+    "size": {
+      "x": 21.01,
+      "y": 4.89,
+      "z": 3.15
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "loco.black"
+    },
+    {
+      "slot": "loco.coal"
+    },
+    {
+      "slot": "loco.decal"
+    },
+    {
+      "slot": "loco.glass"
+    },
+    {
+      "slot": "loco.lamp"
+    },
+    {
+      "slot": "loco.red"
+    },
+    {
+      "slot": "loco.steel"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a52da738"
+  },
+  "preview": "previews/vehicles.loco/1.1.0.jpg",
+  "report": "reports/vehicles.loco/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 1.28 → 0.66 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

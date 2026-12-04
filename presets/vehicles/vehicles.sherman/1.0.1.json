@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.sherman",
+  "version": "1.0.1",
+  "title": "M4A2 «Шерман»",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.sherman/1.0.1.glb",
+    "sha1": "28fec76ecd0d344f94aeaf8b650e33d031d2100e"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 10072,
+    "meshes": 6,
+    "size": {
+      "x": 2.66,
+      "y": 2.705,
+      "z": 6.57
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "sherman.dark"
+    },
+    {
+      "slot": "sherman.decal"
+    },
+    {
+      "slot": "sherman.gear"
+    },
+    {
+      "slot": "sherman.hull"
+    },
+    {
+      "slot": "sherman.rubber"
+    },
+    {
+      "slot": "sherman.tracks"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "115098b7"
+  },
+  "preview": "previews/vehicles.sherman/1.0.1.jpg",
+  "report": "reports/vehicles.sherman/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.97 → 0.57 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

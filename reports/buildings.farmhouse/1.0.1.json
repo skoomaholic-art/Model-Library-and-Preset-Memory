@@ -1,0 +1,72 @@
+{
+ "id": "buildings.farmhouse",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:09.883161",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 9,
+  "materials": 9,
+  "triangles": 6326,
+  "vertices": 11452,
+  "slots": [
+   "farmhouse.ao",
+   "farmhouse.glass",
+   "farmhouse.iron",
+   "farmhouse.logs",
+   "farmhouse.plaster",
+   "farmhouse.roof",
+   "farmhouse.shutters",
+   "farmhouse.stone",
+   "farmhouse.wood"
+  ],
+  "size": {
+   "x": 12.15,
+   "y": 7.385,
+   "z": 8.775
+  },
+  "box": {
+   "min": [
+    -6.075,
+    0,
+    -4.387
+   ],
+   "max": [
+    6.075,
+    7.385,
+    4.387
+   ]
+  },
+  "drawCallsEstimate": 9
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 12.15,
+    "y": 7.385,
+    "z": 8.775
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "978658e9",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.farmhouse/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

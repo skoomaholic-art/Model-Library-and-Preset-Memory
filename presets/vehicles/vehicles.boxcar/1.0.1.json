@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.boxcar",
+  "version": "1.0.1",
+  "title": "Двухосная теплушка",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.boxcar/1.0.1.glb",
+    "sha1": "bc92645118d2f57e38de01d0ec4992ab55ae3abe"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 5304,
+    "meshes": 4,
+    "size": {
+      "x": 8.05,
+      "y": 4.495,
+      "z": 3.07
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "boxcar.iron"
+    },
+    {
+      "slot": "boxcar.roof"
+    },
+    {
+      "slot": "boxcar.wheels"
+    },
+    {
+      "slot": "boxcar.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "77e382d0"
+  },
+  "preview": "previews/vehicles.boxcar/1.0.1.jpg",
+  "report": "reports/vehicles.boxcar/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.51 → 0.30 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

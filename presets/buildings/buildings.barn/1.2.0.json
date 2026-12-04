@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.barn",
+  "version": "1.2.0",
+  "title": "Амбар-сеновал хутора",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.barn/1.2.0.glb",
+    "sha1": "66836f0a41163dfc0493c076bd827612f470318a"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 16582,
+    "meshes": 8,
+    "size": {
+      "x": 10.8,
+      "y": 5.53,
+      "z": 8.1
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "barn.ao"
+    },
+    {
+      "slot": "barn.boards"
+    },
+    {
+      "slot": "barn.frame"
+    },
+    {
+      "slot": "barn.hay"
+    },
+    {
+      "slot": "barn.inner"
+    },
+    {
+      "slot": "barn.iron"
+    },
+    {
+      "slot": "barn.roof"
+    },
+    {
+      "slot": "barn.stone"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c7ac96c6"
+  },
+  "preview": "previews/buildings.barn/1.2.0.jpg",
+  "report": "reports/buildings.barn/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}

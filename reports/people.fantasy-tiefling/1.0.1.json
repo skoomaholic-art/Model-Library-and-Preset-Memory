@@ -1,0 +1,74 @@
+{
+ "id": "people.fantasy-tiefling",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:24.597203",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 26,
+  "materials": 11,
+  "triangles": 3878,
+  "vertices": 2970,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye.glow",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.horn",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold",
+   "dnd.fig.tiefling.skin"
+  ],
+  "size": {
+   "x": 0.513,
+   "y": 1.828,
+   "z": 0.503
+  },
+  "box": {
+   "min": [
+    -0.257,
+    0.001,
+    -0.349
+   ],
+   "max": [
+    0.257,
+    1.829,
+    0.154
+   ]
+  },
+  "drawCallsEstimate": 26
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.513,
+    "y": 1.828,
+    "z": 0.503
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f77ff358",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-tiefling/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

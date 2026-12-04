@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "props.samovar",
+  "version": "1.0.1",
+  "title": "Самовар тульский на подносе с заварным чайником",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.samovar/1.0.1.glb",
+    "sha1": "bd64cff11648825c7dcf2a6403b1ee47c4650f27"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 1900,
+    "meshes": 3,
+    "size": {
+      "x": 0.434,
+      "y": 0.569,
+      "z": 0.421
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "samovar.brass"
+    },
+    {
+      "slot": "samovar.porcelain"
+    },
+    {
+      "slot": "samovar.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "52b38d56"
+  },
+  "preview": "previews/props.samovar/1.0.1.jpg",
+  "report": "reports/props.samovar/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.19 → 0.06 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "animals.sheep-rig",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:05.608326",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 19,
+  "materials": 4,
+  "triangles": 2114,
+  "vertices": 1523,
+  "slots": [
+   "sheep.eye",
+   "sheep.head",
+   "sheep.hoof",
+   "sheep.wool"
+  ],
+  "size": {
+   "x": 1.287,
+   "y": 0.96,
+   "z": 0.557
+  },
+  "box": {
+   "min": [
+    -0.546,
+    0,
+    -0.283
+   ],
+   "max": [
+    0.74,
+    0.96,
+    0.275
+   ]
+  },
+  "drawCallsEstimate": 19
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.287,
+    "y": 0.96,
+    "z": 0.557
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "40fedcb7",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.sheep-rig/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

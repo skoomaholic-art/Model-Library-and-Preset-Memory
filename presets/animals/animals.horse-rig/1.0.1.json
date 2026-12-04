@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.horse-rig",
+  "version": "1.0.1",
+  "title": "Лошадь со скелетом, под седлом",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.horse-rig/1.0.1.glb",
+    "sha1": "dd28a44f03c883c966db29fc123e665c3e8a17c2"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals"
+  ],
+  "measured": {
+    "triangles": 7498,
+    "meshes": 33,
+    "size": {
+      "x": 1.037,
+      "y": 2.192,
+      "z": 2.828
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "horse.blanket"
+    },
+    {
+      "slot": "horse.coat"
+    },
+    {
+      "slot": "horse.eye"
+    },
+    {
+      "slot": "horse.hoof"
+    },
+    {
+      "slot": "horse.mane"
+    },
+    {
+      "slot": "horse.metal"
+    },
+    {
+      "slot": "horse.saddle"
+    },
+    {
+      "slot": "horse.tree"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7aac3bc1"
+  },
+  "preview": "previews/animals.horse-rig/1.0.1.jpg",
+  "report": "reports/animals.horse-rig/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 2.62 → 0.24 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

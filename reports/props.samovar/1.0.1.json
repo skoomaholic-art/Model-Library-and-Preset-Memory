@@ -1,0 +1,66 @@
+{
+ "id": "props.samovar",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:32.527196",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 3,
+  "materials": 3,
+  "triangles": 1900,
+  "vertices": 1369,
+  "slots": [
+   "samovar.brass",
+   "samovar.porcelain",
+   "samovar.wood"
+  ],
+  "size": {
+   "x": 0.434,
+   "y": 0.569,
+   "z": 0.421
+  },
+  "box": {
+   "min": [
+    -0.217,
+    0,
+    -0.21
+   ],
+   "max": [
+    0.217,
+    0.569,
+    0.21
+   ]
+  },
+  "drawCallsEstimate": 3
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.434,
+    "y": 0.569,
+    "z": 0.421
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "52b38d56",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.samovar/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

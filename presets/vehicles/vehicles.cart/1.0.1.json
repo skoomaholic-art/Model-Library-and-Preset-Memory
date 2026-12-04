@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.cart",
+  "version": "1.0.1",
+  "title": "Телега на дробинах",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.cart/1.0.1.glb",
+    "sha1": "5d60c0c110bbdb2d036f0534256ca5f29c20ff7f"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 2856,
+    "meshes": 3,
+    "size": {
+      "x": 1.86,
+      "y": 1.348,
+      "z": 4.806
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "cart.iron"
+    },
+    {
+      "slot": "cart.wheel"
+    },
+    {
+      "slot": "cart.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "8b841f56"
+  },
+  "preview": "previews/vehicles.cart/1.0.1.jpg",
+  "report": "reports/vehicles.cart/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.28 → 0.16 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

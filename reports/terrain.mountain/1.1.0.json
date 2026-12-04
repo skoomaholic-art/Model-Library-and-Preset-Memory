@@ -1,0 +1,64 @@
+{
+ "id": "terrain.mountain",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:51.980739",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 532,
+  "vertices": 347,
+  "slots": [],
+  "size": {
+   "x": 148.336,
+   "y": 40,
+   "z": 125.79
+  },
+  "box": {
+   "min": [
+    -67.225,
+    0,
+    -60.794
+   ],
+   "max": [
+    81.111,
+    40,
+    64.996
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 148.336,
+    "y": 40,
+    "z": 125.79
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "d2820763",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/terrain.mountain/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_0: вырожденных граней 28 из 532"
+ ]
+}

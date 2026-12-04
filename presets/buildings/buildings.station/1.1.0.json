@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.station",
+  "version": "1.1.0",
+  "title": "Полустанок-разъезд в степи",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.station/1.1.0.glb",
+    "sha1": "f781ffbb9f89fc324ffeeb84855b90f02dec2e9d"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 2766,
+    "meshes": 9,
+    "size": {
+      "x": 5.4,
+      "y": 3.635,
+      "z": 4.05
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "station.ao"
+    },
+    {
+      "slot": "station.brick"
+    },
+    {
+      "slot": "station.glass"
+    },
+    {
+      "slot": "station.iron"
+    },
+    {
+      "slot": "station.joinery"
+    },
+    {
+      "slot": "station.roof"
+    },
+    {
+      "slot": "station.sign"
+    },
+    {
+      "slot": "station.trim"
+    },
+    {
+      "slot": "station.wall"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7d62011a"
+  },
+  "preview": "previews/buildings.station/1.1.0.jpg",
+  "report": "reports/buildings.station/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.27 → 0.16 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

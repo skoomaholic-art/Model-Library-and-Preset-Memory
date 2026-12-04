@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.yurt",
+  "version": "1.2.0",
+  "title": "Казахская юрта",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.yurt/1.2.0.glb",
+    "sha1": "80c53f69f35b7c9939d843b7f6ee36273205d9cb"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 8150,
+    "meshes": 11,
+    "size": {
+      "x": 6.48,
+      "y": 3.425,
+      "z": 6.48
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "yurt.ao"
+    },
+    {
+      "slot": "yurt.band"
+    },
+    {
+      "slot": "yurt.bau"
+    },
+    {
+      "slot": "yurt.chiy"
+    },
+    {
+      "slot": "yurt.door"
+    },
+    {
+      "slot": "yurt.felt"
+    },
+    {
+      "slot": "yurt.felt-cover"
+    },
+    {
+      "slot": "yurt.ornament"
+    },
+    {
+      "slot": "yurt.rope"
+    },
+    {
+      "slot": "yurt.stone"
+    },
+    {
+      "slot": "yurt.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "15a4d0c1"
+  },
+  "preview": "previews/buildings.yurt/1.2.0.jpg",
+  "report": "reports/buildings.yurt/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: орнамент на поясе, швы войлока, узорные ленты по стене, камни и колышки по низу, разный тон дерева"
+    }
+  ],
+  "previous": "1.0.1"
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.dog-rig",
+  "version": "1.0.1",
+  "title": "Собака-овчарка со скелетом",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.dog-rig/1.0.1.glb",
+    "sha1": "8054aac9b27f3d24f745f803fc7e9033dda8a455"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals"
+  ],
+  "measured": {
+    "triangles": 2018,
+    "meshes": 24,
+    "size": {
+      "x": 0.27,
+      "y": 0.961,
+      "z": 1.422
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "dog.coat"
+    },
+    {
+      "slot": "dog.mouth"
+    },
+    {
+      "slot": "dog.nose"
+    },
+    {
+      "slot": "dog.saddle"
+    },
+    {
+      "slot": "dog.teeth"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "dc3dc99d"
+  },
+  "preview": "previews/animals.dog-rig/1.0.1.jpg",
+  "report": "reports/animals.dog-rig/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.67 → 0.07 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

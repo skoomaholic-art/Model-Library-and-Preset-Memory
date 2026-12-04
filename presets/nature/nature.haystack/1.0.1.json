@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "nature.haystack",
+  "version": "1.0.1",
+  "title": "Стог сена круглый со стожаром",
+  "category": "nature",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/nature.haystack/1.0.1.glb",
+    "sha1": "19ddea73d4dd3906aef87126635acf3a1073de1e"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "nature"
+  ],
+  "measured": {
+    "triangles": 1452,
+    "meshes": 3,
+    "size": {
+      "x": 3.62,
+      "y": 2.902,
+      "z": 3.823
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "haystack.hay"
+    },
+    {
+      "slot": "haystack.poles"
+    },
+    {
+      "slot": "haystack.straw"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d78dc515"
+  },
+  "preview": "previews/nature.haystack/1.0.1.jpg",
+  "report": "reports/nature.haystack/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.20 → 0.07 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

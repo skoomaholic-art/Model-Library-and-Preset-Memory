@@ -1,0 +1,69 @@
+{
+ "id": "props.notebook",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:48.316980",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 784,
+  "vertices": 2352,
+  "slots": [
+   "notebook.cover",
+   "notebook.graphite",
+   "notebook.pages",
+   "notebook.pencil",
+   "notebook.spine",
+   "notebook.wood"
+  ],
+  "size": {
+   "x": 0.146,
+   "y": 0.021,
+   "z": 0.098
+  },
+  "box": {
+   "min": [
+    -0.073,
+    0,
+    -0.049
+   ],
+   "max": [
+    0.073,
+    0.021,
+    0.049
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.146,
+    "y": 0.021,
+    "z": 0.098
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "7640e799",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.notebook/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

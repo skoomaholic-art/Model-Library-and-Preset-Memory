@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicles.il2",
+  "version": "1.1.0",
+  "title": "Штурмовик Ил-2",
+  "category": "vehicles",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/vehicles.il2/1.1.0.glb",
+    "sha1": "011bff02d5deb7b087ebda92eb1cecbf78ddc039"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "vehicles"
+  ],
+  "measured": {
+    "triangles": 5382,
+    "meshes": 5,
+    "size": {
+      "x": 14.56,
+      "y": 4.544,
+      "z": 12.535
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "il2.dark"
+    },
+    {
+      "slot": "il2.decal"
+    },
+    {
+      "slot": "il2.glass"
+    },
+    {
+      "slot": "il2.top"
+    },
+    {
+      "slot": "il2.under"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c998b7a6"
+  },
+  "preview": "previews/vehicles.il2/1.1.0.jpg",
+  "report": "reports/vehicles.il2/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре); файл уменьшен без изменения вида: 0.52 → 0.29 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

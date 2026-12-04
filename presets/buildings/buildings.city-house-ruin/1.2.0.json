@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.city-house-ruin",
+  "version": "1.2.0",
+  "title": "Разбитый четырёхэтажный кирпичный жилой дом",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.city-house-ruin/1.2.0.glb",
+    "sha1": "a20b78792225fa8a6dfaec7b5afa4d736bd1a352"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 13200,
+    "meshes": 8,
+    "size": {
+      "x": 21.6,
+      "y": 14.362,
+      "z": 17.384
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "city-house-ruin.ao"
+    },
+    {
+      "slot": "city-house-ruin.brick"
+    },
+    {
+      "slot": "city-house-ruin.brick-dark"
+    },
+    {
+      "slot": "city-house-ruin.char"
+    },
+    {
+      "slot": "city-house-ruin.concrete"
+    },
+    {
+      "slot": "city-house-ruin.iron"
+    },
+    {
+      "slot": "city-house-ruin.plaster"
+    },
+    {
+      "slot": "city-house-ruin.rubble"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "96e348ad"
+  },
+  "preview": "previews/buildings.city-house-ruin/1.2.0.jpg",
+  "report": "reports/buildings.city-house-ruin/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}

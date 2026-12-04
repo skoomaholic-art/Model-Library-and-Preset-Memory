@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "props.cigarette-pack",
+  "version": "1.1.0",
+  "title": "Пачка махорки и самокрутка",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.cigarette-pack/1.1.0.glb",
+    "sha1": "d90efc748aec2bb8c096b3d87bf232d663089277"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 772,
+    "meshes": 4,
+    "size": {
+      "x": 0.128,
+      "y": 0.034,
+      "z": 0.077
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "cigarette-pack.label"
+    },
+    {
+      "slot": "cigarette-pack.newspaper"
+    },
+    {
+      "slot": "cigarette-pack.paper"
+    },
+    {
+      "slot": "cigarette-pack.tobacco"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "60b8a6ae"
+  },
+  "preview": "previews/props.cigarette-pack/1.1.0.jpg",
+  "report": "reports/props.cigarette-pack/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

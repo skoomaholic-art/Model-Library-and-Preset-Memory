@@ -1,0 +1,68 @@
+{
+ "id": "nature.woodpile",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:52:56.553514",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 5,
+  "triangles": 2478,
+  "vertices": 4698,
+  "slots": [
+   "woodpile.bark",
+   "woodpile.boards",
+   "woodpile.end",
+   "woodpile.fill",
+   "woodpile.split"
+  ],
+  "size": {
+   "x": 2.164,
+   "y": 1.137,
+   "z": 1.38
+  },
+  "box": {
+   "min": [
+    -1.08,
+    -0.002,
+    -0.91
+   ],
+   "max": [
+    1.084,
+    1.135,
+    0.47
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 2.164,
+    "y": 1.137,
+    "z": 1.38
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "5bc31a4b",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/nature.woodpile/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

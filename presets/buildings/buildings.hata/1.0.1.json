@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.hata",
+  "version": "1.0.1",
+  "title": "Украинская хата-мазанка под соломой",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.hata/1.0.1.glb",
+    "sha1": "f46870db787de8317a3648e290dc2bc6ad66b42c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 3434,
+    "meshes": 9,
+    "size": {
+      "x": 11.6,
+      "y": 4.45,
+      "z": 11.6
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "hata.ao"
+    },
+    {
+      "slot": "hata.bounds"
+    },
+    {
+      "slot": "hata.door"
+    },
+    {
+      "slot": "hata.frames"
+    },
+    {
+      "slot": "hata.glass"
+    },
+    {
+      "slot": "hata.prizba"
+    },
+    {
+      "slot": "hata.sticks"
+    },
+    {
+      "slot": "hata.thatch"
+    },
+    {
+      "slot": "hata.wall"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "68dfa8b7"
+  },
+  "preview": "previews/buildings.hata/1.0.1.jpg",
+  "report": "reports/buildings.hata/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.34 → 0.14 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

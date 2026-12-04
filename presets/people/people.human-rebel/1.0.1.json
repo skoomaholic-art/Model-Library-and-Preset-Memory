@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "people.human-rebel",
+  "version": "1.0.1",
+  "title": "Человек: повстанец",
+  "category": "people",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/people.human-rebel/1.0.1.glb",
+    "sha1": "d6bcd7cd3b9312bf204e9f6267303390fed77f02"
+  },
+  "style": "stylized",
+  "tags": [
+    "people",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 1832,
+    "meshes": 20,
+    "size": {
+      "x": 0.547,
+      "y": 1.828,
+      "z": 0.324
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "human.coat.rebel"
+    },
+    {
+      "slot": "human.goggle"
+    },
+    {
+      "slot": "human.hair"
+    },
+    {
+      "slot": "human.pants.rebel"
+    },
+    {
+      "slot": "human.scarf"
+    },
+    {
+      "slot": "human.shirt.rebel"
+    },
+    {
+      "slot": "human.shoe"
+    },
+    {
+      "slot": "human.skin"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d82ea766"
+  },
+  "preview": "previews/people.human-rebel/1.0.1.jpg",
+  "report": "reports/people.human-rebel/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 1.84 → 0.05 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

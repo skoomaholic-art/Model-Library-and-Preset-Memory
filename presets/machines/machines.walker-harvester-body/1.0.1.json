@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "machines.walker-harvester-body",
+  "version": "1.0.1",
+  "title": "Шагоход-сборщик: корпус",
+  "category": "machines",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/machines.walker-harvester-body/1.0.1.glb",
+    "sha1": "5c54353f7dd65fea0eae237eb01f2ce9f8fe729c"
+  },
+  "style": "stylized",
+  "tags": [
+    "machines",
+    "sci-fi"
+  ],
+  "measured": {
+    "triangles": 4056,
+    "meshes": 5,
+    "size": {
+      "x": 6.868,
+      "y": 7.207,
+      "z": 14.157
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "harvester.armor"
+    },
+    {
+      "slot": "harvester.cable"
+    },
+    {
+      "slot": "harvester.eye"
+    },
+    {
+      "slot": "harvester.plate"
+    },
+    {
+      "slot": "harvester.rim"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "f71112f4"
+  },
+  "preview": "previews/machines.walker-harvester-body/1.0.1.jpg",
+  "report": "reports/machines.walker-harvester-body/1.0.1.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "файл уменьшен без изменения вида: 0.30 → 0.09 МБ (убраны копии частей в служебных данных, слиты одинаковые вершины)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

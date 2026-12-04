@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.mill",
+  "version": "1.2.0",
+  "title": "Водяная мельница австрийского хутора: каменный низ",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.mill/1.2.0.glb",
+    "sha1": "ec8a7ef9e0cb790b6f7093756fe8b1a919a8d265"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 24548,
+    "meshes": 8,
+    "size": {
+      "x": 10.525,
+      "y": 9.212,
+      "z": 11.441
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "mill.ao"
+    },
+    {
+      "slot": "mill.boards"
+    },
+    {
+      "slot": "mill.iron"
+    },
+    {
+      "slot": "mill.roof"
+    },
+    {
+      "slot": "mill.sacks"
+    },
+    {
+      "slot": "mill.stone"
+    },
+    {
+      "slot": "mill.timber"
+    },
+    {
+      "slot": "mill.water"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "de936cf2"
+  },
+  "preview": "previews/buildings.mill/1.2.0.jpg",
+  "report": "reports/buildings.mill/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "buildings.station",
+ "version": "1.2.0",
+ "date": "2026-12-05T01:50:24.570067",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 9,
+  "materials": 9,
+  "triangles": 6310,
+  "vertices": 11197,
+  "slots": [
+   "station.ao",
+   "station.brick",
+   "station.glass",
+   "station.iron",
+   "station.joinery",
+   "station.roof",
+   "station.sign",
+   "station.trim",
+   "station.wall"
+  ],
+  "size": {
+   "x": 5.4,
+   "y": 3.635,
+   "z": 4.05
+  },
+  "box": {
+   "min": [
+    -2.7,
+    -0.005,
+    -2.025
+   ],
+   "max": [
+    2.7,
+    3.63,
+    2.025
+   ]
+  },
+  "drawCallsEstimate": 9
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 5.4,
+    "y": 3.635,
+    "z": 4.05
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "40a435dc",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.station/1.2.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_6: вырожденных граней 20 из 208"
+ ]
+}

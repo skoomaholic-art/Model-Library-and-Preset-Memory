@@ -1,0 +1,75 @@
+{
+ "id": "people.fantasy-class-rogue",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:18.259200",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 30,
+  "materials": 12,
+  "triangles": 3144,
+  "vertices": 2610,
+  "slots": [
+   "dnd.fig.cloth.cloak",
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.592,
+   "y": 1.761,
+   "z": 0.667
+  },
+  "box": {
+   "min": [
+    -0.296,
+    -0.0,
+    -0.32
+   ],
+   "max": [
+    0.296,
+    1.761,
+    0.347
+   ]
+  },
+  "drawCallsEstimate": 30
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.592,
+    "y": 1.761,
+    "z": 0.667
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "f69f77e9",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-rogue/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

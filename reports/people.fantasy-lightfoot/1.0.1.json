@@ -1,0 +1,72 @@
+{
+ "id": "people.fantasy-lightfoot",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:22.661330",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 24,
+  "materials": 9,
+  "triangles": 3648,
+  "vertices": 2941,
+  "slots": [
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.top",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.leather.belt",
+   "dnd.fig.lightfoot.skin",
+   "dnd.fig.lip",
+   "dnd.fig.metal.gold"
+  ],
+  "size": {
+   "x": 0.236,
+   "y": 0.97,
+   "z": 0.255
+  },
+  "box": {
+   "min": [
+    -0.119,
+    -0.002,
+    -0.113
+   ],
+   "max": [
+    0.117,
+    0.968,
+    0.142
+   ]
+  },
+  "drawCallsEstimate": 24
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.236,
+    "y": 0.97,
+    "z": 0.255
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e7c6338d",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-lightfoot/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

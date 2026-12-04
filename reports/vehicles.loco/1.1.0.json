@@ -1,0 +1,72 @@
+{
+ "id": "vehicles.loco",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:53:02.163424",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 7,
+  "materials": 7,
+  "triangles": 13250,
+  "vertices": 17932,
+  "slots": [
+   "loco.black",
+   "loco.coal",
+   "loco.decal",
+   "loco.glass",
+   "loco.lamp",
+   "loco.red",
+   "loco.steel"
+  ],
+  "size": {
+   "x": 21.01,
+   "y": 4.89,
+   "z": 3.15
+  },
+  "box": {
+   "min": [
+    -6.645,
+    -0.04,
+    -1.575
+   ],
+   "max": [
+    14.365,
+    4.85,
+    1.575
+   ]
+  },
+  "drawCallsEstimate": 7
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 21.01,
+    "y": 4.89,
+    "z": 3.15
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a52da738",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.loco/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.04)"
+ ],
+ "warnings": []
+}

@@ -1,0 +1,72 @@
+{
+ "id": "buildings.hata",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:10.298299",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 9,
+  "materials": 9,
+  "triangles": 3434,
+  "vertices": 3484,
+  "slots": [
+   "hata.ao",
+   "hata.bounds",
+   "hata.door",
+   "hata.frames",
+   "hata.glass",
+   "hata.prizba",
+   "hata.sticks",
+   "hata.thatch",
+   "hata.wall"
+  ],
+  "size": {
+   "x": 11.6,
+   "y": 4.45,
+   "z": 11.6
+  },
+  "box": {
+   "min": [
+    -5.8,
+    -0.0,
+    -5.8
+   ],
+   "max": [
+    5.8,
+    4.45,
+    5.8
+   ]
+  },
+  "drawCallsEstimate": 9
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 11.6,
+    "y": 4.45,
+    "z": 11.6
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "68dfa8b7",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.hata/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

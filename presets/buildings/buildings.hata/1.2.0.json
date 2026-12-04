@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.hata",
+  "version": "1.2.0",
+  "title": "Украинская хата-мазанка под соломой",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.hata/1.2.0.glb",
+    "sha1": "8e7a62849c4d88e416c07d8c417acf6665951389"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 4464,
+    "meshes": 9,
+    "size": {
+      "x": 11.6,
+      "y": 4.45,
+      "z": 11.6
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "hata.ao"
+    },
+    {
+      "slot": "hata.bounds"
+    },
+    {
+      "slot": "hata.door"
+    },
+    {
+      "slot": "hata.frames"
+    },
+    {
+      "slot": "hata.glass"
+    },
+    {
+      "slot": "hata.prizba"
+    },
+    {
+      "slot": "hata.sticks"
+    },
+    {
+      "slot": "hata.thatch"
+    },
+    {
+      "slot": "hata.wall"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6df53e52"
+  },
+  "preview": "previews/buildings.hata/1.2.0.jpg",
+  "report": "reports/buildings.hata/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}

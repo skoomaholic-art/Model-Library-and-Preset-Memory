@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.station",
+  "version": "1.2.0",
+  "title": "Полустанок-разъезд в степи",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.station/1.2.0.glb",
+    "sha1": "8da40aa5d5dc860b313f188dadabe73ad09bae73"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 6310,
+    "meshes": 9,
+    "size": {
+      "x": 5.4,
+      "y": 3.635,
+      "z": 4.05
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "station.ao"
+    },
+    {
+      "slot": "station.brick"
+    },
+    {
+      "slot": "station.glass"
+    },
+    {
+      "slot": "station.iron"
+    },
+    {
+      "slot": "station.joinery"
+    },
+    {
+      "slot": "station.roof"
+    },
+    {
+      "slot": "station.sign"
+    },
+    {
+      "slot": "station.trim"
+    },
+    {
+      "slot": "station.wall"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "40a435dc"
+  },
+  "preview": "previews/buildings.station/1.2.0.jpg",
+  "report": "reports/buildings.station/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.1.0"
+}

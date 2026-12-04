@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.yurt-simple",
+  "version": "1.2.0",
+  "title": "Юрта (упрощённая)",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.yurt-simple/1.2.0.glb",
+    "sha1": "b762b6b8c6f11ab34a2b536dfff092bdacbb63ac"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 918,
+    "meshes": 21,
+    "size": {
+      "x": 6.48,
+      "y": 2.996,
+      "z": 6.48
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "5ab44195"
+  },
+  "preview": "previews/buildings.yurt-simple/1.2.0.jpg",
+  "report": "reports/buildings.yurt-simple/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.0"
+}

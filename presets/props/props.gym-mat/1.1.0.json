@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "props.gym-mat",
+  "version": "1.1.0",
+  "title": "Мат спортивный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.gym-mat/1.1.0.glb",
+    "sha1": "d4f3a6e0c9ef6b293329313a08b3caaf8dde5c34"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "props"
+  ],
+  "measured": {
+    "triangles": 80,
+    "meshes": 1,
+    "size": {
+      "x": 2.006,
+      "y": 0.102,
+      "z": 2.006
+    },
+    "date": "2026-12-03"
+  },
+  "slots": [
+    {
+      "slot": "box.mat"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "ed17edd9"
+  },
+  "preview": "previews/props.gym-mat/1.1.0.jpg",
+  "report": "reports/props.gym-mat/1.1.0.json",
+  "status": "approved",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pass",
+    "date": "2026-12-03"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "action": "improve",
+      "by": "claude",
+      "note": "вернул цвета частям, которые были белыми (цвет держался на картинке-фактуре)"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "status:approved",
+      "by": "owner",
+      "note": ""
+    }
+  ],
+  "previous": "1.0.0"
+}

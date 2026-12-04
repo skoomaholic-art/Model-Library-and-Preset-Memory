@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.church",
+  "version": "1.2.0",
+  "title": "Сельская церковь-капелла",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.church/1.2.0.glb",
+    "sha1": "09a5d5b892881d99f7dc5056d72fe48847749707"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 20666,
+    "meshes": 7,
+    "size": {
+      "x": 14.45,
+      "y": 11.08,
+      "z": 7.257
+    },
+    "date": "2026-12-05"
+  },
+  "slots": [
+    {
+      "slot": "church.copper"
+    },
+    {
+      "slot": "church.glass"
+    },
+    {
+      "slot": "church.iron"
+    },
+    {
+      "slot": "church.plaster"
+    },
+    {
+      "slot": "church.roof"
+    },
+    {
+      "slot": "church.stone"
+    },
+    {
+      "slot": "church.wood"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "f784e6f4"
+  },
+  "preview": "previews/buildings.church/1.2.0.jpg",
+  "report": "reports/buildings.church/1.2.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-05"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "action": "improve",
+      "by": "claude",
+      "note": "проработка: кладка отдельными камнями и кирпичами, кровля рядами гонта и черепицы, фальцы на железных крышах, доски на щитах и полах, разный тон дерева, камня и кровли"
+    }
+  ],
+  "previous": "1.0.1"
+}

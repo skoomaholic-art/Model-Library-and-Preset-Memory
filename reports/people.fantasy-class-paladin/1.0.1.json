@@ -1,0 +1,76 @@
+{
+ "id": "people.fantasy-class-paladin",
+ "version": "1.0.1",
+ "date": "2026-12-03T11:53:17.526137",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 33,
+  "materials": 13,
+  "triangles": 4016,
+  "vertices": 3273,
+  "slots": [
+   "dnd.fig.armor.plate",
+   "dnd.fig.cloth.pants",
+   "dnd.fig.cloth.tabard",
+   "dnd.fig.eye",
+   "dnd.fig.eye.white",
+   "dnd.fig.hair",
+   "dnd.fig.human.skin",
+   "dnd.fig.leather.belt",
+   "dnd.fig.leather.boot",
+   "dnd.fig.lip",
+   "dnd.fig.metal",
+   "dnd.fig.metal.gold",
+   "dnd.fig.wood.shield"
+  ],
+  "size": {
+   "x": 0.619,
+   "y": 1.742,
+   "z": 1.147
+  },
+  "box": {
+   "min": [
+    -0.294,
+    -0.0,
+    -0.285
+   ],
+   "max": [
+    0.325,
+    1.741,
+    0.863
+   ]
+  },
+  "drawCallsEstimate": 33
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.619,
+    "y": 1.742,
+    "z": 1.147
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c4caa3ff",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/people.fantasy-class-paladin/1.0.1.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

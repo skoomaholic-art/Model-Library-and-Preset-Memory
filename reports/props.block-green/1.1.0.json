@@ -1,0 +1,66 @@
+{
+ "id": "props.block-green",
+ "version": "1.1.0",
+ "date": "2026-12-03T11:11:56.480982",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 56,
+  "vertices": 168,
+  "slots": [
+   "box.green"
+  ],
+  "size": {
+   "x": 1.006,
+   "y": 1,
+   "z": 1.006
+  },
+  "box": {
+   "min": [
+    -0.503,
+    -0.5,
+    -0.503
+   ],
+   "max": [
+    0.503,
+    0.5,
+    0.503
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.006,
+    "y": 1,
+    "z": 1.006
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "e387d1d6",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.block-green/1.1.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.5)"
+ ],
+ "warnings": []
+}
