@@ -1,0 +1,64 @@
+{
+ "id": "props.mine-lantern",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:26.502094",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 9,
+  "materials": 2,
+  "triangles": 176,
+  "vertices": 242,
+  "slots": [
+   "mine.iron"
+  ],
+  "size": {
+   "x": 0.566,
+   "y": 0.728,
+   "z": 0.566
+  },
+  "box": {
+   "min": [
+    -0.283,
+    -0.02,
+    -0.283
+   ],
+   "max": [
+    0.283,
+    0.708,
+    0.283
+   ]
+  },
+  "drawCallsEstimate": 9
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.566,
+    "y": 0.728,
+    "z": 0.566
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "fce67d80",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.mine-lantern/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

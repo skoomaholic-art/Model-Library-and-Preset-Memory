@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-15",
   "engineMin": "2.0.0",
   "models": [
     {
@@ -95,6 +95,26 @@
       "generator": "import.glb@1.0.0",
       "triangles": 7498,
       "preview": "previews/animals.horse-rig/1.0.0.jpg"
+    },
+    {
+      "id": "animals.mole-miner-rig",
+      "version": "1.0.0",
+      "title": "Крот-шахтёр со скелетом",
+      "category": "animals",
+      "status": "review",
+      "path": "presets/animals/animals.mole-miner-rig/1.0.0.json",
+      "tags": [
+        "animals",
+        "character",
+        "rig",
+        "mine",
+        "fantasy",
+        "dynamic"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1878,
+      "preview": "previews/animals.mole-miner-rig/1.0.0.jpg"
     },
     {
       "id": "animals.sheep-rig",
@@ -473,6 +493,45 @@
       "generator": "import.glb@1.0.0",
       "triangles": 9272,
       "preview": "previews/buildings.mill/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.mine-headframe",
+      "version": "1.0.0",
+      "title": "Шахтный подъёмник с клетью",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.mine-headframe/1.0.0.json",
+      "tags": [
+        "buildings",
+        "mine",
+        "lift",
+        "outdoor",
+        "indoor",
+        "cover:three-quarter"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1772,
+      "preview": "previews/buildings.mine-headframe/1.0.0.jpg"
+    },
+    {
+      "id": "buildings.mine-timber-frame",
+      "version": "1.0.0",
+      "title": "Деревянная крепь: рама",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.mine-timber-frame/1.0.0.json",
+      "tags": [
+        "buildings",
+        "mine",
+        "wood",
+        "tunnel",
+        "passable:yes"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 60,
+      "preview": "previews/buildings.mine-timber-frame/1.0.0.jpg"
     },
     {
       "id": "buildings.office-nkvd",
@@ -880,6 +939,26 @@
       "preview": "previews/buildings.wire-fence/1.0.0.jpg"
     },
     {
+      "id": "buildings.wooden-platform-stairs",
+      "version": "1.0.0",
+      "title": "Деревянный помост с лестницей и навесом",
+      "category": "buildings",
+      "status": "review",
+      "path": "presets/buildings/buildings.wooden-platform-stairs/1.0.0.json",
+      "tags": [
+        "buildings",
+        "mine",
+        "wood",
+        "outdoor",
+        "indoor",
+        "cover:half"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1504,
+      "preview": "previews/buildings.wooden-platform-stairs/1.0.0.jpg"
+    },
+    {
       "id": "buildings.yurt",
       "version": "1.0.0",
       "title": "Казахская юрта",
@@ -1064,6 +1143,24 @@
       "generator": "import.glb@1.0.0",
       "triangles": 2112,
       "preview": "previews/machines.assault-machine/1.0.0.jpg"
+    },
+    {
+      "id": "machines.mine-winch",
+      "version": "1.0.0",
+      "title": "Лебёдка с барабаном",
+      "category": "machines",
+      "status": "review",
+      "path": "presets/machines/machines.mine-winch/1.0.0.json",
+      "tags": [
+        "machines",
+        "mine",
+        "lift",
+        "cover:half"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1324,
+      "preview": "previews/machines.mine-winch/1.0.0.jpg"
     },
     {
       "id": "machines.press-crusher",
@@ -2971,6 +3068,24 @@
       "preview": "previews/props.kerosene-can/1.0.0.jpg"
     },
     {
+      "id": "props.ladder-wooden",
+      "version": "1.0.0",
+      "title": "Лестница деревянная 2,4 м",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.ladder-wooden/1.0.0.json",
+      "tags": [
+        "props",
+        "wood",
+        "ladder",
+        "cover:none"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 96,
+      "preview": "previews/props.ladder-wooden/1.0.0.jpg"
+    },
+    {
       "id": "props.lamp-kerosene",
       "version": "1.0.0",
       "title": "Керосиновый фонарь «Летучая мышь»",
@@ -3029,6 +3144,24 @@
       "generator": "import.glb@1.0.0",
       "triangles": 724,
       "preview": "previews/props.mess-tin/1.0.0.jpg"
+    },
+    {
+      "id": "props.mine-lantern",
+      "version": "1.0.0",
+      "title": "Шахтный фонарь",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.mine-lantern/1.0.0.json",
+      "tags": [
+        "props",
+        "light",
+        "mine",
+        "cover:none"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 176,
+      "preview": "previews/props.mine-lantern/1.0.0.jpg"
     },
     {
       "id": "props.mine-tm",
@@ -3121,6 +3254,25 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1260,
       "preview": "previews/props.radio/1.0.0.jpg"
+    },
+    {
+      "id": "props.rail-switch-lever",
+      "version": "1.0.0",
+      "title": "Рычаг стрелочного перевода",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.rail-switch-lever/1.0.0.json",
+      "tags": [
+        "props",
+        "rail",
+        "mine",
+        "cover:none",
+        "passable:no"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 220,
+      "preview": "previews/props.rail-switch-lever/1.0.0.jpg"
     },
     {
       "id": "props.ration-tin",
@@ -3652,6 +3804,25 @@
       "preview": "previews/terrain.mountain/1.0.0.jpg"
     },
     {
+      "id": "terrain.narrow-gauge-rails",
+      "version": "1.0.0",
+      "title": "Узкоколейка: прямой участок 6 м",
+      "category": "terrain",
+      "status": "review",
+      "path": "presets/terrain/terrain.narrow-gauge-rails/1.0.0.json",
+      "tags": [
+        "terrain",
+        "rail",
+        "mine",
+        "passable:yes",
+        "cover:none"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 2412,
+      "preview": "previews/terrain.narrow-gauge-rails/1.0.0.jpg"
+    },
+    {
       "id": "terrain.rock-snow",
       "version": "1.0.0",
       "title": "Камень в снегу",
@@ -3923,6 +4094,26 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1100,
       "preview": "previews/vehicles.locomotive-simple/1.0.0.jpg"
+    },
+    {
+      "id": "vehicles.mine-cart",
+      "version": "1.0.0",
+      "title": "Шахтная вагонетка с рудой",
+      "category": "vehicles",
+      "status": "review",
+      "path": "presets/vehicles/vehicles.mine-cart/1.0.0.json",
+      "tags": [
+        "vehicles",
+        "mine",
+        "rail",
+        "outdoor",
+        "indoor",
+        "cover:half"
+      ],
+      "style": "stylized",
+      "generator": "import.glb@1.0.0",
+      "triangles": 608,
+      "preview": "previews/vehicles.mine-cart/1.0.0.jpg"
     },
     {
       "id": "vehicles.opel-blitz",

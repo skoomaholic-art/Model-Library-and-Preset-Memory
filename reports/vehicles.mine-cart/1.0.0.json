@@ -1,0 +1,68 @@
+{
+ "id": "vehicles.mine-cart",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:24.589859",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 6,
+  "materials": 6,
+  "triangles": 608,
+  "vertices": 1824,
+  "slots": [
+   "mine.gold",
+   "mine.iron",
+   "mine.metal",
+   "mine.ore",
+   "mine.woodDark"
+  ],
+  "size": {
+   "x": 1.12,
+   "y": 1.22,
+   "z": 1.44
+  },
+  "box": {
+   "min": [
+    -0.56,
+    0,
+    -0.72
+   ],
+   "max": [
+    0.56,
+    1.22,
+    0.72
+   ]
+  },
+  "drawCallsEstimate": 6
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.12,
+    "y": 1.22,
+    "z": 1.44
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "dd0caa2a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/vehicles.mine-cart/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

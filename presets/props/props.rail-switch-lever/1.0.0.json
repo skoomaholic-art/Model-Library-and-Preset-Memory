@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "props.rail-switch-lever",
+  "version": "1.0.0",
+  "title": "Рычаг стрелочного перевода",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.rail-switch-lever/1.0.0.glb",
+    "sha1": "d0a7cc45ab30c3eb94fff64ee161c593bafd1762"
+  },
+  "style": "stylized",
+  "tags": [
+    "props",
+    "rail",
+    "mine",
+    "cover:none",
+    "passable:no"
+  ],
+  "measured": {
+    "triangles": 220,
+    "meshes": 5,
+    "size": {
+      "x": 0.927,
+      "y": 1.302,
+      "z": 0.45
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.iron"
+    },
+    {
+      "slot": "mine.metal"
+    },
+    {
+      "slot": "mine.wood"
+    },
+    {
+      "slot": "mine.woodDark"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "b52472ee"
+  },
+  "preview": "previews/props.rail-switch-lever/1.0.0.jpg",
+  "report": "reports/props.rail-switch-lever/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

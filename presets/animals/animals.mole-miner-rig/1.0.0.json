@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.mole-miner-rig",
+  "version": "1.0.0",
+  "title": "Крот-шахтёр со скелетом",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.mole-miner-rig/1.0.0.glb",
+    "sha1": "18d28e68738d7fbffe26cfe062308dcd346bbec7"
+  },
+  "style": "stylized",
+  "tags": [
+    "animals",
+    "character",
+    "rig",
+    "mine",
+    "fantasy",
+    "dynamic"
+  ],
+  "measured": {
+    "triangles": 1878,
+    "meshes": 27,
+    "size": {
+      "x": 0.8,
+      "y": 1.305,
+      "z": 1.218
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.iron"
+    },
+    {
+      "slot": "mine.wood"
+    },
+    {
+      "slot": "mole.belt"
+    },
+    {
+      "slot": "mole.boot"
+    },
+    {
+      "slot": "mole.fur"
+    },
+    {
+      "slot": "mole.helmet"
+    },
+    {
+      "slot": "mole.nose"
+    },
+    {
+      "slot": "mole.pants"
+    },
+    {
+      "slot": "mole.paw"
+    },
+    {
+      "slot": "mole.shirt"
+    },
+    {
+      "slot": "mole.snout"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "6356466e"
+  },
+  "preview": "previews/animals.mole-miner-rig/1.0.0.jpg",
+  "report": "reports/animals.mole-miner-rig/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

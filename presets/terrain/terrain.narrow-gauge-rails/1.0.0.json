@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "terrain.narrow-gauge-rails",
+  "version": "1.0.0",
+  "title": "Узкоколейка: прямой участок 6 м",
+  "category": "terrain",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/terrain.narrow-gauge-rails/1.0.0.glb",
+    "sha1": "a08c2f96d6aa7d189392e1baa97488e5640108fb"
+  },
+  "style": "stylized",
+  "tags": [
+    "terrain",
+    "rail",
+    "mine",
+    "passable:yes",
+    "cover:none"
+  ],
+  "measured": {
+    "triangles": 2412,
+    "meshes": 15,
+    "size": {
+      "x": 1.9,
+      "y": 0.225,
+      "z": 6.018
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.ballast"
+    },
+    {
+      "slot": "mine.iron"
+    },
+    {
+      "slot": "mine.rail"
+    },
+    {
+      "slot": "mine.woodDark"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "a21106f4"
+  },
+  "preview": "previews/terrain.narrow-gauge-rails/1.0.0.jpg",
+  "report": "reports/terrain.narrow-gauge-rails/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

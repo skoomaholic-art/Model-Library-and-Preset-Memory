@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "props.mine-lantern",
+  "version": "1.0.0",
+  "title": "Шахтный фонарь",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.mine-lantern/1.0.0.glb",
+    "sha1": "e48bb72ab25bd1873cddf6d8709c19271e88eb76"
+  },
+  "style": "stylized",
+  "tags": [
+    "props",
+    "light",
+    "mine",
+    "cover:none"
+  ],
+  "measured": {
+    "triangles": 176,
+    "meshes": 9,
+    "size": {
+      "x": 0.566,
+      "y": 0.728,
+      "z": 0.566
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.iron"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "fce67d80"
+  },
+  "preview": "previews/props.mine-lantern/1.0.0.jpg",
+  "report": "reports/props.mine-lantern/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}
