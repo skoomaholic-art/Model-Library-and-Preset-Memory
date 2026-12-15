@@ -1,0 +1,65 @@
+{
+ "id": "props.ladder-wooden",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:27.569264",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 96,
+  "vertices": 288,
+  "slots": [
+   "mine.wood",
+   "mine.woodLight"
+  ],
+  "size": {
+   "x": 0.68,
+   "y": 2.4,
+   "z": 0.08
+  },
+  "box": {
+   "min": [
+    -0.34,
+    -0.0,
+    -0.04
+   ],
+   "max": [
+    0.34,
+    2.4,
+    0.04
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.68,
+    "y": 2.4,
+    "z": 0.08
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "7ff355bd",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.ladder-wooden/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

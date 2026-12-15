@@ -1,0 +1,66 @@
+{
+ "id": "machines.mine-winch",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:25.758538",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 13,
+  "materials": 3,
+  "triangles": 1324,
+  "vertices": 1050,
+  "slots": [
+   "mine.iron",
+   "mine.metal",
+   "mine.rope"
+  ],
+  "size": {
+   "x": 1.6,
+   "y": 1.582,
+   "z": 1.276
+  },
+  "box": {
+   "min": [
+    -0.8,
+    -0.005,
+    -0.638
+   ],
+   "max": [
+    0.8,
+    1.577,
+    0.638
+   ]
+  },
+  "drawCallsEstimate": 13
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 1.6,
+    "y": 1.582,
+    "z": 1.276
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "027297c4",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/machines.mine-winch/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

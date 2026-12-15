@@ -1,0 +1,77 @@
+{
+ "id": "animals.mole-miner-rig",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:24.158078",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 27,
+  "materials": 13,
+  "triangles": 1878,
+  "vertices": 1651,
+  "slots": [
+   "mine.iron",
+   "mine.wood",
+   "mole.belt",
+   "mole.boot",
+   "mole.fur",
+   "mole.helmet",
+   "mole.nose",
+   "mole.pants",
+   "mole.paw",
+   "mole.shirt",
+   "mole.snout"
+  ],
+  "size": {
+   "x": 0.8,
+   "y": 1.305,
+   "z": 1.218
+  },
+  "box": {
+   "min": [
+    -0.4,
+    0.015,
+    -0.335
+   ],
+   "max": [
+    0.4,
+    1.32,
+    0.883
+   ]
+  },
+  "drawCallsEstimate": 27
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.8,
+    "y": 1.305,
+    "z": 1.218
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "6356466e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.mole-miner-rig/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "mesh_4: вырожденных граней 28 из 168",
+  "mesh_5: вырожденных граней 14 из 112"
+ ]
+}

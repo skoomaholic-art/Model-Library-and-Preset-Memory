@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.mine-headframe",
+  "version": "1.0.0",
+  "title": "Шахтный подъёмник с клетью",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.mine-headframe/1.0.0.glb",
+    "sha1": "774fd43072ea0ddd9cd87b2719883b4288d5423e"
+  },
+  "style": "stylized",
+  "tags": [
+    "buildings",
+    "mine",
+    "lift",
+    "outdoor",
+    "indoor",
+    "cover:three-quarter"
+  ],
+  "measured": {
+    "triangles": 1772,
+    "meshes": 29,
+    "size": {
+      "x": 3.6,
+      "y": 8.632,
+      "z": 2.8
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.iron"
+    },
+    {
+      "slot": "mine.metal"
+    },
+    {
+      "slot": "mine.wood"
+    },
+    {
+      "slot": "mine.woodDark"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "3287abbb"
+  },
+  "preview": "previews/buildings.mine-headframe/1.0.0.jpg",
+  "report": "reports/buildings.mine-headframe/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

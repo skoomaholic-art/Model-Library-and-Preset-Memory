@@ -1,0 +1,69 @@
+{
+ "id": "buildings.wooden-platform-stairs",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:26.156000",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 14,
+  "materials": 5,
+  "triangles": 1504,
+  "vertices": 4206,
+  "slots": [
+   "mine.iron",
+   "mine.wood",
+   "mine.woodDark",
+   "mine.woodLight"
+  ],
+  "size": {
+   "x": 7.8,
+   "y": 5.102,
+   "z": 5.33
+  },
+  "box": {
+   "min": [
+    -3.9,
+    -0.052,
+    -1.85
+   ],
+   "max": [
+    3.9,
+    5.05,
+    3.48
+   ]
+  },
+  "drawCallsEstimate": 14
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 7.8,
+    "y": 5.102,
+    "z": 5.33
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "aed24add",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.wooden-platform-stairs/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.052)"
+ ],
+ "warnings": []
+}

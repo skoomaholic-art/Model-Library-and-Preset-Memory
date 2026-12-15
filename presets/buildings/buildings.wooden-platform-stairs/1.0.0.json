@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.wooden-platform-stairs",
+  "version": "1.0.0",
+  "title": "Деревянный помост с лестницей и навесом",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.wooden-platform-stairs/1.0.0.glb",
+    "sha1": "3d20767a86cbc3c6061f549543a0fcf552e45785"
+  },
+  "style": "stylized",
+  "tags": [
+    "buildings",
+    "mine",
+    "wood",
+    "outdoor",
+    "indoor",
+    "cover:half"
+  ],
+  "measured": {
+    "triangles": 1504,
+    "meshes": 14,
+    "size": {
+      "x": 7.8,
+      "y": 5.102,
+      "z": 5.33
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.iron"
+    },
+    {
+      "slot": "mine.wood"
+    },
+    {
+      "slot": "mine.woodDark"
+    },
+    {
+      "slot": "mine.woodLight"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "aed24add"
+  },
+  "preview": "previews/buildings.wooden-platform-stairs/1.0.0.jpg",
+  "report": "reports/buildings.wooden-platform-stairs/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

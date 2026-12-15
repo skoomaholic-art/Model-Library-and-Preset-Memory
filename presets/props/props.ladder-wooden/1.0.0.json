@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "props.ladder-wooden",
+  "version": "1.0.0",
+  "title": "Лестница деревянная 2,4 м",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.ladder-wooden/1.0.0.glb",
+    "sha1": "48c736775cbb5125d108f562517b61bee8abe2ae"
+  },
+  "style": "stylized",
+  "tags": [
+    "props",
+    "wood",
+    "ladder",
+    "cover:none"
+  ],
+  "measured": {
+    "triangles": 96,
+    "meshes": 2,
+    "size": {
+      "x": 0.68,
+      "y": 2.4,
+      "z": 0.08
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.wood"
+    },
+    {
+      "slot": "mine.woodLight"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "7ff355bd"
+  },
+  "preview": "previews/props.ladder-wooden/1.0.0.jpg",
+  "report": "reports/props.ladder-wooden/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

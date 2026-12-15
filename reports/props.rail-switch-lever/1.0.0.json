@@ -1,0 +1,67 @@
+{
+ "id": "props.rail-switch-lever",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:24.972382",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 5,
+  "materials": 4,
+  "triangles": 220,
+  "vertices": 239,
+  "slots": [
+   "mine.iron",
+   "mine.metal",
+   "mine.wood",
+   "mine.woodDark"
+  ],
+  "size": {
+   "x": 0.927,
+   "y": 1.302,
+   "z": 0.45
+  },
+  "box": {
+   "min": [
+    -0.35,
+    0,
+    -0.225
+   ],
+   "max": [
+    0.577,
+    1.302,
+    0.225
+   ]
+  },
+  "drawCallsEstimate": 5
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.927,
+    "y": 1.302,
+    "z": 0.45
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b52472ee",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.rail-switch-lever/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

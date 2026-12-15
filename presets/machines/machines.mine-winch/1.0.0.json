@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "machines.mine-winch",
+  "version": "1.0.0",
+  "title": "Лебёдка с барабаном",
+  "category": "machines",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/machines.mine-winch/1.0.0.glb",
+    "sha1": "f142caeaa3baf98032a05cf677bcf72efb3ee342"
+  },
+  "style": "stylized",
+  "tags": [
+    "machines",
+    "mine",
+    "lift",
+    "cover:half"
+  ],
+  "measured": {
+    "triangles": 1324,
+    "meshes": 13,
+    "size": {
+      "x": 1.6,
+      "y": 1.582,
+      "z": 1.276
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.iron"
+    },
+    {
+      "slot": "mine.metal"
+    },
+    {
+      "slot": "mine.rope"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "027297c4"
+  },
+  "preview": "previews/machines.mine-winch/1.0.0.jpg",
+  "report": "reports/machines.mine-winch/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

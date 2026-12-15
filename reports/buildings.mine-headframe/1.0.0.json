@@ -1,0 +1,67 @@
+{
+ "id": "buildings.mine-headframe",
+ "version": "1.0.0",
+ "date": "2026-12-16T02:15:25.353649",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 29,
+  "materials": 4,
+  "triangles": 1772,
+  "vertices": 3816,
+  "slots": [
+   "mine.iron",
+   "mine.metal",
+   "mine.wood",
+   "mine.woodDark"
+  ],
+  "size": {
+   "x": 3.6,
+   "y": 8.632,
+   "z": 2.8
+  },
+  "box": {
+   "min": [
+    -1.8,
+    -0.0,
+    -1.4
+   ],
+   "max": [
+    1.8,
+    8.632,
+    1.4
+   ]
+  },
+  "drawCallsEstimate": 29
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 3.6,
+    "y": 8.632,
+    "z": 2.8
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "3287abbb",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.mine-headframe/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

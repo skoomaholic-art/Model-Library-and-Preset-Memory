@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.mine-timber-frame",
+  "version": "1.0.0",
+  "title": "Деревянная крепь: рама",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.mine-timber-frame/1.0.0.glb",
+    "sha1": "1679d39d01c0a147a130c8fe38c8cee7f734b26c"
+  },
+  "style": "stylized",
+  "tags": [
+    "buildings",
+    "mine",
+    "wood",
+    "tunnel",
+    "passable:yes"
+  ],
+  "measured": {
+    "triangles": 60,
+    "meshes": 2,
+    "size": {
+      "x": 3.1,
+      "y": 3.06,
+      "z": 0.39
+    },
+    "date": "2026-12-16"
+  },
+  "slots": [
+    {
+      "slot": "mine.wood"
+    },
+    {
+      "slot": "mine.woodDark"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "225e3623"
+  },
+  "preview": "previews/buildings.mine-timber-frame/1.0.0.jpg",
+  "report": "reports/buildings.mine-timber-frame/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-16"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}
