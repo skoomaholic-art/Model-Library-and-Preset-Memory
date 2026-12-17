@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.grenade-flashbang",
+  "version": "1.0.0",
+  "title": "Граната светошумовая",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.grenade-flashbang/1.0.0.glb",
+    "sha1": "7e8e4e57a8e3f9667c27efb8b379f145ca57c439"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons",
+    "grenade",
+    "modern"
+  ],
+  "measured": {
+    "triangles": 96,
+    "meshes": 1,
+    "size": {
+      "x": 0.06,
+      "y": 0.137,
+      "z": 0.06
+    },
+    "date": "2026-12-17"
+  },
+  "slots": [
+    {
+      "slot": "weapons_grenade_flashbang.body"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "4804b4e5"
+  },
+  "preview": "previews/weapons.grenade-flashbang/1.0.0.jpg",
+  "report": "reports/weapons.grenade-flashbang/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-17"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

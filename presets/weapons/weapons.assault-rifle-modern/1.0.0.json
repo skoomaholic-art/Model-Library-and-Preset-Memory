@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.assault-rifle-modern",
+  "version": "1.0.0",
+  "title": "Автомат современный с коллиматором и фонарём",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.assault-rifle-modern/1.0.0.glb",
+    "sha1": "8c6ea4d075aa77dadf2e6534b9bdf2b2aa39ec7c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons",
+    "firearm",
+    "rifle",
+    "modern"
+  ],
+  "measured": {
+    "triangles": 1350,
+    "meshes": 1,
+    "size": {
+      "x": 0.893,
+      "y": 0.26,
+      "z": 0.068
+    },
+    "date": "2026-12-17"
+  },
+  "slots": [
+    {
+      "slot": "assault_rifle_modern.body"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "0c676457"
+  },
+  "preview": "previews/weapons.assault-rifle-modern/1.0.0.jpg",
+  "report": "reports/weapons.assault-rifle-modern/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-17"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

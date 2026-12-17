@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.marksman-rifle",
+  "version": "1.0.0",
+  "title": "Снайперская винтовка с оптикой и сошками",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.marksman-rifle/1.0.0.glb",
+    "sha1": "fe30b149dc00d68b3853a006cfe0f80c2a2fdb05"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons",
+    "firearm",
+    "sniper",
+    "modern"
+  ],
+  "measured": {
+    "triangles": 1266,
+    "meshes": 1,
+    "size": {
+      "x": 1.093,
+      "y": 0.293,
+      "z": 0.054
+    },
+    "date": "2026-12-17"
+  },
+  "slots": [
+    {
+      "slot": "marksman_rifle.body"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "aa55d1e7"
+  },
+  "preview": "previews/weapons.marksman-rifle/1.0.0.jpg",
+  "report": "reports/weapons.marksman-rifle/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-17"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

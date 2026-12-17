@@ -1,0 +1,67 @@
+{
+ "id": "weapons.grenade-frag-round",
+ "version": "1.0.0",
+ "date": "2026-12-17T19:31:46.511285",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 252,
+  "vertices": 195,
+  "slots": [
+   "weapons_grenade_frag_round.body"
+  ],
+  "size": {
+   "x": 0.068,
+   "y": 0.106,
+   "z": 0.068
+  },
+  "box": {
+   "min": [
+    -0.034,
+    0,
+    -0.034
+   ],
+   "max": [
+    0.034,
+    0.106,
+    0.034
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.068,
+    "y": 0.106,
+    "z": 0.068
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "643867c6",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.grenade-frag-round/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "_MeshInstance3D_2: вырожденных граней 24 из 252",
+  "_MeshInstance3D_2: нет UV"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.grenade-smoke",
+  "version": "1.0.0",
+  "title": "Граната дымовая",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.grenade-smoke/1.0.0.glb",
+    "sha1": "7aec40d507b571e9a4d7d1452c0653fbeefa2d81"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons",
+    "grenade",
+    "modern"
+  ],
+  "measured": {
+    "triangles": 96,
+    "meshes": 1,
+    "size": {
+      "x": 0.066,
+      "y": 0.12,
+      "z": 0.066
+    },
+    "date": "2026-12-17"
+  },
+  "slots": [
+    {
+      "slot": "weapons_grenade_smoke.body"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "baeab750"
+  },
+  "preview": "previews/weapons.grenade-smoke/1.0.0.jpg",
+  "report": "reports/weapons.grenade-smoke/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-17"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

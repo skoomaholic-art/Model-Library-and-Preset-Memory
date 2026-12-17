@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-17",
   "engineMin": "2.0.0",
   "models": [
     {
@@ -4266,6 +4266,24 @@
       "preview": "previews/vehicles.zis5/1.0.0.jpg"
     },
     {
+      "id": "weapons.assault-rifle-modern",
+      "version": "1.0.0",
+      "title": "Автомат современный с коллиматором и фонарём",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.assault-rifle-modern/1.0.0.json",
+      "tags": [
+        "weapons",
+        "firearm",
+        "rifle",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1350,
+      "preview": "previews/weapons.assault-rifle-modern/1.0.0.jpg"
+    },
+    {
       "id": "weapons.dp27",
       "version": "1.0.0",
       "title": "Ручной пулемёт Дегтярёва ДП-27 на сошках",
@@ -4309,6 +4327,57 @@
       "generator": "import.glb@1.0.0",
       "triangles": 652,
       "preview": "previews/weapons.flask/1.0.0.jpg"
+    },
+    {
+      "id": "weapons.grenade-flashbang",
+      "version": "1.0.0",
+      "title": "Граната светошумовая",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.grenade-flashbang/1.0.0.json",
+      "tags": [
+        "weapons",
+        "grenade",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 96,
+      "preview": "previews/weapons.grenade-flashbang/1.0.0.jpg"
+    },
+    {
+      "id": "weapons.grenade-frag-round",
+      "version": "1.0.0",
+      "title": "Граната осколочная круглая",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.grenade-frag-round/1.0.0.json",
+      "tags": [
+        "weapons",
+        "grenade",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 252,
+      "preview": "previews/weapons.grenade-frag-round/1.0.0.jpg"
+    },
+    {
+      "id": "weapons.grenade-smoke",
+      "version": "1.0.0",
+      "title": "Граната дымовая",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.grenade-smoke/1.0.0.json",
+      "tags": [
+        "weapons",
+        "grenade",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 96,
+      "preview": "previews/weapons.grenade-smoke/1.0.0.jpg"
     },
     {
       "id": "weapons.helmet-m35",
@@ -4371,6 +4440,24 @@
       "preview": "previews/weapons.knife-bayonet/1.0.0.jpg"
     },
     {
+      "id": "weapons.marksman-rifle",
+      "version": "1.0.0",
+      "title": "Снайперская винтовка с оптикой и сошками",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.marksman-rifle/1.0.0.json",
+      "tags": [
+        "weapons",
+        "firearm",
+        "sniper",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 1266,
+      "preview": "previews/weapons.marksman-rifle/1.0.0.jpg"
+    },
+    {
       "id": "weapons.maxim",
       "version": "1.0.0",
       "title": "Пулемёт Максим обр. 1910/30 на станке Соколова со щитом",
@@ -4431,6 +4518,24 @@
       "preview": "previews/weapons.mp40/1.0.0.jpg"
     },
     {
+      "id": "weapons.pistol-modern",
+      "version": "1.0.0",
+      "title": "Пистолет современный",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.pistol-modern/1.0.0.json",
+      "tags": [
+        "weapons",
+        "firearm",
+        "pistol",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 474,
+      "preview": "previews/weapons.pistol-modern/1.0.0.jpg"
+    },
+    {
       "id": "weapons.ppsh41",
       "version": "1.0.0",
       "title": "ППШ-41 с барабанным магазином на 71 патрон",
@@ -4489,6 +4594,42 @@
       "generator": "import.glb@1.0.0",
       "triangles": 284,
       "preview": "previews/weapons.sapper-shovel/1.0.0.jpg"
+    },
+    {
+      "id": "weapons.shotgun-pump",
+      "version": "1.0.0",
+      "title": "Помповое ружьё",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.shotgun-pump/1.0.0.json",
+      "tags": [
+        "weapons",
+        "firearm",
+        "shotgun",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 656,
+      "preview": "previews/weapons.shotgun-pump/1.0.0.jpg"
+    },
+    {
+      "id": "weapons.smg-compact",
+      "version": "1.0.0",
+      "title": "Пистолет-пулемёт компактный со складным прикладом",
+      "category": "weapons",
+      "status": "review",
+      "path": "presets/weapons/weapons.smg-compact/1.0.0.json",
+      "tags": [
+        "weapons",
+        "firearm",
+        "smg",
+        "modern"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 680,
+      "preview": "previews/weapons.smg-compact/1.0.0.jpg"
     },
     {
       "id": "weapons.stielhandgranate",

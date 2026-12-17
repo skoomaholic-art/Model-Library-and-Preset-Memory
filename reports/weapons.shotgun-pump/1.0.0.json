@@ -1,0 +1,67 @@
+{
+ "id": "weapons.shotgun-pump",
+ "version": "1.0.0",
+ "date": "2026-12-17T18:29:43.165591",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 656,
+  "vertices": 592,
+  "slots": [
+   "shotgun_pump.body"
+  ],
+  "size": {
+   "x": 0.96,
+   "y": 0.135,
+   "z": 0.05
+  },
+  "box": {
+   "min": [
+    -0.48,
+    0,
+    -0.025
+   ],
+   "max": [
+    0.48,
+    0.135,
+    0.025
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.96,
+    "y": 0.135,
+    "z": 0.05
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "a61bd37a",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.shotgun-pump/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "weapons_shotgun-pump2: вырожденных граней 52 из 656",
+  "weapons_shotgun-pump2: нет UV"
+ ]
+}

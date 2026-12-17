@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.smg-compact",
+  "version": "1.0.0",
+  "title": "Пистолет-пулемёт компактный со складным прикладом",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.smg-compact/1.0.0.glb",
+    "sha1": "bdc1b8c7dea9220f13b2bd18280bd59f1b598327"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons",
+    "firearm",
+    "smg",
+    "modern"
+  ],
+  "measured": {
+    "triangles": 680,
+    "meshes": 1,
+    "size": {
+      "x": 0.562,
+      "y": 0.22,
+      "z": 0.048
+    },
+    "date": "2026-12-17"
+  },
+  "slots": [
+    {
+      "slot": "smg_compact.body"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "686e532e"
+  },
+  "preview": "previews/weapons.smg-compact/1.0.0.jpg",
+  "report": "reports/weapons.smg-compact/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-17"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}
