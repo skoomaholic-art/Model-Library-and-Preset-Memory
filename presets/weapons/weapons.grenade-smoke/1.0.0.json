@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/weapons.grenade-smoke/1.0.0.glb",
-    "sha1": "79ca0f2df6b066ba479f30d5ae847ba500486b69"
+    "sha1": "7aec40d507b571e9a4d7d1452c0653fbeefa2d81"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -28,13 +28,13 @@
   },
   "slots": [
     {
-      "slot": "grenade_smoke.body"
+      "slot": "weapons_grenade_smoke.body"
     }
   ],
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "b0a52bee"
+    "geometryHash": "baeab750"
   },
   "preview": "previews/weapons.grenade-smoke/1.0.0.jpg",
   "report": "reports/weapons.grenade-smoke/1.0.0.json",

@@ -1,7 +1,7 @@
 {
  "id": "weapons.grenade-flashbang",
  "version": "1.0.0",
- "date": "2026-12-17T18:29:45.531452",
+ "date": "2026-12-17T19:31:47.073945",
  "ok": true,
  "engine": {
   "studio": "2.0.0",
@@ -14,7 +14,7 @@
   "triangles": 96,
   "vertices": 108,
   "slots": [
-   "grenade_flashbang.body"
+   "weapons_grenade_flashbang.body"
   ],
   "size": {
    "x": 0.06,
@@ -50,7 +50,7 @@
   },
   "determinism": {
    "ok": true,
-   "hash": "150de25b",
+   "hash": "4804b4e5",
    "note": "файл GLB фиксирован"
   },
   "visual": {
@@ -61,6 +61,6 @@
  },
  "errors": [],
  "warnings": [
-  "weapons_grenade-flashbang2: нет UV"
+  "_MeshInstance3D_3: нет UV"
  ]
 }

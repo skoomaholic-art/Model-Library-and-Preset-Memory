@@ -8,7 +8,7 @@
   "seed": 0,
   "params": {
     "file": "assets/glb/weapons.grenade-flashbang/1.0.0.glb",
-    "sha1": "3d34b29c8dd252440c207209d4db5bfa7dd55cb3"
+    "sha1": "7e8e4e57a8e3f9667c27efb8b379f145ca57c439"
   },
   "style": "stylized-realistic",
   "tags": [
@@ -28,13 +28,13 @@
   },
   "slots": [
     {
-      "slot": "grenade_flashbang.body"
+      "slot": "weapons_grenade_flashbang.body"
     }
   ],
   "engine": {
     "studio": "2.0.0",
     "three": "r128",
-    "geometryHash": "150de25b"
+    "geometryHash": "4804b4e5"
   },
   "preview": "previews/weapons.grenade-flashbang/1.0.0.jpg",
   "report": "reports/weapons.grenade-flashbang/1.0.0.json",
