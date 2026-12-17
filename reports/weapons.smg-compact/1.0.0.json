@@ -1,0 +1,67 @@
+{
+ "id": "weapons.smg-compact",
+ "version": "1.0.0",
+ "date": "2026-12-17T18:29:42.582636",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 680,
+  "vertices": 525,
+  "slots": [
+   "smg_compact.body"
+  ],
+  "size": {
+   "x": 0.562,
+   "y": 0.22,
+   "z": 0.048
+  },
+  "box": {
+   "min": [
+    -0.281,
+    0,
+    -0.024
+   ],
+   "max": [
+    0.281,
+    0.22,
+    0.024
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.562,
+    "y": 0.22,
+    "z": 0.048
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "686e532e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.smg-compact/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "weapons_smg-compact2: вырожденных граней 62 из 680",
+  "weapons_smg-compact2: нет UV"
+ ]
+}

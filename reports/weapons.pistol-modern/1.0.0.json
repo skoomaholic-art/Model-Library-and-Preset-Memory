@@ -1,0 +1,67 @@
+{
+ "id": "weapons.pistol-modern",
+ "version": "1.0.0",
+ "date": "2026-12-17T18:29:44.364412",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 474,
+  "vertices": 425,
+  "slots": [
+   "pistol_modern.body"
+  ],
+  "size": {
+   "x": 0.2,
+   "y": 0.139,
+   "z": 0.03
+  },
+  "box": {
+   "min": [
+    -0.1,
+    0,
+    -0.015
+   ],
+   "max": [
+    0.1,
+    0.139,
+    0.015
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.2,
+    "y": 0.139,
+    "z": 0.03
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "8018b197",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.pistol-modern/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "weapons_pistol-modern2: вырожденных граней 34 из 474",
+  "weapons_pistol-modern2: нет UV"
+ ]
+}

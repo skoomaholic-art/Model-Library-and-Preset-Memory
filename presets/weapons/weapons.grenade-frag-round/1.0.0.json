@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "weapons.grenade-frag-round",
+  "version": "1.0.0",
+  "title": "Граната осколочная круглая",
+  "category": "weapons",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/weapons.grenade-frag-round/1.0.0.glb",
+    "sha1": "9fd97397a17c257adbf38a8fd170bb11b8676143"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "weapons",
+    "grenade",
+    "modern"
+  ],
+  "measured": {
+    "triangles": 252,
+    "meshes": 1,
+    "size": {
+      "x": 0.068,
+      "y": 0.106,
+      "z": 0.068
+    },
+    "date": "2026-12-17"
+  },
+  "slots": [
+    {
+      "slot": "grenade_frag_round.body"
+    }
+  ],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "ecc42c68"
+  },
+  "preview": "previews/weapons.grenade-frag-round/1.0.0.jpg",
+  "report": "reports/weapons.grenade-frag-round/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-17"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-17",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

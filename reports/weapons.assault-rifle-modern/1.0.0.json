@@ -1,0 +1,67 @@
+{
+ "id": "weapons.assault-rifle-modern",
+ "version": "1.0.0",
+ "date": "2026-12-17T18:29:41.999642",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 1350,
+  "vertices": 1296,
+  "slots": [
+   "assault_rifle_modern.body"
+  ],
+  "size": {
+   "x": 0.893,
+   "y": 0.26,
+   "z": 0.068
+  },
+  "box": {
+   "min": [
+    -0.447,
+    0,
+    -0.034
+   ],
+   "max": [
+    0.447,
+    0.26,
+    0.034
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.893,
+    "y": 0.26,
+    "z": 0.068
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "0c676457",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/weapons.assault-rifle-modern/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "weapons_assault-rifle-modern2: вырожденных граней 124 из 1350",
+  "weapons_assault-rifle-modern2: нет UV"
+ ]
+}
