@@ -1,0 +1,64 @@
+{
+ "id": "buildings.hata",
+ "version": "2.0.0",
+ "date": "2026-12-21T04:27:58.118887",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 2,
+  "materials": 2,
+  "triangles": 10864,
+  "vertices": 12936,
+  "slots": [],
+  "size": {
+   "x": 6.654,
+   "y": 5.868,
+   "z": 5.254
+  },
+  "box": {
+   "min": [
+    -3.327,
+    -0.158,
+    -2.627
+   ],
+   "max": [
+    3.327,
+    5.71,
+    2.627
+   ]
+  },
+  "drawCallsEstimate": 2
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 6.654,
+    "y": 5.868,
+    "z": 5.254
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "51c0385e",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/buildings.hata/2.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [
+  "основание не на y=0 (min.y=-0.158)"
+ ],
+ "warnings": []
+}

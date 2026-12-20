@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.hata",
+  "version": "2.0.0",
+  "title": "Украинская хата-мазанка под соломой",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.hata/2.0.0.glb",
+    "sha1": "64ab10672fadc69a3d5f16f81f6f73dc8669756c"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 10864,
+    "meshes": 2,
+    "size": {
+      "x": 6.654,
+      "y": 5.868,
+      "z": 5.254
+    },
+    "date": "2026-12-21"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "51c0385e"
+  },
+  "preview": "previews/buildings.hata/2.0.0.jpg",
+  "report": "reports/buildings.hata/2.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-21"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "action": "improve",
+      "by": "claude",
+      "note": "переделана в Blender: соломенная крыша рядами снопиков с запечёнными фактурой и рельефом, конёк с ключинами, белёные стены с проёмами в толще стены, голубые рамы, ставни и наличники, глиняная призьба, дверь из досок; одна карта цвета и одна карта нормалей 2048, 10,9 тыс. треугольников"
+    }
+  ],
+  "previous": "1.2.0"
+}
