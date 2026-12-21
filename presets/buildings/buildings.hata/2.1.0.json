@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "buildings.hata",
+  "version": "2.1.0",
+  "title": "Украинская хата-мазанка под соломой",
+  "category": "buildings",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/buildings.hata/2.1.0.glb",
+    "sha1": "1edb8a7ea3dff0059c5af4884aa7b17bf87d2d09"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "buildings"
+  ],
+  "measured": {
+    "triangles": 11928,
+    "meshes": 2,
+    "size": {
+      "x": 6.654,
+      "y": 5.789,
+      "z": 5.254
+    },
+    "date": "2026-12-21"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "e3cb597a"
+  },
+  "preview": "previews/buildings.hata/2.1.0.jpg",
+  "report": "reports/buildings.hata/2.1.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-21"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "action": "improve",
+      "by": "claude",
+      "note": "очень высокий уровень: стены и призьба мягкие, «мазаные руками»; потёки дождя под свесом, облезлая побелка; толстый свес соломы с торцами стеблей; провис конька и скатов; фактуры 4096 (цвет, рельеф, шероховатость); уровни детализации LOD1 4,8 тыс. и LOD2 1,6 тыс. треугольников"
+    }
+  ],
+  "previous": "2.0.0",
+  "level": "очень высокий",
+  "lods": [
+    {
+      "file": "assets/glb/buildings.hata/2.1.0.lod1.glb",
+      "triangles": 4770,
+      "textures": 2048
+    },
+    {
+      "file": "assets/glb/buildings.hata/2.1.0.lod2.glb",
+      "triangles": 1648,
+      "textures": 1024
+    }
+  ]
+}
