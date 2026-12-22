@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.headphones-over-ear",
+  "version": "1.0.0",
+  "title": "Наушники накладные, разборные",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.headphones-over-ear/1.0.0.glb",
+    "sha1": "a6860b6e9d309abe1955b7b07b42490a8ee81159"
+  },
+  "style": "realistic",
+  "tags": [
+    "props",
+    "electronics",
+    "headphones",
+    "indoor",
+    "disassembly"
+  ],
+  "measured": {
+    "triangles": 71476,
+    "meshes": 25,
+    "size": {
+      "x": 0.192,
+      "y": 0.043,
+      "z": 0.22
+    },
+    "date": "2026-12-22"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "fe6ddfb6"
+  },
+  "preview": "previews/props.headphones-over-ear/1.0.0.jpg",
+  "report": "reports/props.headphones-over-ear/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-22"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

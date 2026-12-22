@@ -1,0 +1,62 @@
+{
+ "id": "props.headphones-over-ear",
+ "version": "1.0.0",
+ "date": "2026-12-22T21:45:09.099013",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 25,
+  "materials": 2,
+  "triangles": 71476,
+  "vertices": 67662,
+  "slots": [],
+  "size": {
+   "x": 0.192,
+   "y": 0.043,
+   "z": 0.22
+  },
+  "box": {
+   "min": [
+    -0.096,
+    -0.0,
+    -0.11
+   ],
+   "max": [
+    0.096,
+    0.043,
+    0.11
+   ]
+  },
+  "drawCallsEstimate": 25
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.192,
+    "y": 0.043,
+    "z": 0.22
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "fe6ddfb6",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.headphones-over-ear/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

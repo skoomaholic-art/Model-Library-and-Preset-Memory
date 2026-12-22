@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-22",
   "engineMin": "2.0.0",
   "models": [
     {
@@ -2641,6 +2641,25 @@
       "preview": "previews/props.dombra/1.0.0.jpg"
     },
     {
+      "id": "props.drone-quad",
+      "version": "1.0.0",
+      "title": "Квадрокоптер складной, разборный",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.drone-quad/1.0.0.json",
+      "tags": [
+        "props",
+        "electronics",
+        "drone",
+        "outdoor",
+        "disassembly"
+      ],
+      "style": "realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 101094,
+      "preview": "previews/props.drone-quad/1.0.0.jpg"
+    },
+    {
       "id": "props.fantasy-bar",
       "version": "1.0.0",
       "title": "Стойка трактира (фэнтези)",
@@ -2833,6 +2852,25 @@
       "preview": "previews/props.fridge/1.0.0.jpg"
     },
     {
+      "id": "props.game-console",
+      "version": "1.0.0",
+      "title": "Игровая приставка, разборная",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.game-console/1.0.0.json",
+      "tags": [
+        "props",
+        "electronics",
+        "console",
+        "indoor",
+        "disassembly"
+      ],
+      "style": "realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 109878,
+      "preview": "previews/props.game-console/1.0.0.jpg"
+    },
+    {
       "id": "props.greatcoat-roll",
       "version": "1.0.0",
       "title": "Шинельная скатка",
@@ -2893,6 +2931,25 @@
       "generator": "import.glb@1.0.0",
       "triangles": 185,
       "preview": "previews/props.hat-tricorn/1.0.0.jpg"
+    },
+    {
+      "id": "props.headphones-over-ear",
+      "version": "1.0.0",
+      "title": "Наушники накладные, разборные",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.headphones-over-ear/1.0.0.json",
+      "tags": [
+        "props",
+        "electronics",
+        "headphones",
+        "indoor",
+        "disassembly"
+      ],
+      "style": "realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 71476,
+      "preview": "previews/props.headphones-over-ear/1.0.0.jpg"
     },
     {
       "id": "props.hearth",
@@ -3001,6 +3058,25 @@
       "preview": "previews/props.lantern-signal/1.0.0.jpg"
     },
     {
+      "id": "props.laptop-13",
+      "version": "1.0.0",
+      "title": "Ноутбук 13 дюймов, разборный",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.laptop-13/1.0.0.json",
+      "tags": [
+        "props",
+        "electronics",
+        "laptop",
+        "indoor",
+        "disassembly"
+      ],
+      "style": "realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 116166,
+      "preview": "previews/props.laptop-13/1.0.0.jpg"
+    },
+    {
       "id": "props.letter-triangle",
       "version": "1.0.0",
       "title": "Солдатское письмо-треугольник",
@@ -3075,6 +3151,25 @@
       "generator": "import.glb@1.0.0",
       "triangles": 156,
       "preview": "previews/props.pantry/1.0.0.jpg"
+    },
+    {
+      "id": "props.phone-foldable",
+      "version": "1.0.0",
+      "title": "Складной смартфон, разборный",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.phone-foldable/1.0.0.json",
+      "tags": [
+        "props",
+        "electronics",
+        "phone",
+        "indoor",
+        "disassembly"
+      ],
+      "style": "realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 64716,
+      "preview": "previews/props.phone-foldable/1.0.0.jpg"
     },
     {
       "id": "props.propaganda-leaflet",
@@ -3307,6 +3402,25 @@
       "preview": "previews/props.table-rough/1.0.0.jpg"
     },
     {
+      "id": "props.tablet-10",
+      "version": "1.0.0",
+      "title": "Планшет 10 дюймов, разборный",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.tablet-10/1.0.0.json",
+      "tags": [
+        "props",
+        "electronics",
+        "tablet",
+        "indoor",
+        "disassembly"
+      ],
+      "style": "realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 44948,
+      "preview": "previews/props.tablet-10/1.0.0.jpg"
+    },
+    {
       "id": "props.teapot-kazakh",
       "version": "1.0.0",
       "title": "Чайник заварной фаянсовый",
@@ -3458,6 +3572,25 @@
       "generator": "import.glb@1.0.0",
       "triangles": 1190,
       "preview": "previews/props.tt-pistol/1.0.0.jpg"
+    },
+    {
+      "id": "props.tv-20",
+      "version": "1.0.0",
+      "title": "Телевизор 20 дюймов, разборный",
+      "category": "props",
+      "status": "review",
+      "path": "presets/props/props.tv-20/1.0.0.json",
+      "tags": [
+        "props",
+        "electronics",
+        "tv",
+        "indoor",
+        "disassembly"
+      ],
+      "style": "realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 112504,
+      "preview": "previews/props.tv-20/1.0.0.jpg"
     },
     {
       "id": "props.war-litter",

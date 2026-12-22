@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.phone-foldable",
+  "version": "1.0.0",
+  "title": "Складной смартфон, разборный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.phone-foldable/1.0.0.glb",
+    "sha1": "da925c326d7166211d8ab141d1e2cd33719bad2c"
+  },
+  "style": "realistic",
+  "tags": [
+    "props",
+    "electronics",
+    "phone",
+    "indoor",
+    "disassembly"
+  ],
+  "measured": {
+    "triangles": 64716,
+    "meshes": 49,
+    "size": {
+      "x": 0.132,
+      "y": 0.008,
+      "z": 0.156
+    },
+    "date": "2026-12-22"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "48073fe4"
+  },
+  "preview": "previews/props.phone-foldable/1.0.0.jpg",
+  "report": "reports/props.phone-foldable/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-22"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

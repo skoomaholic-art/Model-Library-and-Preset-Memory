@@ -1,0 +1,65 @@
+{
+ "id": "props.tablet-10",
+ "version": "1.0.0",
+ "date": "2026-12-22T21:45:13.840892",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 29,
+  "materials": 5,
+  "triangles": 44948,
+  "vertices": 55204,
+  "slots": [],
+  "size": {
+   "x": 0.255,
+   "y": 0.009,
+   "z": 0.165
+  },
+  "box": {
+   "min": [
+    -0.128,
+    0,
+    -0.082
+   ],
+   "max": [
+    0.128,
+    0.009,
+    0.082
+   ]
+  },
+  "drawCallsEstimate": 29
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.255,
+    "y": 0.009,
+    "z": 0.165
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "48987a76",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.tablet-10/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "fx: нет UV",
+  "glass: нет UV"
+ ]
+}

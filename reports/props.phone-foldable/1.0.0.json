@@ -1,0 +1,80 @@
+{
+ "id": "props.phone-foldable",
+ "version": "1.0.0",
+ "date": "2026-12-22T21:45:14.806601",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 49,
+  "materials": 8,
+  "triangles": 64716,
+  "vertices": 75744,
+  "slots": [],
+  "size": {
+   "x": 0.132,
+   "y": 0.008,
+   "z": 0.156
+  },
+  "box": {
+   "min": [
+    -0.066,
+    0,
+    -0.078
+   ],
+   "max": [
+    0.066,
+    0.008,
+    0.078
+   ]
+  },
+  "drawCallsEstimate": 49
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.132,
+    "y": 0.008,
+    "z": 0.156
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "48073fe4",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.phone-foldable/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "film: нет UV",
+  "film_b: нет UV",
+  "leg: нет UV",
+  "leg001: нет UV",
+  "pin: нет UV",
+  "pin001: нет UV",
+  "pin002: нет UV",
+  "pin003: нет UV",
+  "pin004: нет UV",
+  "pin005: нет UV",
+  "pin006: нет UV",
+  "pin007: нет UV",
+  "tong: нет UV",
+  "usb: нет UV",
+  "glass_b: нет UV",
+  "glass: нет UV",
+  "glass_o: нет UV"
+ ]
+}
