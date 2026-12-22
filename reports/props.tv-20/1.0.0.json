@@ -1,0 +1,62 @@
+{
+ "id": "props.tv-20",
+ "version": "1.0.0",
+ "date": "2026-12-22T21:45:11.921070",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 33,
+  "materials": 3,
+  "triangles": 112504,
+  "vertices": 129602,
+  "slots": [],
+  "size": {
+   "x": 0.44,
+   "y": 0.262,
+   "z": 0.043
+  },
+  "box": {
+   "min": [
+    -0.22,
+    -0.0,
+    -0.021
+   ],
+   "max": [
+    0.22,
+    0.262,
+    0.021
+   ]
+  },
+  "drawCallsEstimate": 33
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.44,
+    "y": 0.262,
+    "z": 0.043
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "c3bd888f",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/props.tv-20/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

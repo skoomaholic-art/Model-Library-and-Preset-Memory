@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.drone-quad",
+  "version": "1.0.0",
+  "title": "Квадрокоптер складной, разборный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.drone-quad/1.0.0.glb",
+    "sha1": "3bfb6d2f7772b60b2839ef839a678bc11712b706"
+  },
+  "style": "realistic",
+  "tags": [
+    "props",
+    "electronics",
+    "drone",
+    "outdoor",
+    "disassembly"
+  ],
+  "measured": {
+    "triangles": 101094,
+    "meshes": 87,
+    "size": {
+      "x": 0.405,
+      "y": 0.068,
+      "z": 0.304
+    },
+    "date": "2026-12-22"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "466d2c55"
+  },
+  "preview": "previews/props.drone-quad/1.0.0.jpg",
+  "report": "reports/props.drone-quad/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-22"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

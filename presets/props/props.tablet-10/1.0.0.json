@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.tablet-10",
+  "version": "1.0.0",
+  "title": "Планшет 10 дюймов, разборный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.tablet-10/1.0.0.glb",
+    "sha1": "3ba62d225a854d8baed030e3aa625cabb0ad086d"
+  },
+  "style": "realistic",
+  "tags": [
+    "props",
+    "electronics",
+    "tablet",
+    "indoor",
+    "disassembly"
+  ],
+  "measured": {
+    "triangles": 44948,
+    "meshes": 29,
+    "size": {
+      "x": 0.255,
+      "y": 0.009,
+      "z": 0.165
+    },
+    "date": "2026-12-22"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "48987a76"
+  },
+  "preview": "previews/props.tablet-10/1.0.0.jpg",
+  "report": "reports/props.tablet-10/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-22"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

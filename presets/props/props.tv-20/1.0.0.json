@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.tv-20",
+  "version": "1.0.0",
+  "title": "Телевизор 20 дюймов, разборный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.tv-20/1.0.0.glb",
+    "sha1": "bf673dc30d05f8f16d3c3d7430b5c76dc617d566"
+  },
+  "style": "realistic",
+  "tags": [
+    "props",
+    "electronics",
+    "tv",
+    "indoor",
+    "disassembly"
+  ],
+  "measured": {
+    "triangles": 112504,
+    "meshes": 33,
+    "size": {
+      "x": 0.44,
+      "y": 0.262,
+      "z": 0.043
+    },
+    "date": "2026-12-22"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c3bd888f"
+  },
+  "preview": "previews/props.tv-20/1.0.0.jpg",
+  "report": "reports/props.tv-20/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-22"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

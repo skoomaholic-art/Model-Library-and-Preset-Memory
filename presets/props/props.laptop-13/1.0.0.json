@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.laptop-13",
+  "version": "1.0.0",
+  "title": "Ноутбук 13 дюймов, разборный",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.laptop-13/1.0.0.glb",
+    "sha1": "70e959a391fb29bd626698079841d1f79da9a1a8"
+  },
+  "style": "realistic",
+  "tags": [
+    "props",
+    "electronics",
+    "laptop",
+    "indoor",
+    "disassembly"
+  ],
+  "measured": {
+    "triangles": 116166,
+    "meshes": 43,
+    "size": {
+      "x": 0.29,
+      "y": 0.023,
+      "z": 0.204
+    },
+    "date": "2026-12-22"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "c59f910b"
+  },
+  "preview": "previews/props.laptop-13/1.0.0.jpg",
+  "report": "reports/props.laptop-13/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-22"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}

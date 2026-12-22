@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "props.game-console",
+  "version": "1.0.0",
+  "title": "Игровая приставка, разборная",
+  "category": "props",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/props.game-console/1.0.0.glb",
+    "sha1": "4590fc319db286caee68e5ac2ae1415a4a538a48"
+  },
+  "style": "realistic",
+  "tags": [
+    "props",
+    "electronics",
+    "console",
+    "indoor",
+    "disassembly"
+  ],
+  "measured": {
+    "triangles": 109878,
+    "meshes": 36,
+    "size": {
+      "x": 0.27,
+      "y": 0.061,
+      "z": 0.201
+    },
+    "date": "2026-12-22"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "d2e1cbde"
+  },
+  "preview": "previews/props.game-console/1.0.0.jpg",
+  "report": "reports/props.game-console/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-22"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0",
+    "author": "skoomaholic-art"
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "action": "import",
+      "by": "claude",
+      "note": "модель сохранена файлом GLB"
+    }
+  ]
+}
