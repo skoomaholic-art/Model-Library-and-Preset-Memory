@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "animals.ibex-rig-light",
+  "version": "1.0.0",
+  "title": "Горный козёл со скелетом и анимациями, лёгкая версия",
+  "category": "animals",
+  "generator": "import.glb@1.0.0",
+  "seed": 0,
+  "params": {
+    "file": "assets/glb/animals.ibex-rig-light/1.0.0.glb",
+    "sha1": "dc69eb2f985f92b8488620703b01b051ab291dde"
+  },
+  "style": "stylized-realistic",
+  "tags": [
+    "animals",
+    "goat",
+    "ibex",
+    "quadruped",
+    "mountain",
+    "rig",
+    "animation",
+    "lod"
+  ],
+  "measured": {
+    "triangles": 3912,
+    "meshes": 1,
+    "size": {
+      "x": 0.433,
+      "y": 1.436,
+      "z": 1.646
+    },
+    "date": "2026-12-23"
+  },
+  "slots": [],
+  "engine": {
+    "studio": "2.0.0",
+    "three": "r128",
+    "geometryHash": "65d047e8"
+  },
+  "preview": "previews/animals.ibex-rig-light/1.0.0.jpg",
+  "report": "reports/animals.ibex-rig-light/1.0.0.json",
+  "status": "review",
+  "validation": {
+    "geometry": "pass",
+    "visual": "pending",
+    "date": "2026-12-23"
+  },
+  "source": {
+    "type": "original-procedural",
+    "license": "CC-BY-NC-4.0"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "action": "import",
+      "by": "claude",
+      "note": "модель со скелетом и анимациями сохранена файлом GLB; цвет в вершинах"
+    }
+  ],
+  "rig": "27 костей; клипы: idle, step, crouch_jump, fall, land_rebound, fall_float, land, walk, walk_loop"
+}
