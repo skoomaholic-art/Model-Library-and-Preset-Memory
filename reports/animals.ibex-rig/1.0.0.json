@@ -1,0 +1,64 @@
+{
+ "id": "animals.ibex-rig",
+ "version": "1.0.0",
+ "date": "2026-12-23T01:17:07.482646",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 21847,
+  "vertices": 11210,
+  "slots": [],
+  "size": {
+   "x": 0.433,
+   "y": 1.437,
+   "z": 1.644
+  },
+  "box": {
+   "min": [
+    -0.217,
+    0.001,
+    -0.679
+   ],
+   "max": [
+    0.216,
+    1.438,
+    0.965
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.433,
+    "y": 1.437,
+    "z": 1.644
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "b2b9bcf4",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.ibex-rig/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "goat_lod0: нет UV"
+ ]
+}

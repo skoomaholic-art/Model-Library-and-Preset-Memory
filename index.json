@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-23",
   "engineMin": "2.0.0",
   "models": [
     {
@@ -95,6 +95,49 @@
       "generator": "import.glb@1.0.0",
       "triangles": 7498,
       "preview": "previews/animals.horse-rig/1.0.0.jpg"
+    },
+    {
+      "id": "animals.ibex-rig",
+      "version": "1.0.0",
+      "title": "Горный козёл со скелетом и анимациями",
+      "category": "animals",
+      "status": "review",
+      "path": "presets/animals/animals.ibex-rig/1.0.0.json",
+      "tags": [
+        "animals",
+        "goat",
+        "ibex",
+        "quadruped",
+        "mountain",
+        "rig",
+        "animation"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 21847,
+      "preview": "previews/animals.ibex-rig/1.0.0.jpg"
+    },
+    {
+      "id": "animals.ibex-rig-light",
+      "version": "1.0.0",
+      "title": "Горный козёл со скелетом и анимациями, лёгкая версия",
+      "category": "animals",
+      "status": "review",
+      "path": "presets/animals/animals.ibex-rig-light/1.0.0.json",
+      "tags": [
+        "animals",
+        "goat",
+        "ibex",
+        "quadruped",
+        "mountain",
+        "rig",
+        "animation",
+        "lod"
+      ],
+      "style": "stylized-realistic",
+      "generator": "import.glb@1.0.0",
+      "triangles": 3912,
+      "preview": "previews/animals.ibex-rig-light/1.0.0.jpg"
     },
     {
       "id": "animals.sheep-rig",

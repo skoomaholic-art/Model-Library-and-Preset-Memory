@@ -1,0 +1,64 @@
+{
+ "id": "animals.ibex-rig-light",
+ "version": "1.0.0",
+ "date": "2026-12-23T01:17:08.578934",
+ "ok": true,
+ "engine": {
+  "studio": "2.0.0",
+  "three": "r128",
+  "generator": "import.glb@1.0.0"
+ },
+ "metrics": {
+  "meshes": 1,
+  "materials": 1,
+  "triangles": 3912,
+  "vertices": 2017,
+  "slots": [],
+  "size": {
+   "x": 0.433,
+   "y": 1.436,
+   "z": 1.646
+  },
+  "box": {
+   "min": [
+    -0.217,
+    0.001,
+    -0.679
+   ],
+   "max": [
+    0.217,
+    1.436,
+    0.967
+   ]
+  },
+  "drawCallsEstimate": 1
+ },
+ "checks": {
+  "geometry": {
+   "ok": true
+  },
+  "scale": {
+   "ok": true,
+   "size": {
+    "x": 0.433,
+    "y": 1.436,
+    "z": 1.646
+   },
+   "note": "габарит как в исходной модели"
+  },
+  "determinism": {
+   "ok": true,
+   "hash": "65d047e8",
+   "note": "файл GLB фиксирован"
+  },
+  "visual": {
+   "ok": true,
+   "image": "previews/animals.ibex-rig-light/1.0.0.jpg",
+   "note": "художественная приёмка — владельцем"
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "goat_lod1: нет UV"
+ ]
+}
